@@ -179,10 +179,10 @@ export default function Landing() {
             
             <div className="order-1 lg:order-2">
               <h2 className="font-heading text-4xl md:text-5xl font-bold uppercase tracking-tight mb-6 leading-tight">
-                Your Anatomy, Amplified.
+                It doesn't just fit your body—it teaches it.
               </h2>
               <p className="text-white/70 font-body leading-relaxed mb-8">
-                After 18 months of R&D, we've mastered the science of support. By fusing technical nylon-spandex with directional silicone cues, we've created a garment that doesn't just fit your body—it teaches it. Experience dynamic feedback that helps you hold your turnout longer and recover faster.
+                Introducing the world's first Turnout Tights by Backalast. Born from 18 months of R&D, these tights fuse technical nylon-spandex with a dual-acting compression system to actively aid your turnout. Get the dynamic feedback you need to hold your alignment longer and recover faster.
               </p>
               
               <ul className="space-y-4 mb-10">

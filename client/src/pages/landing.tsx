@@ -153,7 +153,6 @@ export default function Landing() {
           </p>
         </div>
       </div>
-
       <section 
         className="relative h-screen flex items-end"
         data-testid="hero-section"
@@ -185,7 +184,6 @@ export default function Landing() {
           </button>
         </div>
       </section>
-
       <section 
         className="bg-black text-white py-20 md:py-32 relative overflow-hidden"
         data-testid="tech-anatomy-section"
@@ -282,7 +280,6 @@ export default function Landing() {
           </div>
         </div>
       </section>
-
       <section 
         className="py-20 md:py-32 bg-[#F5F5F5]"
         data-testid="fit-calculator-section"
@@ -469,7 +466,6 @@ export default function Landing() {
           </div>
         </div>
       </section>
-
       <section 
         className="py-20 md:py-32 bg-white relative overflow-hidden"
         data-testid="visual-proof-section"
@@ -529,7 +525,6 @@ export default function Landing() {
           </div>
         </div>
       </section>
-
       <section 
         className="bg-[#F5F5F5] py-20 md:py-32 relative overflow-hidden"
         data-testid="timeline-section"
@@ -573,7 +568,6 @@ export default function Landing() {
           </div>
         </div>
       </section>
-
       <section 
         className="py-20 md:py-32 bg-[#F5F5F5] relative overflow-hidden"
         data-testid="brand-authority-section"
@@ -605,9 +599,7 @@ export default function Landing() {
               <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-6 tracking-tight leading-tight">
                 Built on the Legacy of the Backalast Jacket
               </h2>
-              <p className="text-black/60 font-body leading-relaxed mb-8">
-                We spent four years perfecting the Backalast Jacket, proving that the right compression can transform a dancer's posture. Now, we've brought that expertise to your legs. By applying the same rigorous R&D principles, we've created the Turnout Tights—designed to activate and support your lower body with the same precision we brought to your upper body.
-              </p>
+              <p className="text-black/60 font-body leading-relaxed mb-8">We spent four years perfecting the Backalast Jacket, proving that the right compression can transform a dancer's posture. Now, we've brought that expertise to your legs. By applying the same rigorous R&D principles, we've created the Turnout Tights, designed to activate and support your lower body with the same precision we brought to your upper body.</p>
               <a 
                 href="#"
                 className="inline-block border-b-2 border-black uppercase tracking-widest text-sm font-semibold font-heading hover:border-black/50 transition-colors"
@@ -619,9 +611,7 @@ export default function Landing() {
           </div>
         </div>
       </section>
-
       <div className="h-24 md:h-20" />
-
       <div 
         className="fixed bottom-0 left-0 right-0 z-50 bg-white border-t-2 border-black"
         data-testid="sticky-buy-bar"

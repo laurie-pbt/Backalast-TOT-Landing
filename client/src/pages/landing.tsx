@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronDown, Check } from "lucide-react";
+import { ChevronDown, Check, RotateCcw, Shield, Sparkles } from "lucide-react";
 
 import logoWhite from "@assets/Backalast_Logo_WHITE_1767909619909.png";
 import logoBlack from "@assets/logo_backalast_1767909619910.png";
@@ -640,22 +640,22 @@ export default function Landing() {
           <p className="text-white/50 font-body text-sm">
             Customer is responsible for return shipping. Please review our FAQ and Returns Policy for full terms and conditions.
           </p>
-          <div className="flex flex-wrap justify-center gap-8 md:gap-12 mt-10">
+          <div className="grid grid-cols-3 gap-4 md:gap-8 mt-12 max-w-lg mx-auto">
             <div className="text-center">
-              <div className="w-12 h-12 border border-white/30 flex items-center justify-center mx-auto mb-3">
-                <Check className="w-6 h-6" />
+              <div className="w-14 h-14 border-2 border-white flex items-center justify-center mx-auto mb-4">
+                <RotateCcw className="w-6 h-6" strokeWidth={1.5} />
               </div>
               <p className="text-xs uppercase tracking-widest font-heading">Easy Returns</p>
             </div>
             <div className="text-center">
-              <div className="w-12 h-12 border border-white/30 flex items-center justify-center mx-auto mb-3">
-                <Check className="w-6 h-6" />
+              <div className="w-14 h-14 border-2 border-white flex items-center justify-center mx-auto mb-4">
+                <Shield className="w-6 h-6" strokeWidth={1.5} />
               </div>
               <p className="text-xs uppercase tracking-widest font-heading">Full Refund</p>
             </div>
             <div className="text-center">
-              <div className="w-12 h-12 border border-white/30 flex items-center justify-center mx-auto mb-3">
-                <Check className="w-6 h-6" />
+              <div className="w-14 h-14 border-2 border-white flex items-center justify-center mx-auto mb-4">
+                <Sparkles className="w-6 h-6" strokeWidth={1.5} />
               </div>
               <p className="text-xs uppercase tracking-widest font-heading">No Risk</p>
             </div>

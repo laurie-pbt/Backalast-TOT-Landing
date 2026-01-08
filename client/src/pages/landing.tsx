@@ -114,10 +114,10 @@ export default function Landing() {
             className="font-heading text-5xl md:text-6xl lg:text-7xl font-bold uppercase text-white tracking-tight leading-none mb-4"
             data-testid="hero-title"
           >
-            Master Your Alignment.
+            Master Your Turnout
           </h1>
           <p className="text-white/80 text-lg md:text-xl tracking-wide mb-8 font-body">
-            3D-Printed Silicone Technology
+            Dual Layer Compression Technology
           </p>
           <button 
             className="bg-black text-white border-2 border-white px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"

@@ -665,6 +665,12 @@ export default function Landing() {
         data-testid="faq-section"
       >
         <div className="max-w-4xl mx-auto px-8">
+          <img 
+            src={logoWhite}
+            alt="Backalast"
+            className="h-8 md:h-10 mx-auto mb-8"
+            data-testid="logo-faq-section"
+          />
           <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
             Frequently Asked Questions
           </h2>

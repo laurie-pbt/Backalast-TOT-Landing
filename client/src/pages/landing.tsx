@@ -219,51 +219,7 @@ export default function Landing() {
       </section>
 
       <section 
-        className="bg-[#F5F5F5] py-20 md:py-32 relative overflow-hidden"
-        data-testid="timeline-section"
-      >
-        <img 
-          src={figureBlack}
-          alt=""
-          className="absolute -left-20 top-1/2 -translate-y-1/2 h-[400px] opacity-[0.03] pointer-events-none"
-          aria-hidden="true"
-        />
-        <div className="max-w-6xl mx-auto px-8 relative z-10">
-          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
-            The Process
-          </h2>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 relative">
-            {[
-              { step: "01", title: "RESERVE", desc: "Secure your pair with a 50% deposit. Priority access guaranteed." },
-              { step: "02", title: "RELAX", desc: "We manufacture your order with precision. Updates sent monthly." },
-              { step: "03", title: "RECEIVE", desc: "Your Backalast Tights arrive. Pay remaining balance on delivery." }
-            ].map((item, index) => (
-              <div 
-                key={index} 
-                className="relative text-center px-8 py-8"
-                data-testid={`timeline-step-${index + 1}`}
-              >
-                {index < 2 && (
-                  <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 w-px h-24 bg-black/20" />
-                )}
-                <span className="text-5xl font-heading font-light text-black/20 mb-4 block">
-                  {item.step}
-                </span>
-                <h3 className="font-heading text-xl font-bold uppercase tracking-widest mb-4">
-                  {item.title}
-                </h3>
-                <p className="text-sm text-black/60 font-body leading-relaxed max-w-xs mx-auto">
-                  {item.desc}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section 
-        className="py-20 md:py-32 bg-white"
+        className="py-20 md:py-32 bg-[#F5F5F5]"
         data-testid="fit-calculator-section"
       >
         <div className="max-w-5xl mx-auto px-8">
@@ -354,6 +310,50 @@ export default function Landing() {
                 )}
               </AnimatePresence>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section 
+        className="bg-white py-20 md:py-32 relative overflow-hidden"
+        data-testid="timeline-section"
+      >
+        <img 
+          src={figureBlack}
+          alt=""
+          className="absolute -left-20 top-1/2 -translate-y-1/2 h-[400px] opacity-[0.03] pointer-events-none"
+          aria-hidden="true"
+        />
+        <div className="max-w-6xl mx-auto px-8 relative z-10">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
+            The Pre-Order Process
+          </h2>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 relative">
+            {[
+              { step: "01", title: "RESERVE", desc: "Secure your pair with a 50% deposit. Priority access guaranteed." },
+              { step: "02", title: "RELAX", desc: "We manufacture your order with precision. Updates sent monthly." },
+              { step: "03", title: "RECEIVE", desc: "Your Backalast Tights arrive. Pay remaining balance on delivery." }
+            ].map((item, index) => (
+              <div 
+                key={index} 
+                className="relative text-center px-8 py-8"
+                data-testid={`timeline-step-${index + 1}`}
+              >
+                {index < 2 && (
+                  <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 w-px h-24 bg-black/20" />
+                )}
+                <span className="text-5xl font-heading font-light text-black/20 mb-4 block">
+                  {item.step}
+                </span>
+                <h3 className="font-heading text-xl font-bold uppercase tracking-widest mb-4">
+                  {item.title}
+                </h3>
+                <p className="text-sm text-black/60 font-body leading-relaxed max-w-xs mx-auto">
+                  {item.desc}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

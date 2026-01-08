@@ -126,12 +126,14 @@ export default function Landing() {
         data-testid="tech-anatomy-section"
       >
         <div 
-          className="absolute inset-0 opacity-[0.08] pointer-events-none"
+          className="absolute -inset-1/2 opacity-[0.08] pointer-events-none rotate-45"
           aria-hidden="true"
           style={{
             backgroundImage: `url(${figureWhite})`,
-            backgroundSize: '40px',
+            backgroundSize: '18px',
             backgroundRepeat: 'repeat',
+            width: '200%',
+            height: '200%',
           }}
         />
         <div 

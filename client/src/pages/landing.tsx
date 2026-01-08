@@ -136,14 +136,7 @@ export default function Landing() {
             height: '200%',
           }}
         />
-        <div 
-          className="absolute inset-0 pointer-events-none"
-          aria-hidden="true"
-          style={{
-            background: 'linear-gradient(to right, transparent 0%, transparent 50%, rgba(0,0,0,0.7) 65%, black 75%)',
-          }}
-        />
-        <div className="max-w-6xl mx-auto px-8 relative z-10">
+                <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div className="relative flex justify-center order-2 lg:order-1">
               <div className="relative">

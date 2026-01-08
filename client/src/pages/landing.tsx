@@ -436,11 +436,11 @@ export default function Landing() {
                 <table className="w-full text-sm" data-testid="size-chart-table">
                   <thead>
                     <tr className="border-b-2 border-black">
-                      <th className="text-left py-3 pr-4 font-heading text-xs uppercase tracking-widest">Size</th>
-                      <th className="text-left py-3 pr-4 font-heading text-xs uppercase tracking-widest">US</th>
-                      <th className="text-left py-3 pr-4 font-heading text-xs uppercase tracking-widest">UK/AU</th>
-                      <th className="text-left py-3 pr-4 font-heading text-xs uppercase tracking-widest">Waist ({unit})</th>
-                      <th className="text-left py-3 font-heading text-xs uppercase tracking-widest">Hip ({unit})</th>
+                      <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">Size</th>
+                      <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">US</th>
+                      <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">UK/AU</th>
+                      <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">Waist ({unit})</th>
+                      <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">Hip ({unit})</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -450,13 +450,13 @@ export default function Landing() {
                         className={index % 2 === 0 ? "bg-white" : "bg-black/5"}
                         data-testid={`size-row-${row.size}`}
                       >
-                        <td className="py-3 pr-4 font-semibold">
+                        <td className="py-3 px-4 font-semibold">
                           {row.size}{row.note && <span className="text-black/50">*</span>}
                         </td>
-                        <td className="py-3 pr-4">{row.us}</td>
-                        <td className="py-3 pr-4">{row.uk}</td>
-                        <td className="py-3 pr-4">{formatRange(row.waistMin, row.waistMax)}</td>
-                        <td className="py-3">{formatRange(row.hipMin, row.hipMax)}</td>
+                        <td className="py-3 px-4">{row.us}</td>
+                        <td className="py-3 px-4">{row.uk}</td>
+                        <td className="py-3 px-4">{formatRange(row.waistMin, row.waistMax)}</td>
+                        <td className="py-3 px-4">{formatRange(row.hipMin, row.hipMax)}</td>
                       </tr>
                     ))}
                   </tbody>

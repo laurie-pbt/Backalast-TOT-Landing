@@ -138,45 +138,84 @@ export default function Landing() {
           className="absolute right-0 top-1/2 -translate-y-1/2 h-[80%] opacity-[0.05] pointer-events-none"
           aria-hidden="true"
         />
-        <div className="max-w-4xl mx-auto px-8 relative z-10">
-          <div className="text-center md:text-left md:max-w-2xl">
-            <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold uppercase tracking-tight mb-8 leading-tight">
-              Your Anatomy, Amplified.
-            </h2>
-            <p className="text-white/70 font-body leading-relaxed mb-10 text-lg">
-              After 18 months of R&D, we've mastered the science of support. By fusing technical nylon-spandex with directional silicone cues, we've created a garment that doesn't just fit your body—it teaches it. Experience dynamic feedback that helps you hold your turnout longer and recover faster.
-            </p>
+        <div className="max-w-6xl mx-auto px-8 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+            <div className="relative flex justify-center order-2 lg:order-1">
+              <div className="relative">
+                <img 
+                  src="https://placehold.co/400x500/0a0a0a/1a1a1a?text=Tech+Diagram+Image"
+                  alt="Backalast Tech Diagram"
+                  className="w-full max-w-sm"
+                  data-testid="img-tech-anatomy"
+                />
+                
+                <div className="absolute top-[20%] left-0 flex items-center">
+                  <div className="text-right pr-3">
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Glute</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Activation</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Zone</p>
+                  </div>
+                  <div className="w-16 h-px bg-gradient-to-r from-transparent via-neutral-400 to-neutral-300"></div>
+                </div>
+                
+                <div className="absolute top-[45%] left-0 flex items-center">
+                  <div className="text-right pr-3">
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Hamstring</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Guide</p>
+                  </div>
+                  <div className="w-20 h-px bg-gradient-to-r from-transparent via-neutral-400 to-neutral-300"></div>
+                </div>
+                
+                <div className="absolute top-[70%] left-0 flex items-center">
+                  <div className="text-right pr-3">
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Dual</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Compression</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Layer</p>
+                  </div>
+                  <div className="w-12 h-px bg-gradient-to-r from-transparent via-neutral-400 to-neutral-300"></div>
+                </div>
+              </div>
+            </div>
             
-            <ul className="space-y-4 mb-12 text-left">
-              <li className="flex items-start gap-4">
-                <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
-                <div>
-                  <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Glute Activation:</span>
-                  <span className="text-sm font-body text-white/70 ml-2">3D-printed cues for instant feedback.</span>
-                </div>
-              </li>
-              <li className="flex items-start gap-4">
-                <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
-                <div>
-                  <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Hamstring Guide:</span>
-                  <span className="text-sm font-body text-white/70 ml-2">Prevents rolling for better tracking.</span>
-                </div>
-              </li>
-              <li className="flex items-start gap-4">
-                <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
-                <div>
-                  <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Dual Compression:</span>
-                  <span className="text-sm font-body text-white/70 ml-2">Medical-grade support for active recovery.</span>
-                </div>
-              </li>
-            </ul>
-            
-            <button 
-              className="bg-transparent text-white border-2 border-white px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
-              data-testid="button-preorder-june"
-            >
-              Pre-Order for June 2026
-            </button>
+            <div className="order-1 lg:order-2">
+              <h2 className="font-heading text-4xl md:text-5xl font-bold uppercase tracking-tight mb-6 leading-tight">
+                Your Anatomy, Amplified.
+              </h2>
+              <p className="text-white/70 font-body leading-relaxed mb-8">
+                After 18 months of R&D, we've mastered the science of support. By fusing technical nylon-spandex with directional silicone cues, we've created a garment that doesn't just fit your body—it teaches it. Experience dynamic feedback that helps you hold your turnout longer and recover faster.
+              </p>
+              
+              <ul className="space-y-4 mb-10">
+                <li className="flex items-start gap-4">
+                  <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
+                  <div>
+                    <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Glute Activation:</span>
+                    <span className="text-sm font-body text-white/70 ml-2">3D-printed cues for instant feedback.</span>
+                  </div>
+                </li>
+                <li className="flex items-start gap-4">
+                  <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
+                  <div>
+                    <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Hamstring Guide:</span>
+                    <span className="text-sm font-body text-white/70 ml-2">Prevents rolling for better tracking.</span>
+                  </div>
+                </li>
+                <li className="flex items-start gap-4">
+                  <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
+                  <div>
+                    <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Dual Compression:</span>
+                    <span className="text-sm font-body text-white/70 ml-2">Medical-grade support for active recovery.</span>
+                  </div>
+                </li>
+              </ul>
+              
+              <button 
+                className="bg-transparent text-white border-2 border-white px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
+                data-testid="button-preorder-june"
+              >
+                Pre-Order for June 2026
+              </button>
+            </div>
           </div>
         </div>
       </section>

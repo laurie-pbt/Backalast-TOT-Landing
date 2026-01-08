@@ -471,7 +471,56 @@ export default function Landing() {
       </section>
 
       <section 
-        className="bg-white py-20 md:py-32 relative overflow-hidden"
+        className="py-20 md:py-32 bg-white"
+        data-testid="visual-proof-section"
+      >
+        <div className="max-w-6xl mx-auto px-8">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
+            Visual Proof
+          </h2>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              { 
+                label: "Hip Stability", 
+                image: "https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=400&h=500&fit=crop&crop=center"
+              },
+              { 
+                label: "Knee Safety", 
+                image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&h=500&fit=crop&crop=center"
+              },
+              { 
+                label: "Glute Engagement", 
+                image: "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?w=400&h=500&fit=crop&crop=center"
+              }
+            ].map((item, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: index * 0.1, duration: 0.5 }}
+                viewport={{ once: true }}
+                className="group"
+                data-testid={`visual-proof-${index + 1}`}
+              >
+                <div className="relative overflow-hidden border-2 border-black aspect-[4/5]">
+                  <img 
+                    src={item.image}
+                    alt={item.label}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+                <h3 className="font-heading text-lg font-bold uppercase tracking-widest mt-4 text-center">
+                  {item.label}
+                </h3>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section 
+        className="bg-[#F5F5F5] py-20 md:py-32 relative overflow-hidden"
         data-testid="timeline-section"
       >
         <img 

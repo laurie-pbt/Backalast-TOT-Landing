@@ -1,0 +1,512 @@
+<div id="backalast-size-guide" class="backalast-size-guide">
+  <button
+    type="button"
+    class="backalast-size-guide__trigger"
+    data-size-guide-open
+  >
+    Find Your Fit & Size Guide
+  </button>
+
+  <div class="backalast-size-guide__overlay" data-size-guide-overlay hidden></div>
+
+  <div class="backalast-size-guide__modal" data-size-guide-modal hidden>
+    <button
+      type="button"
+      class="backalast-size-guide__close"
+      data-size-guide-close
+      aria-label="Close size guide"
+    >
+      &times;
+    </button>
+
+    <h2 class="backalast-size-guide__title">Leggings Size Guide</h2>
+
+    <p class="backalast-size-guide__intro">
+      Use the calculator or chart below to determine your fit.
+    </p>
+
+    <div class="backalast-size-guide__toggle-container">
+      <div class="backalast-size-guide__unit-toggle" role="radiogroup" aria-label="Choose unit">
+        <button
+          type="button"
+          class="backalast-size-guide__unit-btn backalast-size-guide__unit-btn--active"
+          data-unit="cm"
+          aria-pressed="true"
+        >
+          CENTIMETER
+        </button>
+        <button
+          type="button"
+          class="backalast-size-guide__unit-btn"
+          data-unit="inch"
+          aria-pressed="false"
+        >
+          INCH
+        </button>
+      </div>
+    </div>
+    <div class="backalast-size-guide__calculator">
+      <h3 class="backalast-size-guide__subtitle" style="margin-top:0;">Find Your Fit</h3>
+      
+      <div class="backalast-size-guide__calc-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+        <div class="backalast-size-guide__input-group">
+          <label for="lg-calc-height" id="lg-calc-label-height">Height (cm)</label>
+          <input type="number" id="lg-calc-height" placeholder="e.g. 168">
+        </div>
+        <div class="backalast-size-guide__input-group">
+          <label for="lg-calc-waist" id="lg-calc-label-waist">Waist (cm)</label>
+          <input type="number" id="lg-calc-waist" placeholder="e.g. 70">
+        </div>
+        <div class="backalast-size-guide__input-group">
+          <label for="lg-calc-hip" id="lg-calc-label-hip">Hip (cm)</label>
+          <input type="number" id="lg-calc-hip" placeholder="e.g. 95">
+        </div>
+      </div>
+
+      <button type="button" id="lg-calc-btn" class="backalast-size-guide__trigger" style="margin-top: 10px;">Calculate Size</button>
+      
+      <div id="lg-calc-result" class="backalast-size-guide__calc-result" hidden></div>
+      
+      <p class="backalast-size-guide__note" style="margin-top: 10px;">
+        *We use your height to recommend Standard or Petite fit.
+      </p>
+    </div>
+    <h3 class="backalast-size-guide__subtitle">Fit Profiles</h3>
+    <div class="backalast-size-guide__how-to">
+      <p><strong>Standard Fit:</strong> Best for heights 166cm (5'5") and above.</p>
+      <p><strong>Petite Fit:</strong> Best for heights under 166cm (5'5"). Features a shorter inseam.</p>
+    </div>
+
+    <div class="backalast-size-guide__table-wrapper">
+      <table class="backalast-size-guide__table" aria-label="Leggings size chart">
+        <thead>
+          <tr>
+            <th>Size</th>
+            <th>US Size</th>
+            <th>UK/AU Size</th>
+            <th data-unit-label="waist">Waist (cm)</th>
+            <th data-unit-label="hip">Hip (cm)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>XXS</strong>*</td>
+            <td>0</td>
+            <td>4</td>
+            <td class="js-size-range" data-type="waist" data-min-cm="55" data-max-cm="60">55 - 60</td>
+            <td class="js-size-range" data-type="hip" data-min-cm="78" data-max-cm="84">78 - 84</td>
+          </tr>
+          <tr>
+            <td><strong>XS</strong></td>
+            <td>2</td>
+            <td>6</td>
+            <td class="js-size-range" data-type="waist" data-min-cm="60" data-max-cm="66">60 - 66</td>
+            <td class="js-size-range" data-type="hip" data-min-cm="84" data-max-cm="90">84 - 90</td>
+          </tr>
+          <tr>
+            <td><strong>S</strong></td>
+            <td>4</td>
+            <td>8</td>
+            <td class="js-size-range" data-type="waist" data-min-cm="66" data-max-cm="72">66 - 72</td>
+            <td class="js-size-range" data-type="hip" data-min-cm="90" data-max-cm="97">90 - 97</td>
+          </tr>
+          <tr>
+            <td><strong>M</strong></td>
+            <td>6</td>
+            <td>10</td>
+            <td class="js-size-range" data-type="waist" data-min-cm="73" data-max-cm="79">73 - 79</td>
+            <td class="js-size-range" data-type="hip" data-min-cm="97" data-max-cm="104">97 - 104</td>
+          </tr>
+          <tr>
+            <td><strong>L</strong></td>
+            <td>8</td>
+            <td>12</td>
+            <td class="js-size-range" data-type="waist" data-min-cm="80" data-max-cm="88">80 - 88</td>
+            <td class="js-size-range" data-type="hip" data-min-cm="105" data-max-cm="112">105 - 112</td>
+          </tr>
+          <tr>
+            <td><strong>XL</strong></td>
+            <td>10</td>
+            <td>14</td>
+            <td class="js-size-range" data-type="waist" data-min-cm="89" data-max-cm="98">89 - 98</td>
+            <td class="js-size-range" data-type="hip" data-min-cm="113" data-max-cm="120">113 - 120</td>
+          </tr>
+          <tr>
+            <td><strong>2XL</strong></td>
+            <td>12</td>
+            <td>16</td>
+            <td class="js-size-range" data-type="waist" data-min-cm="99" data-max-cm="108">99 - 108</td>
+            <td class="js-size-range" data-type="hip" data-min-cm="121" data-max-cm="130">121 - 130</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="backalast-size-guide__note" style="margin-top:10px;">*Size XXS is only available in Standard Fit.</p>
+    </div>
+  </div>
+</div>
+
+<style>
+/* --- Core Layout --- */
+#backalast-size-guide {
+  margin-top: 0.00rem !important;
+  margin-bottom: -1.00rem !important;
+}
+
+/* --- MAIN TRIGGER & CALCULATE BUTTON STYLE (RECTANGULAR) --- */
+.backalast-size-guide__trigger {
+  background: #000;
+  color: #fff;
+  width: 100%;
+  padding: 15px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  border-radius: 4px; 
+  border: none;
+  margin: 10px 0;
+  transition: background 0.2s;
+  font-size: 1rem;
+}
+.backalast-size-guide__trigger:hover {
+  background: #333;
+}
+
+.backalast-size-guide__overlay {
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.5); z-index: 9998;
+}
+
+.backalast-size-guide__modal {
+  position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: min(1200px, 95vw); max-height: min(900px, 90vh);
+  background: #ffffff; border-radius: 16px;
+  padding: 2rem 2.25rem; box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+  z-index: 9999; overflow-y: auto;
+}
+
+@media (max-width: 1024px) {
+  .backalast-size-guide__modal { width: 94vw; max-height: 90vh; padding: 1.75rem; }
+}
+@media (max-width: 640px) {
+  .backalast-size-guide__modal { width: 94vw; max-height: 90vh; padding: 1.5rem 1.25rem; border-radius: 14px; }
+}
+
+.backalast-size-guide__close {
+  position: absolute; top: 0.75rem; right: 1rem; border: none; background: transparent; font-size: 1.6rem; cursor: pointer; line-height: 1;
+}
+
+.backalast-size-guide__title {
+  margin: 0 0 0.4rem; font-size: 1.4rem; letter-spacing: 0.05em; text-transform: uppercase;
+}
+
+.backalast-size-guide__intro,
+.backalast-size-guide__note {
+  font-size: 0.95rem; margin-bottom: 0.6rem;
+}
+.backalast-size-guide__note { font-style: italic; opacity: 0.8; }
+
+.backalast-size-guide__subtitle {
+  margin-top: 1.5rem; font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid #eee; padding-bottom: 5px;
+}
+
+.backalast-size-guide__how-to p { font-size: 0.95rem; margin: 0.25rem 0; }
+
+/* --- CALCULATOR STYLES --- */
+.backalast-size-guide__calculator {
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-top: 1rem;
+    border: 1px solid #eee;
+}
+.backalast-size-guide__calc-grid {
+    display: grid;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.backalast-size-guide__input-group label {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 5px;
+    letter-spacing: 0.05em;
+}
+.backalast-size-guide__input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.backalast-size-guide__calc-result {
+    margin-top: 15px;
+    padding: 15px;
+    background: #eefbfb;
+    border: 1px solid #bfecec;
+    border-radius: 6px;
+    color: #000;
+    font-weight: bold;
+    text-align: center;
+}
+@media (max-width: 480px) {
+    .backalast-size-guide__calc-grid { grid-template-columns: 1fr !important; }
+}
+
+/* --- TOGGLE & TABLE STYLES (BULLETPROOF MOBILE FIX) --- */
+.backalast-size-guide__toggle-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.backalast-size-guide__unit-toggle {
+  display: flex !important; /* Force flex */
+  flex-direction: row !important; /* Force row */
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px; 
+  background: #f4f4f4 !important; /* Force background visibility */
+  padding: 4px;
+  width: auto !important; /* Prevent 100% width stretch */
+}
+
+.backalast-size-guide__unit-btn {
+  border: none; 
+  background: transparent !important; 
+  padding: 8px 16px !important;
+  border-radius: 999px; 
+  font-size: 0.8rem; 
+  text-transform: uppercase; 
+  letter-spacing: 0.08em; 
+  cursor: pointer; 
+  opacity: 0.6; 
+  transition: all 0.2s ease;
+  
+  /* CRITICAL MOBILE FIXES */
+  color: #000 !important; /* Force black text */
+  width: auto !important; /* Prevent button stretching */
+  flex: 0 0 auto !important; /* Prevent button growing */
+  margin: 0 !important; /* Remove theme margins */
+}
+
+.backalast-size-guide__unit-btn--active { 
+  background: #ffffff !important; 
+  opacity: 1; 
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.backalast-size-guide__table-wrapper { margin-top: 0.9rem; overflow-x: auto; }
+.backalast-size-guide__table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.backalast-size-guide__table th, .backalast-size-guide__table td { padding: 0.5rem 0.45rem; text-align: left; }
+.backalast-size-guide__table thead th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; border-bottom: 1px solid #e3e3e3; }
+.backalast-size-guide__table tbody tr:nth-child(even) { background: #fafafa; }
+</style>
+
+
+<script>
+  (function () {
+    var root = document.getElementById('backalast-size-guide');
+    if (!root) return;
+
+    var openBtn = root.querySelector('[data-size-guide-open]');
+    var closeBtn = root.querySelector('[data-size-guide-close]');
+    var overlay = root.querySelector('[data-size-guide-overlay]');
+    var modal = root.querySelector('[data-size-guide-modal]');
+    var unitButtons = root.querySelectorAll('.backalast-size-guide__unit-btn');
+    var rangeCells = root.querySelectorAll('.js-size-range');
+    var unitLabels = root.querySelectorAll('[data-unit-label]');
+
+    // --- Calculator Elements (Leggings) ---
+    var calcBtn = root.querySelector('#lg-calc-btn');
+    var calcHeightInput = root.querySelector('#lg-calc-height');
+    var calcWaistInput = root.querySelector('#lg-calc-waist');
+    var calcHipInput = root.querySelector('#lg-calc-hip');
+    var calcResult = root.querySelector('#lg-calc-result');
+    
+    // Labels
+    var calcLabelHeight = root.querySelector('#lg-calc-label-height');
+    var calcLabelWaist = root.querySelector('#lg-calc-label-waist');
+    var calcLabelHip = root.querySelector('#lg-calc-label-hip');
+
+    // --- Move overlay + modal to <body> ---
+    if (overlay && !overlay.dataset.movedToBody) {
+      document.body.appendChild(overlay);
+      overlay.dataset.movedToBody = 'true';
+    }
+    if (modal && !modal.dataset.movedToBody) {
+      document.body.appendChild(modal);
+      modal.dataset.movedToBody = 'true';
+    }
+
+    function openModal() {
+      if (overlay) {
+        overlay.hidden = false;
+        overlay.style.position = 'fixed'; overlay.style.top = '0'; overlay.style.left = '0'; overlay.style.right = '0'; overlay.style.bottom = '0';
+        overlay.style.background = 'rgba(0, 0, 0, 0.5)'; overlay.style.zIndex = '9998';
+      }
+      if (modal) {
+        modal.hidden = false;
+        modal.style.position = 'fixed'; modal.style.top = '50%'; modal.style.left = '50%';
+        modal.style.transform = 'translate(-50%, -50%)'; modal.style.zIndex = '9999';
+      }
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      if (overlay) overlay.hidden = true;
+      if (modal) modal.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    if (openBtn) openBtn.addEventListener('click', openModal);
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (overlay) overlay.addEventListener('click', closeModal);
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && modal && !modal.hidden) closeModal();
+    });
+    document.addEventListener('click', function (event) {
+      if (!modal || modal.hidden) return;
+      var clickInsideModal = modal.contains(event.target);
+      var clickOnTrigger = openBtn && openBtn.contains(event.target);
+      if (!clickInsideModal && !clickOnTrigger) closeModal();
+    }, true);
+
+    // --- CALCULATOR LOGIC (Leggings) ---
+    if (calcBtn) {
+        calcBtn.addEventListener('click', function() {
+            var height = parseFloat(calcHeightInput.value);
+            var waist = parseFloat(calcWaistInput.value);
+            var hip = parseFloat(calcHipInput.value);
+            
+            // 1. Check for Empty Inputs
+            if (!height || !waist || !hip) {
+                calcResult.hidden = false;
+                calcResult.innerHTML = "Please enter Height, Waist, and Hip measurements.";
+                calcResult.style.backgroundColor = "#fff0f0";
+                calcResult.style.borderColor = "#ffcccc";
+                return;
+            }
+
+            // 2. DETECT UNIT & CONVERT
+            var activeBtn = root.querySelector('.backalast-size-guide__unit-btn--active');
+            var isInch = activeBtn && activeBtn.getAttribute('data-unit') === 'inch';
+
+            if (isInch) {
+              height = height * 2.54;
+              waist = waist * 2.54;
+              hip = hip * 2.54;
+            }
+
+            // 3. Define Limits (Min/Max Buffers in CM)
+            var minWaist = 50; var minHip = 74; 
+            var maxWaist = 115; var maxHip = 135;
+
+            // 4. Out of Range Check
+            if (waist < minWaist || hip < minHip || waist > maxWaist || hip > maxHip) {
+                calcResult.hidden = false;
+                calcResult.style.backgroundColor = "#fdfdfd";
+                calcResult.style.borderColor = "#eee";
+                calcResult.innerHTML = "<span style='color:#666;'>We're sorry, your measurements are currently outside our available size range.</span>";
+                return;
+            }
+
+            // 5. Calculate Size
+            var sizes = [
+                { label: "XXS", us: "0", uk: "4", maxWaist: 60, maxHip: 84 },
+                { label: "XS", us: "2", uk: "6", maxWaist: 66, maxHip: 90 },
+                { label: "S", us: "4", uk: "8", maxWaist: 72, maxHip: 97 },
+                { label: "M", us: "6", uk: "10", maxWaist: 79, maxHip: 104 },
+                { label: "L", us: "8", uk: "12", maxWaist: 88, maxHip: 112 },
+                { label: "XL", us: "10", uk: "14", maxWaist: 98, maxHip: 120 },
+                { label: "2XL", us: "12", uk: "16", maxWaist: 108, maxHip: 130 }
+            ];
+
+            var waistIndex = sizes.findIndex(function(s) { return waist <= s.maxWaist; });
+            var hipIndex = sizes.findIndex(function(s) { return hip <= s.maxHip; });
+
+            if (waistIndex === -1) waistIndex = 6; 
+            if (hipIndex === -1) hipIndex = 6; 
+
+            // Use the larger size
+            var finalIndex = Math.max(waistIndex, hipIndex);
+            var recommendedSize = sizes[finalIndex];
+
+            // 6. Determine Fit (Petite vs Standard)
+            // Cutoff 166cm
+            var fitType = (height < 166) ? "Petite Fit" : "Standard Fit";
+
+            // Edge Case: XXS only in Standard
+            if (finalIndex === 0 && fitType === "Petite Fit") {
+                fitType = "Standard Fit (Petite XXS unavailable)";
+            }
+
+            // 7. Success Output
+            calcResult.hidden = false;
+            calcResult.style.backgroundColor = "#eefbfb";
+            calcResult.style.borderColor = "#bfecec";
+            calcResult.innerHTML = "We recommend: <br><strong style='font-size:1.2em; display:block; margin-top:5px;'>" + recommendedSize.label + " (" + recommendedSize.us + " / UK " + recommendedSize.uk + ")</strong> <span style='display:block;margin-top:4px;'>in " + fitType + "</span>";
+        });
+    }
+
+    // --- Unit toggle logic ---
+    function setUnit(unit) {
+      unitButtons.forEach(function (btn) {
+        var isActive = btn.getAttribute('data-unit') === unit;
+        btn.classList.toggle('backalast-size-guide__unit-btn--active', isActive);
+        btn.setAttribute('aria-pressed', String(isActive));
+      });
+
+      // Update Table Cells
+      rangeCells.forEach(function (cell) {
+        var minCm = parseFloat(cell.getAttribute('data-min-cm'));
+        var maxCm = parseFloat(cell.getAttribute('data-max-cm'));
+        if (isNaN(minCm) || isNaN(maxCm)) return;
+        if (unit === 'cm') {
+          cell.textContent = minCm + ' - ' + maxCm;
+        } else {
+          var minIn = Math.round(minCm / 2.54);
+          var maxIn = Math.round(maxCm / 2.54);
+          cell.textContent = minIn + ' - ' + maxIn;
+        }
+      });
+
+      // Update Table Headers
+      unitLabels.forEach(function (th) {
+        var type = th.getAttribute('data-unit-label'); 
+        var labelText = (type === 'waist' ? 'Waist' : 'Hip');
+        th.textContent = labelText + (unit === 'cm' ? ' (cm)' : ' (inch)');
+      });
+
+      // Update Calculator Labels & Placeholders
+      if (unit === 'cm') {
+         if(calcLabelHeight) calcLabelHeight.textContent = 'Height (cm)';
+         if(calcLabelWaist) calcLabelWaist.textContent = 'Waist (cm)';
+         if(calcLabelHip) calcLabelHip.textContent = 'Hip (cm)';
+         if(calcHeightInput) calcHeightInput.placeholder = 'e.g. 168';
+         if(calcWaistInput) calcWaistInput.placeholder = 'e.g. 70';
+         if(calcHipInput) calcHipInput.placeholder = 'e.g. 95';
+      } else {
+         if(calcLabelHeight) calcLabelHeight.textContent = 'Height (in)';
+         if(calcLabelWaist) calcLabelWaist.textContent = 'Waist (in)';
+         if(calcLabelHip) calcLabelHip.textContent = 'Hip (in)';
+         if(calcHeightInput) calcHeightInput.placeholder = 'e.g. 66';
+         if(calcWaistInput) calcWaistInput.placeholder = 'e.g. 28';
+         if(calcHipInput) calcHipInput.placeholder = 'e.g. 38';
+      }
+    }
+
+    unitButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var unit = btn.getAttribute('data-unit');
+        setUnit(unit);
+      });
+    });
+
+    setUnit('cm');
+  })();
+</script>

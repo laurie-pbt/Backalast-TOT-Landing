@@ -8,11 +8,21 @@ import figureWhite from "@assets/Backalast_Figure_Only_White_1767909619909.png";
 import figureBlack from "@assets/Backalast_Figure_Only_1767909619909.png";
 import heroBanner from "@assets/3_16x9_1767909726386.png";
 
+interface SizeResult {
+  size: string;
+  us: string;
+  uk: string;
+  fitType: string;
+}
+
 export default function Landing() {
   const [openAccordion, setOpenAccordion] = useState<number | null>(null);
+  const [unit, setUnit] = useState<"cm" | "inch">("cm");
   const [height, setHeight] = useState("");
-  const [weight, setWeight] = useState("");
-  const [recommendedSize, setRecommendedSize] = useState<string | null>(null);
+  const [waist, setWaist] = useState("");
+  const [hip, setHip] = useState("");
+  const [sizeResult, setSizeResult] = useState<SizeResult | null>(null);
+  const [calcError, setCalcError] = useState<string | null>(null);
   const [techSectionVisible, setTechSectionVisible] = useState(false);
   const techSectionRef = useRef<HTMLDivElement>(null);
 
@@ -33,26 +43,81 @@ export default function Landing() {
     return () => observer.disconnect();
   }, []);
 
+  const sizes = [
+    { label: "XXS", us: "0", uk: "4", maxWaist: 60, maxHip: 84 },
+    { label: "XS", us: "2", uk: "6", maxWaist: 66, maxHip: 90 },
+    { label: "S", us: "4", uk: "8", maxWaist: 72, maxHip: 97 },
+    { label: "M", us: "6", uk: "10", maxWaist: 79, maxHip: 104 },
+    { label: "L", us: "8", uk: "12", maxWaist: 88, maxHip: 112 },
+    { label: "XL", us: "10", uk: "14", maxWaist: 98, maxHip: 120 },
+    { label: "2XL", us: "12", uk: "16", maxWaist: 108, maxHip: 130 }
+  ];
+
+  const sizeChartData = [
+    { size: "XXS", us: "0", uk: "4", waistMin: 55, waistMax: 60, hipMin: 78, hipMax: 84, note: "*" },
+    { size: "XS", us: "2", uk: "6", waistMin: 60, waistMax: 66, hipMin: 84, hipMax: 90 },
+    { size: "S", us: "4", uk: "8", waistMin: 66, waistMax: 72, hipMin: 90, hipMax: 97 },
+    { size: "M", us: "6", uk: "10", waistMin: 73, waistMax: 79, hipMin: 97, hipMax: 104 },
+    { size: "L", us: "8", uk: "12", waistMin: 80, waistMax: 88, hipMin: 105, hipMax: 112 },
+    { size: "XL", us: "10", uk: "14", waistMin: 89, waistMax: 98, hipMin: 113, hipMax: 120 },
+    { size: "2XL", us: "12", uk: "16", waistMin: 99, waistMax: 108, hipMin: 121, hipMax: 130 }
+  ];
+
   const calculateSize = () => {
-    const h = parseFloat(height);
-    const w = parseFloat(weight);
-    
-    if (isNaN(h) || isNaN(w)) {
-      setRecommendedSize(null);
+    let h = parseFloat(height);
+    let w = parseFloat(waist);
+    let hp = parseFloat(hip);
+
+    if (!h || !w || !hp) {
+      setCalcError("Please enter Height, Waist, and Hip measurements.");
+      setSizeResult(null);
       return;
     }
 
-    if (h < 155 || w < 45) {
-      setRecommendedSize("XS");
-    } else if (h < 165 || w < 55) {
-      setRecommendedSize("S");
-    } else if (h < 175 || w < 65) {
-      setRecommendedSize("M");
-    } else if (h < 185 || w < 80) {
-      setRecommendedSize("L");
-    } else {
-      setRecommendedSize("XL");
+    if (unit === "inch") {
+      h = h * 2.54;
+      w = w * 2.54;
+      hp = hp * 2.54;
     }
+
+    const minWaist = 50, minHip = 74;
+    const maxWaist = 115, maxHip = 135;
+
+    if (w < minWaist || hp < minHip || w > maxWaist || hp > maxHip) {
+      setCalcError("Your measurements are currently outside our available size range.");
+      setSizeResult(null);
+      return;
+    }
+
+    let waistIndex = sizes.findIndex(s => w <= s.maxWaist);
+    let hipIndex = sizes.findIndex(s => hp <= s.maxHip);
+
+    if (waistIndex === -1) waistIndex = 6;
+    if (hipIndex === -1) hipIndex = 6;
+
+    const finalIndex = Math.max(waistIndex, hipIndex);
+    const recommendedSize = sizes[finalIndex];
+
+    let fitType = h < 166 ? "Petite Fit" : "Standard Fit";
+
+    if (finalIndex === 0 && fitType === "Petite Fit") {
+      fitType = "Standard Fit";
+    }
+
+    setCalcError(null);
+    setSizeResult({
+      size: recommendedSize.label,
+      us: recommendedSize.us,
+      uk: recommendedSize.uk,
+      fitType
+    });
+  };
+
+  const formatRange = (min: number, max: number) => {
+    if (unit === "cm") {
+      return `${min} - ${max}`;
+    }
+    return `${Math.round(min / 2.54)} - ${Math.round(max / 2.54)}`;
   };
 
   const accordionItems = [
@@ -223,92 +288,183 @@ export default function Landing() {
         data-testid="fit-calculator-section"
       >
         <div className="max-w-5xl mx-auto px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-            <div>
-              <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-4 tracking-tight">
-                Find Your Fit
-              </h2>
-              <p className="text-black/60 font-body mb-8">
-                Enter your measurements for a personalized size recommendation.
-              </p>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-4 tracking-tight text-center">
+            Find Your Fit
+          </h2>
+          <p className="text-black/60 font-body mb-8 text-center">
+            Use the calculator or chart below to determine your fit.
+          </p>
+
+          <div className="flex justify-center mb-8">
+            <div className="inline-flex bg-white border-2 border-black" data-testid="unit-toggle">
+              <button
+                onClick={() => setUnit("cm")}
+                className={`px-6 py-3 uppercase tracking-widest text-xs font-semibold font-heading transition-colors ${
+                  unit === "cm" ? "bg-black text-white" : "bg-white text-black hover:bg-black/5"
+                }`}
+                data-testid="button-unit-cm"
+              >
+                Centimeter
+              </button>
+              <button
+                onClick={() => setUnit("inch")}
+                className={`px-6 py-3 uppercase tracking-widest text-xs font-semibold font-heading transition-colors ${
+                  unit === "inch" ? "bg-black text-white" : "bg-white text-black hover:bg-black/5"
+                }`}
+                data-testid="button-unit-inch"
+              >
+                Inch
+              </button>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div className="bg-white border-2 border-black p-8">
+              <h3 className="font-heading text-lg font-bold uppercase tracking-widest mb-6 pb-4 border-b-2 border-black">
+                Size Calculator
+              </h3>
               
-              <div className="space-y-8">
+              <div className="grid grid-cols-3 gap-4 mb-6">
                 <div>
-                  <label className="block text-sm uppercase tracking-widest font-semibold mb-3 font-heading">
-                    Height (cm)
+                  <label className="block text-xs uppercase tracking-widest font-semibold mb-2 font-heading">
+                    Height ({unit})
                   </label>
                   <input
                     type="number"
                     value={height}
                     onChange={(e) => setHeight(e.target.value)}
-                    placeholder="165"
+                    placeholder={unit === "cm" ? "168" : "66"}
                     className="w-full bg-transparent border-b-2 border-black py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body"
                     data-testid="input-height"
                   />
                 </div>
-                
                 <div>
-                  <label className="block text-sm uppercase tracking-widest font-semibold mb-3 font-heading">
-                    Weight (kg)
+                  <label className="block text-xs uppercase tracking-widest font-semibold mb-2 font-heading">
+                    Waist ({unit})
                   </label>
                   <input
                     type="number"
-                    value={weight}
-                    onChange={(e) => setWeight(e.target.value)}
-                    placeholder="55"
+                    value={waist}
+                    onChange={(e) => setWaist(e.target.value)}
+                    placeholder={unit === "cm" ? "70" : "28"}
                     className="w-full bg-transparent border-b-2 border-black py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body"
-                    data-testid="input-weight"
+                    data-testid="input-waist"
                   />
                 </div>
-                
-                <button
-                  onClick={calculateSize}
-                  className="bg-black text-white border-2 border-black px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300 w-full md:w-auto"
-                  data-testid="button-calculate"
-                >
-                  Calculate
-                </button>
+                <div>
+                  <label className="block text-xs uppercase tracking-widest font-semibold mb-2 font-heading">
+                    Hip ({unit})
+                  </label>
+                  <input
+                    type="number"
+                    value={hip}
+                    onChange={(e) => setHip(e.target.value)}
+                    placeholder={unit === "cm" ? "95" : "38"}
+                    className="w-full bg-transparent border-b-2 border-black py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body"
+                    data-testid="input-hip"
+                  />
+                </div>
               </div>
-            </div>
-            
-            <div className="flex items-center justify-center">
+
+              <button
+                onClick={calculateSize}
+                className="w-full bg-black text-white border-2 border-black px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
+                data-testid="button-calculate"
+              >
+                Calculate Size
+              </button>
+
               <AnimatePresence mode="wait">
-                {recommendedSize ? (
+                {calcError && (
                   <motion.div
-                    key="result"
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.9 }}
-                    className="text-center"
+                    initial={{ opacity: 0, y: -10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -10 }}
+                    className="mt-6 p-4 border-2 border-black/20 bg-white text-center"
+                    data-testid="calc-error"
                   >
-                    <div className="w-32 h-32 border-2 border-black flex items-center justify-center mb-4 mx-auto">
-                      <span 
-                        className="font-heading text-5xl font-bold"
-                        data-testid="text-recommended-size"
-                      >
-                        {recommendedSize}
-                      </span>
-                    </div>
-                    <p className="uppercase tracking-widest text-sm font-heading font-semibold">
-                      Recommended Size
+                    <p className="text-sm font-body text-black/70">{calcError}</p>
+                  </motion.div>
+                )}
+
+                {sizeResult && (
+                  <motion.div
+                    initial={{ opacity: 0, y: -10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: -10 }}
+                    className="mt-6 p-6 border-2 border-black bg-white text-center"
+                    data-testid="calc-result"
+                  >
+                    <p className="text-sm font-body text-black/60 mb-2">We recommend:</p>
+                    <p className="font-heading text-3xl font-bold uppercase tracking-tight" data-testid="text-recommended-size">
+                      {sizeResult.size}
+                    </p>
+                    <p className="text-sm font-body text-black/70 mt-1">
+                      US {sizeResult.us} / UK {sizeResult.uk}
+                    </p>
+                    <p className="text-sm font-body text-black/60 mt-2">
+                      in <span className="font-semibold">{sizeResult.fitType}</span>
                     </p>
                     <div className="flex items-center justify-center gap-2 mt-4 text-black/60">
                       <Check className="w-4 h-4" />
-                      <span className="text-sm font-body">Perfect fit guaranteed</span>
+                      <span className="text-xs font-body uppercase tracking-widest">Perfect fit guaranteed</span>
                     </div>
-                  </motion.div>
-                ) : (
-                  <motion.div
-                    key="placeholder"
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    exit={{ opacity: 0 }}
-                    className="w-32 h-32 border-2 border-dashed border-black/30 flex items-center justify-center"
-                  >
-                    <span className="text-black/30 font-heading text-lg">?</span>
                   </motion.div>
                 )}
               </AnimatePresence>
+
+              <p className="text-xs text-black/50 font-body mt-4 italic">
+                *We use your height to recommend Standard or Petite fit.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-heading text-lg font-bold uppercase tracking-widest mb-6 pb-4 border-b-2 border-black">
+                Size Chart
+              </h3>
+
+              <div className="mb-6 space-y-2">
+                <p className="text-sm font-body">
+                  <span className="font-semibold">Standard Fit:</span> Best for heights 166cm (5'5") and above.
+                </p>
+                <p className="text-sm font-body">
+                  <span className="font-semibold">Petite Fit:</span> Best for heights under 166cm (5'5"). Features a shorter inseam.
+                </p>
+              </div>
+
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm" data-testid="size-chart-table">
+                  <thead>
+                    <tr className="border-b-2 border-black">
+                      <th className="text-left py-3 pr-4 font-heading text-xs uppercase tracking-widest">Size</th>
+                      <th className="text-left py-3 pr-4 font-heading text-xs uppercase tracking-widest">US</th>
+                      <th className="text-left py-3 pr-4 font-heading text-xs uppercase tracking-widest">UK/AU</th>
+                      <th className="text-left py-3 pr-4 font-heading text-xs uppercase tracking-widest">Waist ({unit})</th>
+                      <th className="text-left py-3 font-heading text-xs uppercase tracking-widest">Hip ({unit})</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {sizeChartData.map((row, index) => (
+                      <tr 
+                        key={row.size} 
+                        className={index % 2 === 0 ? "bg-white" : "bg-black/5"}
+                        data-testid={`size-row-${row.size}`}
+                      >
+                        <td className="py-3 pr-4 font-semibold">
+                          {row.size}{row.note && <span className="text-black/50">*</span>}
+                        </td>
+                        <td className="py-3 pr-4">{row.us}</td>
+                        <td className="py-3 pr-4">{row.uk}</td>
+                        <td className="py-3 pr-4">{formatRange(row.waistMin, row.waistMax)}</td>
+                        <td className="py-3">{formatRange(row.hipMin, row.hipMax)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-black/50 font-body mt-4 italic">
+                *Size XXS is only available in Standard Fit.
+              </p>
             </div>
           </div>
         </div>

@@ -613,6 +613,54 @@ export default function Landing() {
       </section>
 
       <section 
+        className="py-20 md:py-32 bg-black text-white text-center relative overflow-hidden"
+        data-testid="guarantee-section"
+      >
+        <div 
+          className="absolute -inset-1/2 opacity-[0.08] pointer-events-none rotate-45"
+          aria-hidden="true"
+          style={{
+            backgroundImage: `url(${figureWhite})`,
+            backgroundSize: '8px',
+            backgroundRepeat: 'repeat',
+            width: '200%',
+            height: '200%',
+          }}
+        />
+        <div className="max-w-3xl mx-auto px-8 relative z-10">
+          <div className="w-20 h-20 border-2 border-white flex items-center justify-center mx-auto mb-8">
+            <span className="font-heading text-3xl font-bold">30</span>
+          </div>
+          <h2 className="font-heading text-3xl md:text-5xl font-bold uppercase mb-6 tracking-tight">
+            30-Day Risk-Free Trial
+          </h2>
+          <p className="text-white/70 font-body leading-relaxed mb-8 text-lg">
+            We're confident you'll love the Backalast Turnout Tights. Try them in class, feel the difference in your turnout, and experience the support for yourself. If they're not right for you, return them within 30 days for a full refund—no questions asked.
+          </p>
+          <div className="flex flex-wrap justify-center gap-8 md:gap-12 mt-10">
+            <div className="text-center">
+              <div className="w-12 h-12 border border-white/30 flex items-center justify-center mx-auto mb-3">
+                <Check className="w-6 h-6" />
+              </div>
+              <p className="text-xs uppercase tracking-widest font-heading">Free Returns</p>
+            </div>
+            <div className="text-center">
+              <div className="w-12 h-12 border border-white/30 flex items-center justify-center mx-auto mb-3">
+                <Check className="w-6 h-6" />
+              </div>
+              <p className="text-xs uppercase tracking-widest font-heading">Full Refund</p>
+            </div>
+            <div className="text-center">
+              <div className="w-12 h-12 border border-white/30 flex items-center justify-center mx-auto mb-3">
+                <Check className="w-6 h-6" />
+              </div>
+              <p className="text-xs uppercase tracking-widest font-heading">No Risk</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section 
         className="py-20 md:py-32 bg-[#0a0a0a] text-white"
         data-testid="faq-section"
       >

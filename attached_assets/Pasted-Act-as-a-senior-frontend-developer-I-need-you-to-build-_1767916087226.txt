@@ -1,0 +1,47 @@
+Act as a senior frontend developer. I need you to build a responsive FAQ Accordion section for a product landing page called "Backalast Turnout Tights".
+
+**Design References & Style:**
+1. **Theme:** High-end Dark Mode. Background should be dark (approx #121212 or #000000), text should be white (#FFFFFF) or off-white (#E5E5E5) for readability.
+2. **Layout:** A clean vertical list. Each question is a row.
+3. **Separators:** Thin, subtle grey horizontal lines between each FAQ item.
+4. **Typography:** Clean sans-serif font (like Inter, Roboto, or Helvetica Neue). The Questions should be bold/semibold. The Answers should be regular weight and slightly lighter in color.
+5. **Interaction:**
+   - The answers should be hidden by default.
+   - Clicking a question toggles the answer open/closed with a smooth slide-down animation.
+   - Include an icon on the right side of the question: A "+" when closed, transforming into an "x" or "-" when open.
+   - Cursor should change to a pointer on hover.
+
+**Tech Stack:**
+- HTML5
+- CSS3 (Modern Flexbox/Grid, transitions for the accordion effect)
+- Vanilla JavaScript (for the toggle logic)
+
+**Content to Insert:**
+Please use the following Q&A pairs for the content:
+
+Category: Product & Benefits
+Q: What are the Backalast Turnout Tights?
+A: The Backalast Turnout Tights are a world-first compression garment designed to aid ballet technique. Unlike standard tights, they feature a dual-layer compression system that provides tactile feedback to your glutes and hamstrings. This design helps you "find" and hold your turnout muscles, stabilizes the leg to prevent rolling in, and supports active recovery.
+
+Q: How do the tights help with turnout?
+A: The tights don’t "force" your legs into position—they teach your body to do it. The targeted compression panels create a sensory connection (proprioception) with your rotation muscles. This heightens your awareness of your alignment, encouraging you to engage your external rotators and maintain sustained turnout throughout your class.
+
+Q: How quickly will I see results?
+A: You will feel the feedback immediately. As soon as you put them on, the compression creates an awareness of your leg alignment. With consistent wear during class, this builds muscle memory, helping you maintain better turnout even when you aren't wearing the tights.
+
+Category: Fit & Wear
+Q: The tights feel really tight. Do I have the wrong size?
+A: These are compression tights, so they are designed to fit much more snugly than traditional ballet tights. A proper fit should take a little effort to pull on—this indicates the compression zones are active and sitting correctly against your muscles. If they are painful or restrict your circulation, you may need a larger size.
+
+Q: How long should I wear them?
+A: We recommend starting with one class (1–1.5 hours) to allow your body to adjust to the sensory feedback and compression. As you get used to the support, you can wear them for full days of training.
+
+Q: Will the compression lines show on stage?
+A: The tights feature a subtle, low-profile design. While they are perfect for class, rehearsals, and workshops, some strict classical examinations or performances may require traditional pink/black tights. We recommend checking with your artistic director for stage use.
+
+Category: Care & Policy
+Q: How do I care for my Turnout Tights?
+A: Machine wash on a cold, gentle cycle and lay flat to dry. Do not bleach, use fabric softeners, or tumble dry, as high heat can damage the compression fibres and silicone detailing.
+
+Q: What is the return policy?
+A: We offer a 30-Day Risk-Free Trial. You can dance in them, wash them, and see if they work for you. If you aren't satisfied, return them within 30 days for a refund.

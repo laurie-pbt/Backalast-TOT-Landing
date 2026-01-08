@@ -16,7 +16,7 @@ interface SizeResult {
 }
 
 export default function Landing() {
-  const [openAccordion, setOpenAccordion] = useState<number | null>(null);
+  const [openAccordion, setOpenAccordion] = useState<string | null>(null);
   const [unit, setUnit] = useState<"cm" | "inch">("cm");
   const [height, setHeight] = useState("");
   const [waist, setWaist] = useState("");
@@ -611,6 +611,182 @@ export default function Landing() {
           </div>
         </div>
       </section>
+
+      <section 
+        className="py-20 md:py-32 bg-[#0a0a0a] text-white"
+        data-testid="faq-section"
+      >
+        <div className="max-w-4xl mx-auto px-8">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
+            Frequently Asked Questions
+          </h2>
+          
+          <div className="mb-12">
+            <h3 className="font-heading text-sm uppercase tracking-widest text-white/50 mb-6">
+              Product & Benefits
+            </h3>
+            <div className="border-t border-white/20">
+              {[
+                {
+                  q: "What are the Backalast Turnout Tights?",
+                  a: "The Backalast Turnout Tights are a world-first compression garment designed to aid ballet technique. Unlike standard tights, they feature a dual-layer compression system that provides tactile feedback to your glutes and hamstrings. This design helps you \"find\" and hold your turnout muscles, stabilizes the leg to prevent rolling in, and supports active recovery."
+                },
+                {
+                  q: "How do the tights help with turnout?",
+                  a: "The tights don't \"force\" your legs into position—they teach your body to do it. The targeted compression panels create a sensory connection (proprioception) with your rotation muscles. This heightens your awareness of your alignment, encouraging you to engage your external rotators and maintain sustained turnout throughout your class."
+                },
+                {
+                  q: "How quickly will I see results?",
+                  a: "You will feel the feedback immediately. As soon as you put them on, the compression creates an awareness of your leg alignment. With consistent wear during class, this builds muscle memory, helping you maintain better turnout even when you aren't wearing the tights."
+                }
+              ].map((item, index) => (
+                <div 
+                  key={`product-${index}`}
+                  className="border-b border-white/20"
+                  data-testid={`faq-product-${index}`}
+                >
+                  <button
+                    onClick={() => setOpenAccordion(openAccordion === `product-${index}` ? null : `product-${index}`)}
+                    className="w-full flex items-center justify-between py-5 text-left hover:bg-white/5 transition-colors cursor-pointer"
+                    data-testid={`button-faq-product-${index}`}
+                  >
+                    <span className="font-heading font-semibold text-base pr-8">
+                      {item.q}
+                    </span>
+                    <span className="text-2xl font-light shrink-0 w-6 h-6 flex items-center justify-center">
+                      {openAccordion === `product-${index}` ? "−" : "+"}
+                    </span>
+                  </button>
+                  <AnimatePresence>
+                    {openAccordion === `product-${index}` && (
+                      <motion.div
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: "auto", opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.3 }}
+                        className="overflow-hidden"
+                      >
+                        <p className="pb-6 text-white/70 font-body leading-relaxed pr-12">
+                          {item.a}
+                        </p>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="mb-12">
+            <h3 className="font-heading text-sm uppercase tracking-widest text-white/50 mb-6">
+              Fit & Wear
+            </h3>
+            <div className="border-t border-white/20">
+              {[
+                {
+                  q: "The tights feel really tight. Do I have the wrong size?",
+                  a: "These are compression tights, so they are designed to fit much more snugly than traditional ballet tights. A proper fit should take a little effort to pull on—this indicates the compression zones are active and sitting correctly against your muscles. If they are painful or restrict your circulation, you may need a larger size."
+                },
+                {
+                  q: "How long should I wear them?",
+                  a: "We recommend starting with one class (1–1.5 hours) to allow your body to adjust to the sensory feedback and compression. As you get used to the support, you can wear them for full days of training."
+                },
+                {
+                  q: "Will the compression lines show on stage?",
+                  a: "The tights feature a subtle, low-profile design. While they are perfect for class, rehearsals, and workshops, some strict classical examinations or performances may require traditional pink/black tights. We recommend checking with your artistic director for stage use."
+                }
+              ].map((item, index) => (
+                <div 
+                  key={`fit-${index}`}
+                  className="border-b border-white/20"
+                  data-testid={`faq-fit-${index}`}
+                >
+                  <button
+                    onClick={() => setOpenAccordion(openAccordion === `fit-${index}` ? null : `fit-${index}`)}
+                    className="w-full flex items-center justify-between py-5 text-left hover:bg-white/5 transition-colors cursor-pointer"
+                    data-testid={`button-faq-fit-${index}`}
+                  >
+                    <span className="font-heading font-semibold text-base pr-8">
+                      {item.q}
+                    </span>
+                    <span className="text-2xl font-light shrink-0 w-6 h-6 flex items-center justify-center">
+                      {openAccordion === `fit-${index}` ? "−" : "+"}
+                    </span>
+                  </button>
+                  <AnimatePresence>
+                    {openAccordion === `fit-${index}` && (
+                      <motion.div
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: "auto", opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.3 }}
+                        className="overflow-hidden"
+                      >
+                        <p className="pb-6 text-white/70 font-body leading-relaxed pr-12">
+                          {item.a}
+                        </p>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <h3 className="font-heading text-sm uppercase tracking-widest text-white/50 mb-6">
+              Care & Policy
+            </h3>
+            <div className="border-t border-white/20">
+              {[
+                {
+                  q: "How do I care for my Turnout Tights?",
+                  a: "Machine wash on a cold, gentle cycle and lay flat to dry. Do not bleach, use fabric softeners, or tumble dry, as high heat can damage the compression fibres and silicone detailing."
+                },
+                {
+                  q: "What is the return policy?",
+                  a: "We offer a 30-Day Risk-Free Trial. You can dance in them, wash them, and see if they work for you. If you aren't satisfied, return them within 30 days for a refund."
+                }
+              ].map((item, index) => (
+                <div 
+                  key={`care-${index}`}
+                  className="border-b border-white/20"
+                  data-testid={`faq-care-${index}`}
+                >
+                  <button
+                    onClick={() => setOpenAccordion(openAccordion === `care-${index}` ? null : `care-${index}`)}
+                    className="w-full flex items-center justify-between py-5 text-left hover:bg-white/5 transition-colors cursor-pointer"
+                    data-testid={`button-faq-care-${index}`}
+                  >
+                    <span className="font-heading font-semibold text-base pr-8">
+                      {item.q}
+                    </span>
+                    <span className="text-2xl font-light shrink-0 w-6 h-6 flex items-center justify-center">
+                      {openAccordion === `care-${index}` ? "−" : "+"}
+                    </span>
+                  </button>
+                  <AnimatePresence>
+                    {openAccordion === `care-${index}` && (
+                      <motion.div
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: "auto", opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.3 }}
+                        className="overflow-hidden"
+                      >
+                        <p className="pb-6 text-white/70 font-body leading-relaxed pr-12">
+                          {item.a}
+                        </p>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       <div className="h-24 md:h-20" />
       <div 
         className="fixed bottom-0 left-0 right-0 z-50 bg-white border-t-2 border-black"

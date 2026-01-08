@@ -102,13 +102,6 @@ export default function Landing() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
         </div>
         
-        <img 
-          src={figureWhite}
-          alt=""
-          className="absolute right-8 md:right-16 lg:right-24 top-1/2 -translate-y-1/2 h-[50vh] md:h-[60vh] opacity-10 pointer-events-none"
-          aria-hidden="true"
-        />
-        
         <div className="relative z-10 p-8 md:p-16 lg:p-24 max-w-3xl">
           <h1 
             className="font-heading text-5xl md:text-6xl lg:text-7xl font-bold uppercase text-white tracking-tight leading-none mb-4"

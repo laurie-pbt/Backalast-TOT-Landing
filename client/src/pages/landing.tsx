@@ -471,10 +471,21 @@ export default function Landing() {
       </section>
 
       <section 
-        className="py-20 md:py-32 bg-white"
+        className="py-20 md:py-32 bg-white relative overflow-hidden"
         data-testid="visual-proof-section"
       >
-        <div className="max-w-6xl mx-auto px-8">
+        <div 
+          className="absolute inset-0 pointer-events-none opacity-[0.04]"
+          style={{
+            backgroundImage: `url(${figureBlack})`,
+            backgroundSize: '8px 8px',
+            backgroundRepeat: 'repeat',
+            transform: 'rotate(45deg) scale(3)',
+            transformOrigin: 'center center'
+          }}
+          aria-hidden="true"
+        />
+        <div className="max-w-6xl mx-auto px-8 relative z-10">
           <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
             Visual Proof
           </h2>

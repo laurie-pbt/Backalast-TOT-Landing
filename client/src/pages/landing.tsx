@@ -475,15 +475,15 @@ export default function Landing() {
         data-testid="visual-proof-section"
       >
         <div 
-          className="absolute inset-0 pointer-events-none opacity-[0.025]"
+          className="absolute -inset-1/2 opacity-[0.06] pointer-events-none rotate-45"
+          aria-hidden="true"
           style={{
             backgroundImage: `url(${figureBlack})`,
-            backgroundSize: '4px 4px',
+            backgroundSize: '8px',
             backgroundRepeat: 'repeat',
-            transform: 'rotate(45deg) scale(6)',
-            transformOrigin: 'center center'
+            width: '200%',
+            height: '200%',
           }}
-          aria-hidden="true"
         />
         <div className="max-w-6xl mx-auto px-8 relative z-10">
           <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">

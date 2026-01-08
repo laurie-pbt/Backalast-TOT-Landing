@@ -149,7 +149,7 @@ export default function Landing() {
                     <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Activation</p>
                     <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Zone</p>
                   </div>
-                  <div className="w-16 h-px bg-gradient-to-r from-transparent via-cyan-400 to-cyan-400"></div>
+                  <div className="w-16 h-px bg-gradient-to-r from-transparent via-neutral-400 to-neutral-300"></div>
                 </div>
                 
                 <div className="absolute top-[45%] left-0 flex items-center">
@@ -157,7 +157,7 @@ export default function Landing() {
                     <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Hamstring</p>
                     <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Guide</p>
                   </div>
-                  <div className="w-20 h-px bg-gradient-to-r from-transparent via-cyan-400 to-cyan-400"></div>
+                  <div className="w-20 h-px bg-gradient-to-r from-transparent via-neutral-400 to-neutral-300"></div>
                 </div>
                 
                 <div className="absolute top-[70%] left-0 flex items-center">
@@ -166,7 +166,7 @@ export default function Landing() {
                     <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Compression</p>
                     <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Layer</p>
                   </div>
-                  <div className="w-12 h-px bg-gradient-to-r from-transparent via-cyan-400 to-cyan-400"></div>
+                  <div className="w-12 h-px bg-gradient-to-r from-transparent via-neutral-400 to-neutral-300"></div>
                 </div>
               </div>
             </div>
@@ -184,15 +184,15 @@ export default function Landing() {
               
               <ul className="space-y-3 mb-10">
                 <li className="flex items-center gap-3">
-                  <span className="w-2 h-2 bg-cyan-400"></span>
+                  <span className="w-2 h-2 bg-neutral-300"></span>
                   <span className="text-sm font-body text-white/90">Glute Activation Zone</span>
                 </li>
                 <li className="flex items-center gap-3">
-                  <span className="w-2 h-2 bg-cyan-400"></span>
+                  <span className="w-2 h-2 bg-neutral-300"></span>
                   <span className="text-sm font-body text-white/90">Hamstring Guide</span>
                 </li>
                 <li className="flex items-center gap-3">
-                  <span className="w-2 h-2 bg-cyan-400"></span>
+                  <span className="w-2 h-2 bg-neutral-300"></span>
                   <span className="text-sm font-body text-white/90">Dual Compression Layer</span>
                 </li>
               </ul>

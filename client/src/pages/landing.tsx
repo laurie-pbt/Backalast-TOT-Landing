@@ -745,7 +745,7 @@ export default function Landing() {
                 },
                 {
                   q: "What is the return policy?",
-                  a: "We offer a 30-Day Risk-Free Trial. You can dance in them, wash them, and see if they work for you. If you aren't satisfied, return them within 30 days for a refund."
+                  a: "We offer a 30-day risk-free trial. You have 30 calendar days from the date of delivery to try the Backalast Turnout Tights. If it's not right for you, you may return it for a full refund or exchange, provided the tags are attached and the garment is unwashed, undamaged, and free of any marks, odours, or signs of wear."
                 }
               ].map((item, index) => (
                 <div 

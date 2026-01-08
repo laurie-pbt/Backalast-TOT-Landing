@@ -603,11 +603,10 @@ export default function Landing() {
                 data-testid="logo-brand-section"
               />
               <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-6 tracking-tight leading-tight">
-                Research & Development You Can Trust
+                Built on the Legacy of the Backalast Jacket
               </h2>
               <p className="text-black/60 font-body leading-relaxed mb-8">
-                Developed in collaboration with elite ballet companies and sports physiotherapists. 
-                Two years of research. Hundreds of prototypes. One perfect product.
+                We spent four years perfecting the Backalast Jacket, proving that the right compression can transform a dancer's posture. Now, we've brought that expertise to your legs. By applying the same rigorous R&D principles, we've created the Turnout Tights—designed to aid your turnout with the same level of support we brought to your upper body.
               </p>
               <a 
                 href="#"

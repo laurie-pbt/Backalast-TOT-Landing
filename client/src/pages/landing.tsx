@@ -125,10 +125,17 @@ export default function Landing() {
         className="bg-black text-white py-20 md:py-32 relative overflow-hidden"
         data-testid="tech-anatomy-section"
       >
-        <img 
-          src={figureWhite}
-          alt=""
-          className="absolute right-0 top-1/2 -translate-y-1/2 h-[80%] opacity-[0.05] pointer-events-none"
+        <div 
+          className="absolute inset-0 opacity-[0.04] pointer-events-none"
+          aria-hidden="true"
+          style={{
+            backgroundImage: `url(${figureWhite})`,
+            backgroundSize: '120px',
+            backgroundRepeat: 'repeat',
+          }}
+        />
+        <div 
+          className="absolute inset-0 bg-gradient-to-r from-transparent via-black/80 to-black pointer-events-none"
           aria-hidden="true"
         />
         <div className="max-w-6xl mx-auto px-8 relative z-10">

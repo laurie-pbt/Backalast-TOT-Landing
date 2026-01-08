@@ -129,6 +129,86 @@ export default function Landing() {
       </section>
 
       <section 
+        className="bg-black text-white py-20 md:py-32 relative overflow-hidden"
+        data-testid="tech-anatomy-section"
+      >
+        <div className="max-w-6xl mx-auto px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+            <div className="relative flex justify-center">
+              <div className="relative">
+                <img 
+                  src="https://placehold.co/400x500/0a0a0a/1a1a1a?text=Tech+Diagram+Image"
+                  alt="Backalast Tech Diagram"
+                  className="w-full max-w-sm"
+                  data-testid="img-tech-anatomy"
+                />
+                
+                <div className="absolute top-[20%] left-0 flex items-center">
+                  <div className="text-right pr-3">
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Glute</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Activation</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Zone</p>
+                  </div>
+                  <div className="w-16 h-px bg-gradient-to-r from-transparent via-cyan-400 to-cyan-400"></div>
+                </div>
+                
+                <div className="absolute top-[45%] left-0 flex items-center">
+                  <div className="text-right pr-3">
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Hamstring</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Guide</p>
+                  </div>
+                  <div className="w-20 h-px bg-gradient-to-r from-transparent via-cyan-400 to-cyan-400"></div>
+                </div>
+                
+                <div className="absolute top-[70%] left-0 flex items-center">
+                  <div className="text-right pr-3">
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Dual</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Compression</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Layer</p>
+                  </div>
+                  <div className="w-12 h-px bg-gradient-to-r from-transparent via-cyan-400 to-cyan-400"></div>
+                </div>
+              </div>
+            </div>
+            
+            <div>
+              <p className="text-xs uppercase tracking-widest text-white/50 mb-4 font-heading">
+                Tech Spec Diagram
+              </p>
+              <h2 className="font-heading text-4xl md:text-5xl font-bold uppercase tracking-tight mb-6 leading-tight">
+                Engineered for Anatomy.
+              </h2>
+              <p className="text-white/70 font-body leading-relaxed mb-8 max-w-md">
+                Engineered for compression tights onto anatomically with 3D printed silicone zones for activating actions.
+              </p>
+              
+              <ul className="space-y-3 mb-10">
+                <li className="flex items-center gap-3">
+                  <span className="w-2 h-2 bg-cyan-400"></span>
+                  <span className="text-sm font-body text-white/90">Glute Activation Zone</span>
+                </li>
+                <li className="flex items-center gap-3">
+                  <span className="w-2 h-2 bg-cyan-400"></span>
+                  <span className="text-sm font-body text-white/90">Hamstring Guide</span>
+                </li>
+                <li className="flex items-center gap-3">
+                  <span className="w-2 h-2 bg-cyan-400"></span>
+                  <span className="text-sm font-body text-white/90">Dual Compression Layer</span>
+                </li>
+              </ul>
+              
+              <button 
+                className="bg-transparent text-white border-2 border-white px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
+                data-testid="button-estimated-date"
+              >
+                Estimated Date
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section 
         className="bg-[#F5F5F5] py-20 md:py-32 relative overflow-hidden"
         data-testid="timeline-section"
       >

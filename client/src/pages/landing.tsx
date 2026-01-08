@@ -190,21 +190,21 @@ export default function Landing() {
                   <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
                   <div>
                     <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Glute Activation:</span>
-                    <span className="text-sm font-body text-white/70 ml-2">3D-printed cues for instant feedback.</span>
+                    <span className="text-sm font-body text-white/70 ml-2">Targeted compression layers engage the glutes to support sustained external rotation.</span>
                   </div>
                 </li>
                 <li className="flex items-start gap-4">
                   <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
                   <div>
                     <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Hamstring Guide:</span>
-                    <span className="text-sm font-body text-white/70 ml-2">Prevents rolling for better tracking.</span>
+                    <span className="text-sm font-body text-white/70 ml-2">Strategic tension zones stabilize the leg to prevent inward rolling.</span>
                   </div>
                 </li>
                 <li className="flex items-start gap-4">
                   <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
                   <div>
                     <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Dual Compression:</span>
-                    <span className="text-sm font-body text-white/70 ml-2">Medical-grade support for active recovery.</span>
+                    <span className="text-sm font-body text-white/70 ml-2">Medical-grade gradient support reduces fatigue and powers active recovery.</span>
                   </div>
                 </li>
               </ul>

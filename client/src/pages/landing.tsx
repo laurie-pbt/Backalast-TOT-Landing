@@ -6,6 +6,7 @@ import logoWhite from "@assets/Backalast_Logo_WHITE_1767909619909.png";
 import logoBlack from "@assets/logo_backalast_1767909619910.png";
 import figureWhite from "@assets/Backalast_Figure_Only_White_1767909619909.png";
 import figureBlack from "@assets/Backalast_Figure_Only_1767909619909.png";
+import heroBanner from "@assets/3_16x9_1767909726386.png";
 
 export default function Landing() {
   const [openAccordion, setOpenAccordion] = useState<number | null>(null);
@@ -95,10 +96,10 @@ export default function Landing() {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: "url('https://placehold.co/1920x1080/1a1a1a/333333?text=Hero+Image+-+Dancer+in+Tights')"
+            backgroundImage: `url(${heroBanner})`
           }}
         >
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
         </div>
         
         <img 

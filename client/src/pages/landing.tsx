@@ -634,15 +634,18 @@ export default function Landing() {
           <h2 className="font-heading text-3xl md:text-5xl font-bold uppercase mb-6 tracking-tight">
             30-Day Risk-Free Trial
           </h2>
-          <p className="text-white/70 font-body leading-relaxed mb-8 text-lg">
-            We're confident you'll love the Backalast Turnout Tights. Try them in class, feel the difference in your turnout, and experience the support for yourself. If they're not right for you, return them within 30 days for a full refund—no questions asked.
+          <p className="text-white/70 font-body leading-relaxed mb-4 text-lg">
+            We're confident you'll love the Backalast Turnout Tights. Try them in class, feel the difference in your turnout, and experience the support for yourself. If they're not right for you, return them within 30 days for a full refund.
+          </p>
+          <p className="text-white/50 font-body text-sm">
+            Customer is responsible for return shipping. Please review our FAQ and Returns Policy for full terms and conditions.
           </p>
           <div className="flex flex-wrap justify-center gap-8 md:gap-12 mt-10">
             <div className="text-center">
               <div className="w-12 h-12 border border-white/30 flex items-center justify-center mx-auto mb-3">
                 <Check className="w-6 h-6" />
               </div>
-              <p className="text-xs uppercase tracking-widest font-heading">Free Returns</p>
+              <p className="text-xs uppercase tracking-widest font-heading">Easy Returns</p>
             </div>
             <div className="text-center">
               <div className="w-12 h-12 border border-white/30 flex items-center justify-center mx-auto mb-3">

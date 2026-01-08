@@ -1,0 +1,64 @@
+Build a high-converting Pre-Order Landing Page for "Backalast Turnout Tights".
+
+**CRITICAL DESIGN REFERENCE:**
+Mimic the exact UX and Design Language of this page: https://pbtstore.com/products/backalast
+(Use this reference for button styles, font weights, and the "technical" spacing).
+
+**Tech Stack:**
+- HTML5
+- Tailwind CSS (Import via CDN)
+- Vanilla JavaScript (for sizing logic and sticky elements)
+- Google Fonts: Import 'Archivo' (Headers) and 'Inter' (Body) to match the PBT brand.
+
+**Design System (The "PBT Concept" Look):**
+- **Buttons:** Sharp corners (rounded-none), Uppercase, Tracking-widest, Thick border (2px).
+- **Inputs:** No background box. Only a bottom border (border-b-2 border-black).
+- **Colors:** White (#FFF), Black (#000), Platinum (#F5F5F5).
+- **Sticky UX:** A "Buy Bar" must stick to the bottom of the screen on mobile/tablet.
+
+**Section Breakdown (Execute in this order):**
+
+1. **Sticky Top Announcement:**
+   - Black background, White text.
+   - Text: "🌍 Global Pre-Order: Secure for June 2026 with 50% Deposit."
+
+2. **Hero Section (Full Screen):**
+   - Background Image (Cover).
+   - Text overlay: Bottom-Left aligned.
+   - H1: "MASTER YOUR ALIGNMENT." (Text-5xl, Uppercase, Bold).
+   - Sub: "3D-Printed Silicone Technology."
+   - Button: "PRE-ORDER PRIORITY ACCESS" (Solid Black).
+
+3. **Pre-Order Timeline (The "Process" Block):**
+   - Background: #F5F5F5.
+   - Layout: 3-Column Grid with Icons.
+   - Headers: RESERVE / RELAX / RECEIVE.
+   - Distinctive Feature: Use vertical separator lines between columns (like the reference site).
+
+4. **Tech-Spec Diagram (The "Hotspot" Animation):**
+   - **Crucial:** Replicate the "Backalast" technical diagrams.
+   - Place a central image of leggings.
+   - CSS Animation: Draw lines (using SVG or div borders) connecting specific points on the leggings to text labels ("Glute Activation", "Hamstring Guide").
+   - These lines should animate/grow when the user scrolls to this section.
+
+5. **Benefits (Accordion Style):**
+   - Do not use a grid. Use expandable "Accordion" rows to mimic the reference product page details.
+   - Rows: "Targeted Turnout", "Dual Compression", "Active Recovery".
+   - Interaction: Click row > Slide down text.
+
+6. **Interactive Fit Calculator:**
+   - Layout: Split 50/50.
+   - Style: Minimalist. Inputs are just lines (border-b), no boxes.
+   - Logic: User inputs Height/Weight -> Click "Calculate" -> Show "Recommended Size: M".
+
+7. **Brand Authority (Split Layout):**
+   - Left: Image of the **Backalast Jacket** (to link the products).
+   - Right: Text "Research and Development you can trust."
+
+8. **Sticky Bottom CTA (The "Concept" Theme Footer):**
+   - Fixed to bottom of viewport (`fixed bottom-0 w-full`).
+   - Content: Price "$119 AUD" (Left) | Button "SECURE PRE-ORDER" (Right).
+   - Z-Index: High, so it floats above content.
+
+**Assets:**
+- Use placeholders from https://placehold.co (Label them clearly: "Hero", "Tech Leggings", "Jacket").

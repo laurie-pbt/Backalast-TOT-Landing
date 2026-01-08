@@ -2,6 +2,11 @@ import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, Check } from "lucide-react";
 
+import logoWhite from "@assets/Backalast_Logo_WHITE_1767909619909.png";
+import logoBlack from "@assets/logo_backalast_1767909619910.png";
+import figureWhite from "@assets/Backalast_Figure_Only_White_1767909619909.png";
+import figureBlack from "@assets/Backalast_Figure_Only_1767909619909.png";
+
 export default function Landing() {
   const [openAccordion, setOpenAccordion] = useState<number | null>(null);
   const [height, setHeight] = useState("");
@@ -67,12 +72,20 @@ export default function Landing() {
   return (
     <div className="min-h-screen bg-white">
       <div 
-        className="fixed top-0 left-0 right-0 z-50 bg-black text-white py-3 text-center"
+        className="fixed top-0 left-0 right-0 z-50 bg-black text-white py-3"
         data-testid="announcement-bar"
       >
-        <p className="text-sm tracking-widest uppercase font-body">
-          🌍 Global Pre-Order: Secure for June 2026 with 50% Deposit
-        </p>
+        <div className="max-w-6xl mx-auto px-8 flex items-center justify-between">
+          <img 
+            src={logoWhite} 
+            alt="Backalast" 
+            className="h-6 md:h-8"
+            data-testid="logo-header"
+          />
+          <p className="text-xs md:text-sm tracking-widest uppercase font-body">
+            🌍 Global Pre-Order: June 2026
+          </p>
+        </div>
       </div>
 
       <section 
@@ -87,6 +100,13 @@ export default function Landing() {
         >
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
         </div>
+        
+        <img 
+          src={figureWhite}
+          alt=""
+          className="absolute right-8 md:right-16 lg:right-24 top-1/2 -translate-y-1/2 h-[50vh] md:h-[60vh] opacity-10 pointer-events-none"
+          aria-hidden="true"
+        />
         
         <div className="relative z-10 p-8 md:p-16 lg:p-24 max-w-3xl">
           <h1 
@@ -108,10 +128,16 @@ export default function Landing() {
       </section>
 
       <section 
-        className="bg-[#F5F5F5] py-20 md:py-32"
+        className="bg-[#F5F5F5] py-20 md:py-32 relative overflow-hidden"
         data-testid="timeline-section"
       >
-        <div className="max-w-6xl mx-auto px-8">
+        <img 
+          src={figureBlack}
+          alt=""
+          className="absolute -left-20 top-1/2 -translate-y-1/2 h-[400px] opacity-[0.03] pointer-events-none"
+          aria-hidden="true"
+        />
+        <div className="max-w-6xl mx-auto px-8 relative z-10">
           <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
             The Process
           </h2>
@@ -425,10 +451,16 @@ export default function Landing() {
       </section>
 
       <section 
-        className="py-20 md:py-32 bg-[#F5F5F5]"
+        className="py-20 md:py-32 bg-[#F5F5F5] relative overflow-hidden"
         data-testid="brand-authority-section"
       >
-        <div className="max-w-6xl mx-auto px-8">
+        <img 
+          src={figureBlack}
+          alt=""
+          className="absolute -right-32 bottom-0 h-[500px] opacity-[0.03] pointer-events-none"
+          aria-hidden="true"
+        />
+        <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div>
               <img 
@@ -440,6 +472,12 @@ export default function Landing() {
             </div>
             
             <div>
+              <img 
+                src={logoBlack}
+                alt="Backalast"
+                className="h-10 mb-6"
+                data-testid="logo-brand-section"
+              />
               <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-6 tracking-tight leading-tight">
                 Research & Development You Can Trust
               </h2>
@@ -466,11 +504,19 @@ export default function Landing() {
         data-testid="sticky-buy-bar"
       >
         <div className="max-w-6xl mx-auto px-8 py-4 flex items-center justify-between">
-          <div>
-            <p className="font-heading text-2xl font-bold">$119 AUD</p>
-            <p className="text-xs text-black/60 uppercase tracking-widest font-body">
-              50% Deposit Today
-            </p>
+          <div className="flex items-center gap-4">
+            <img 
+              src={figureBlack}
+              alt=""
+              className="h-10 hidden md:block"
+              aria-hidden="true"
+            />
+            <div>
+              <p className="font-heading text-xl md:text-2xl font-bold">$119 AUD</p>
+              <p className="text-xs text-black/60 uppercase tracking-widest font-body">
+                50% Deposit Today
+              </p>
+            </div>
           </div>
           
           <button 

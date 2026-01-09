@@ -490,15 +490,15 @@ export default function Landing() {
                 <p className="font-heading text-xs lg:text-sm font-bold uppercase tracking-widest text-white mb-1">Inner Core</p>
                 <p className="text-white/60 text-xs max-w-[180px]">Sweat-wicking grip layer that locks to the skin without stickiness.</p>
               </div>
-              <div className="relative">
+              <div className="relative group cursor-pointer">
                 {/* Connecting line - left */}
-                <div className="absolute right-full top-1/2 w-8 h-px bg-white/60 hidden md:block" />
+                <div className="absolute right-full top-1/2 w-6 h-px bg-white/40 hidden md:block mr-2" />
                 {/* Lens circle with inner core image */}
-                <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)]">
+                <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
                   <img 
                     src={innerCoreImage}
                     alt="Inner core fabric detail"
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
                   />
                 </div>
               </div>
@@ -514,15 +514,15 @@ export default function Landing() {
                 <p className="font-heading text-xs font-bold uppercase tracking-widest text-white mb-1">Outer Shell</p>
                 <p className="text-white/60 text-xs max-w-[140px]">Matte compression shield.</p>
               </div>
-              <div className="relative">
+              <div className="relative group cursor-pointer">
                 {/* Connecting line - right */}
-                <div className="absolute left-full top-1/2 w-8 h-px bg-white/60 hidden md:block" />
+                <div className="absolute left-full top-1/2 w-6 h-px bg-white/40 hidden md:block ml-2" />
                 {/* Lens circle with outer shell image */}
-                <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)]">
+                <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
                   <img 
                     src={outerShellImage}
                     alt="Outer shell fabric detail"
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
                   />
                 </div>
               </div>

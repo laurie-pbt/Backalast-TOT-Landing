@@ -811,24 +811,32 @@ export default function Landing() {
           aria-hidden="true"
         />
         <div className="max-w-6xl mx-auto px-8 relative z-10">
-          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-4 tracking-tight">
             The Pre-Order Process
           </h2>
+          <p className="text-center text-black/60 font-body mb-16">3 easy steps to secure your Turnout Tights</p>
           
-          {/* Progress line connecting the steps */}
-          <div className="hidden md:block absolute top-[140px] left-1/2 -translate-x-1/2 w-2/3 h-px bg-black/10" />
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+          <div className="grid grid-cols-1 md:grid-cols-3 relative">
             {[
-              { icon: CalendarCheck, title: "RESERVE", desc: "Secure your pair with a 50% deposit. Priority access guaranteed.", detail: "Instant confirmation" },
-              { icon: Package, title: "CRAFTED", desc: "We manufacture your order with precision. Updates sent monthly.", detail: "8-10 week production" },
-              { icon: Truck, title: "DELIVERED", desc: "Your Backalast Tights arrive. Pay remaining balance on delivery.", detail: "Free express shipping" }
+              { icon: CalendarCheck, title: "RESERVE", desc: "Secure your pair with a 50% deposit. Priority access guaranteed.", detail: "Step 1" },
+              { icon: Package, title: "CRAFTED", desc: "Your order is taken and preferred sizing is reserved as part of the production run. You'll be notified when your pre-order is fulfilled and dispatched.", detail: "Step 2" },
+              { icon: Truck, title: "DELIVERED", desc: "Delivered by our trusted worldwide fulfilment network. Pay the remaining balance when your order is fulfilled from the warehouse.", detail: "Step 3" }
             ].map((item, index) => (
               <div 
                 key={index} 
-                className="relative text-center px-6 py-10 group cursor-pointer transition-all duration-300 hover:bg-black/[0.02] border-2 border-transparent hover:border-black/10"
+                className="relative text-center px-6 py-10 group cursor-pointer transition-all duration-300 hover:bg-black/[0.02]"
                 data-testid={`timeline-step-${index + 1}`}
               >
+                {/* Dividing line */}
+                {index < 2 && (
+                  <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 w-px h-32 bg-black/20" />
+                )}
+                
+                {/* Step indicator */}
+                <span className="text-xs font-heading uppercase tracking-widest text-black/40 mb-4 block">
+                  {item.detail}
+                </span>
+                
                 {/* Icon container */}
                 <div className="w-16 h-16 mx-auto mb-6 border-2 border-black flex items-center justify-center transition-all duration-300 group-hover:bg-black group-hover:text-white">
                   <item.icon className="w-7 h-7" strokeWidth={1.5} />
@@ -837,12 +845,9 @@ export default function Landing() {
                 <h3 className="font-heading text-lg font-bold uppercase tracking-widest mb-3">
                   {item.title}
                 </h3>
-                <p className="text-sm text-black/60 font-body leading-relaxed max-w-xs mx-auto mb-4">
+                <p className="text-sm text-black/60 font-body leading-relaxed max-w-xs mx-auto">
                   {item.desc}
                 </p>
-                <span className="text-xs font-heading uppercase tracking-widest text-black/40 border-b border-black/20 pb-1">
-                  {item.detail}
-                </span>
               </div>
             ))}
           </div>

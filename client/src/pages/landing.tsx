@@ -18,6 +18,10 @@ import logoMissouri from "@assets/Missouri_State_Logo_1767916956983.png";
 import logoMacquarie from "@assets/Macquarie_University_Logo_1767916956983.png";
 import logoBloch from "@assets/Bloch_Logo_1767916956983.png";
 
+import proofHipStability from "@assets/2_9x16_1767917833233.png";
+import proofKneeSupport from "@assets/10_9x16_1767917856018.png";
+import proofGluteEngagement from "@assets/12_1x1_(1)_1767917875245.png";
+
 interface SizeResult {
   size: string;
   us: string;
@@ -493,22 +497,22 @@ export default function Landing() {
         />
         <div className="max-w-6xl mx-auto px-8 relative z-10">
           <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
-            Visual Proof
+            Support in Every Move
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { 
                 label: "Hip Stability", 
-                image: "https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=400&h=500&fit=crop&crop=center"
+                image: proofHipStability
               },
               { 
-                label: "Knee Safety", 
-                image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&h=500&fit=crop&crop=center"
+                label: "Knee Support", 
+                image: proofKneeSupport
               },
               { 
                 label: "Glute Engagement", 
-                image: "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?w=400&h=500&fit=crop&crop=center"
+                image: proofGluteEngagement
               }
             ].map((item, index) => (
               <motion.div

@@ -318,7 +318,7 @@ export default function Landing() {
                 <span>Tights</span>
               </div>
               <div className="px-3 py-2 md:px-4 md:py-3 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center flex items-center justify-center">
-                <img src={logoWhite} alt="Backalast" className="h-6 md:h-8" />
+                <img src={logoWhite} alt="Backalast" className="h-7 md:h-10" />
               </div>
             </div>
             

@@ -864,11 +864,11 @@ export default function Landing() {
               />
             </div>
             
-            <div>
+            <div className="text-center">
               <img 
                 src={logoWhite}
                 alt="Backalast"
-                className="h-16 md:h-20 mb-8"
+                className="h-16 md:h-20 mb-8 mx-auto"
                 data-testid="logo-brand-section"
               />
               <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-6 tracking-tight leading-tight">

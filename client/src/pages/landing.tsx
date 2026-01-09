@@ -21,6 +21,7 @@ import logoBloch from "@assets/Bloch_Logo_1767916956983.png";
 import proofHipStability from "@assets/2_9x16_1767919804220.png";
 import proofKneeSupport from "@assets/10_9x16_1767919804219.png";
 import proofGluteEngagement from "@assets/12_1x1_(1)_1767919804220.png";
+import fabricTexture from "@assets/4_1x1_1767924981254.png";
 
 interface SizeResult {
   size: string;
@@ -455,12 +456,14 @@ export default function Landing() {
         className="relative py-20 md:py-28 bg-black overflow-hidden"
         data-testid="experience-difference-section"
       >
-        {/* Dark fabric texture background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-neutral-900 via-black to-neutral-800">
-          <div className="absolute inset-0 opacity-30" style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E")`,
-            backgroundSize: '200px 200px'
-          }} />
+        {/* Fabric image background - zoomed in on texture */}
+        <div className="absolute inset-0">
+          <img 
+            src={fabricTexture}
+            alt=""
+            className="w-full h-full object-cover scale-150 object-top opacity-60"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/70" />
         </div>
 
         <div className="relative z-10 max-w-5xl mx-auto px-8">
@@ -485,9 +488,13 @@ export default function Landing() {
               <div className="relative">
                 {/* Connecting line - left */}
                 <div className="absolute right-full top-1/2 w-8 h-px bg-white/60 hidden md:block" />
-                {/* Lens circle */}
-                <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white/80 bg-white/5 backdrop-blur-sm flex items-center justify-center shadow-[inset_0_0_30px_rgba(255,255,255,0.1)]">
-                  <div className="w-16 h-16 lg:w-24 lg:h-24 rounded-full bg-gradient-to-br from-neutral-600 to-neutral-900 border border-white/30 shadow-inner" />
+                {/* Lens circle with zoomed fabric */}
+                <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)]">
+                  <img 
+                    src={fabricTexture}
+                    alt="Inner core fabric detail"
+                    className="w-full h-full object-cover scale-[3] object-[30%_20%] brightness-90"
+                  />
                 </div>
               </div>
               <div className="text-left md:hidden">
@@ -505,9 +512,13 @@ export default function Landing() {
               <div className="relative">
                 {/* Connecting line - right */}
                 <div className="absolute left-full top-1/2 w-8 h-px bg-white/60 hidden md:block" />
-                {/* Lens circle */}
-                <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white/80 bg-white/5 backdrop-blur-sm flex items-center justify-center shadow-[inset_0_0_30px_rgba(255,255,255,0.1)]">
-                  <div className="w-16 h-16 lg:w-24 lg:h-24 rounded-full bg-gradient-to-br from-neutral-500 to-neutral-700 border border-white/30 shadow-inner" />
+                {/* Lens circle with zoomed fabric */}
+                <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)]">
+                  <img 
+                    src={fabricTexture}
+                    alt="Outer shell fabric detail"
+                    className="w-full h-full object-cover scale-[3] object-[70%_40%] brightness-110"
+                  />
                 </div>
               </div>
               <div className="text-left hidden md:block">

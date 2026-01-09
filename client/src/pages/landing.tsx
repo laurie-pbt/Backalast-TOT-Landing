@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronDown, Check, RotateCcw, Shield, Sparkles } from "lucide-react";
+import { ChevronDown, Check, RotateCcw, Shield, Sparkles, CalendarCheck, Package, Truck } from "lucide-react";
 
 import logoWhite from "@assets/Backalast_Logo_WHITE_1767909619909.png";
 import logoBlack from "@assets/logo_backalast_1767909619910.png";
@@ -815,29 +815,34 @@ export default function Landing() {
             The Pre-Order Process
           </h2>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 relative">
+          {/* Progress line connecting the steps */}
+          <div className="hidden md:block absolute top-[140px] left-1/2 -translate-x-1/2 w-2/3 h-px bg-black/10" />
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
             {[
-              { step: "01", title: "RESERVE", desc: "Secure your pair with a 50% deposit. Priority access guaranteed." },
-              { step: "02", title: "RELAX", desc: "We manufacture your order with precision. Updates sent monthly." },
-              { step: "03", title: "RECEIVE", desc: "Your Backalast Tights arrive. Pay remaining balance on delivery." }
+              { icon: CalendarCheck, title: "RESERVE", desc: "Secure your pair with a 50% deposit. Priority access guaranteed.", detail: "Instant confirmation" },
+              { icon: Package, title: "CRAFTED", desc: "We manufacture your order with precision. Updates sent monthly.", detail: "8-10 week production" },
+              { icon: Truck, title: "DELIVERED", desc: "Your Backalast Tights arrive. Pay remaining balance on delivery.", detail: "Free express shipping" }
             ].map((item, index) => (
               <div 
                 key={index} 
-                className="relative text-center px-8 py-8"
+                className="relative text-center px-6 py-10 group cursor-pointer transition-all duration-300 hover:bg-black/[0.02] border-2 border-transparent hover:border-black/10"
                 data-testid={`timeline-step-${index + 1}`}
               >
-                {index < 2 && (
-                  <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 w-px h-24 bg-black/20" />
-                )}
-                <span className="text-5xl font-heading font-light text-black/20 mb-4 block">
-                  {item.step}
-                </span>
-                <h3 className="font-heading text-xl font-bold uppercase tracking-widest mb-4">
+                {/* Icon container */}
+                <div className="w-16 h-16 mx-auto mb-6 border-2 border-black flex items-center justify-center transition-all duration-300 group-hover:bg-black group-hover:text-white">
+                  <item.icon className="w-7 h-7" strokeWidth={1.5} />
+                </div>
+                
+                <h3 className="font-heading text-lg font-bold uppercase tracking-widest mb-3">
                   {item.title}
                 </h3>
-                <p className="text-sm text-black/60 font-body leading-relaxed max-w-xs mx-auto">
+                <p className="text-sm text-black/60 font-body leading-relaxed max-w-xs mx-auto mb-4">
                   {item.desc}
                 </p>
+                <span className="text-xs font-heading uppercase tracking-widest text-black/40 border-b border-black/20 pb-1">
+                  {item.detail}
+                </span>
               </div>
             ))}
           </div>

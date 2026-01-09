@@ -313,11 +313,11 @@ export default function Landing() {
               <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold border-r border-white/20">
                 Feature
               </div>
-              <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center border-r border-white/20 text-white/60">
+              <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center border-r border-white/20 text-white/60 flex items-center justify-center">
                 Standard Tights
               </div>
-              <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center flex flex-col items-center gap-2">
-                <img src={logoWhite} alt="Backalast" className="h-4 md:h-5" />
+              <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center flex flex-col items-center justify-center gap-2">
+                <img src={logoWhite} alt="Backalast" className="h-6 md:h-8" />
                 <span>Turnout Tights</span>
               </div>
             </div>

@@ -8,6 +8,16 @@ import figureWhite from "@assets/Backalast_Figure_Only_White_1767909619909.png";
 import figureBlack from "@assets/Backalast_Figure_Only_1767909619909.png";
 import heroBanner from "@assets/3_16x9_1767909726386.png";
 
+import logoPBT from "@assets/PBT_Logo_1767916956982.png";
+import logoPBTChinese from "@assets/PBT_CHINESE_DANCE_1767916956981.png";
+import logoPCT from "@assets/PCT_LOGO_1767916956982.png";
+import logoYAGP from "@assets/YAGP_logo_1767916956982.png";
+import logoSydney from "@assets/UNIVERSITY_OF_SYDNEY_LOGO_1767916956983.png";
+import logoIADMS from "@assets/IADMS_Logo_1767916956983.png";
+import logoMissouri from "@assets/Missouri_State_Logo_1767916956983.png";
+import logoMacquarie from "@assets/Macquarie_University_Logo_1767916956983.png";
+import logoBloch from "@assets/Bloch_Logo_1767916956983.png";
+
 interface SizeResult {
   size: string;
   us: string;
@@ -608,6 +618,34 @@ export default function Landing() {
                 Explore Full Collection
               </a>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section 
+        className="py-12 bg-[#F5F5F5] border-t border-b border-black/10 overflow-hidden"
+        data-testid="partners-marquee-section"
+      >
+        <p className="text-center text-xs uppercase tracking-widest text-black/40 font-heading mb-8">
+          Trusted by Leading Institutions & Partners
+        </p>
+        <div className="relative">
+          <div className="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-[#F5F5F5] to-transparent z-10 pointer-events-none" />
+          <div className="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-[#F5F5F5] to-transparent z-10 pointer-events-none" />
+          <div className="flex animate-marquee">
+            {[...Array(2)].map((_, setIndex) => (
+              <div key={setIndex} className="flex items-center gap-16 px-8 shrink-0">
+                <img src={logoPBT} alt="PBT" className="h-12 opacity-60 hover:opacity-100 transition-opacity grayscale" />
+                <img src={logoPBTChinese} alt="PBT Chinese Dance" className="h-12 opacity-60 hover:opacity-100 transition-opacity grayscale" />
+                <img src={logoPCT} alt="PCT" className="h-12 opacity-60 hover:opacity-100 transition-opacity grayscale" />
+                <img src={logoYAGP} alt="Youth America Grand Prix" className="h-12 opacity-60 hover:opacity-100 transition-opacity grayscale" />
+                <img src={logoSydney} alt="University of Sydney" className="h-10 opacity-60 hover:opacity-100 transition-opacity grayscale" />
+                <img src={logoIADMS} alt="IADMS" className="h-10 opacity-60 hover:opacity-100 transition-opacity grayscale" />
+                <img src={logoMissouri} alt="Missouri State University" className="h-10 opacity-60 hover:opacity-100 transition-opacity grayscale" />
+                <img src={logoMacquarie} alt="Macquarie University" className="h-10 opacity-60 hover:opacity-100 transition-opacity grayscale" />
+                <img src={logoBloch} alt="Bloch" className="h-8 opacity-60 hover:opacity-100 transition-opacity grayscale" />
+              </div>
+            ))}
           </div>
         </div>
       </section>

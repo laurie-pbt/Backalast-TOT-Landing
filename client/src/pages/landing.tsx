@@ -157,16 +157,14 @@ export default function Landing() {
         className="fixed top-0 left-0 right-0 z-50 bg-black text-white py-3"
         data-testid="announcement-bar"
       >
-        <div className="max-w-6xl mx-auto px-8 flex items-center justify-center">
+        <div className="max-w-6xl mx-auto px-8 flex items-center justify-between">
           <img 
             src={logoWhite} 
             alt="Backalast" 
-            className="h-12 md:h-16"
+            className="h-6 md:h-8"
             data-testid="logo-header"
           />
-        </div>
-        <div className="absolute top-6 right-8">
-          <p className="text-xs md:text-sm tracking-widest uppercase font-body text-white/80">
+          <p className="text-xs md:text-sm tracking-widest uppercase font-body">
             🌍 Global Pre-Order: June 2026
           </p>
         </div>
@@ -870,7 +868,7 @@ export default function Landing() {
               <img 
                 src={logoWhite}
                 alt="Backalast"
-                className="h-10 mb-6"
+                className="h-16 md:h-20 mb-8"
                 data-testid="logo-brand-section"
               />
               <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-6 tracking-tight leading-tight">

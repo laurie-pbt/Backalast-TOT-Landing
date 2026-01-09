@@ -501,41 +501,66 @@ export default function Landing() {
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { 
-                label: "Hip Stability", 
-                image: proofHipStability
-              },
-              { 
-                label: "Knee Support", 
-                image: proofKneeSupport
-              },
-              { 
-                label: "Glute Engagement", 
-                image: proofGluteEngagement
-              }
-            ].map((item, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: index * 0.1, duration: 0.5 }}
-                viewport={{ once: true }}
-                className="group"
-                data-testid={`visual-proof-${index + 1}`}
-              >
-                <div className="relative overflow-hidden border-2 border-black aspect-[9/16]">
-                  <img 
-                    src={item.image}
-                    alt={item.label}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                </div>
-                <h3 className="font-heading text-lg font-bold uppercase tracking-widest mt-4 text-center">
-                  {item.label}
-                </h3>
-              </motion.div>
-            ))}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0, duration: 0.5 }}
+              viewport={{ once: true }}
+              className="group"
+              data-testid="visual-proof-1"
+            >
+              <div className="relative overflow-hidden border-2 border-black aspect-[9/16] bg-neutral-100">
+                <img 
+                  src={proofHipStability}
+                  alt="Hip Stability"
+                  className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  style={{ imageRendering: 'auto' }}
+                />
+              </div>
+              <h3 className="font-heading text-lg font-bold uppercase tracking-widest mt-4 text-center">
+                Hip Stability
+              </h3>
+            </motion.div>
+            
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.1, duration: 0.5 }}
+              viewport={{ once: true }}
+              className="group"
+              data-testid="visual-proof-2"
+            >
+              <div className="relative overflow-hidden border-2 border-black aspect-[9/16]">
+                <img 
+                  src={proofKneeSupport}
+                  alt="Knee Support"
+                  className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <h3 className="font-heading text-lg font-bold uppercase tracking-widest mt-4 text-center">
+                Knee Support
+              </h3>
+            </motion.div>
+            
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.2, duration: 0.5 }}
+              viewport={{ once: true }}
+              className="group"
+              data-testid="visual-proof-3"
+            >
+              <div className="relative overflow-hidden border-2 border-black aspect-[9/16]">
+                <img 
+                  src={proofGluteEngagement}
+                  alt="Glute Engagement"
+                  className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <h3 className="font-heading text-lg font-bold uppercase tracking-widest mt-4 text-center">
+                Glute Engagement
+              </h3>
+            </motion.div>
           </div>
         </div>
       </section>

@@ -1044,8 +1044,8 @@ export default function Landing() {
             <div className="relative">
               <div className="absolute inset-0 pointer-events-none z-10" style={{
                 background: `
-                  linear-gradient(to right, black 0%, transparent 8%, transparent 92%, black 100%),
-                  linear-gradient(to bottom, black 0%, transparent 5%, transparent 95%, black 100%)
+                  linear-gradient(to right, black 0%, transparent 15%, transparent 85%, black 100%),
+                  linear-gradient(to bottom, black 0%, transparent 10%, transparent 90%, black 100%)
                 `
               }} />
               <img 

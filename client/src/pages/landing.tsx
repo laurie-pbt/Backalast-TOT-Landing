@@ -866,7 +866,7 @@ export default function Landing() {
             
             <div>
               <img 
-                src={logoBlack}
+                src={logoWhite}
                 alt="Backalast"
                 className="h-10 mb-6"
                 data-testid="logo-brand-section"

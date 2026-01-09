@@ -18,9 +18,9 @@ import logoMissouri from "@assets/Missouri_State_Logo_1767916956983.png";
 import logoMacquarie from "@assets/Macquarie_University_Logo_1767916956983.png";
 import logoBloch from "@assets/Bloch_Logo_1767916956983.png";
 
-import proofHipStability from "@assets/2_9x16_1767918120740.jpg";
-import proofKneeSupport from "@assets/10_9x16_1767917856018.png";
-import proofGluteEngagement from "@assets/12_1x1_(1)_1767917875245.png";
+import proofHipStability from "@assets/2_9x16_1767919804220.png";
+import proofKneeSupport from "@assets/10_9x16_1767919804219.png";
+import proofGluteEngagement from "@assets/12_1x1_(1)_1767919804220.png";
 
 interface SizeResult {
   size: string;
@@ -550,11 +550,11 @@ export default function Landing() {
               className="group"
               data-testid="visual-proof-3"
             >
-              <div className="relative overflow-hidden border-2 border-black aspect-[9/16]">
+              <div className="relative overflow-hidden border-2 border-black aspect-[9/16] bg-black">
                 <img 
                   src={proofGluteEngagement}
                   alt="Glute Engagement"
-                  className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                  className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
               <h3 className="font-heading text-lg font-bold uppercase tracking-widest mt-4 text-center">

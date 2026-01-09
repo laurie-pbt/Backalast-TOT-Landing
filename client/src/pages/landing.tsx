@@ -613,7 +613,7 @@ export default function Landing() {
       </section>
 
       <section 
-        className="py-20 md:py-32 bg-black text-white text-center relative overflow-hidden"
+        className="py-20 md:py-32 bg-[#1a1a1a] text-white text-center relative overflow-hidden"
         data-testid="guarantee-section"
       >
         <div 
@@ -662,7 +662,7 @@ export default function Landing() {
           </div>
         </div>
         
-        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-b from-transparent to-[#0a0a0a] pointer-events-none" />
+        <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-b from-transparent to-[#0a0a0a] pointer-events-none" />
       </section>
 
       <section 

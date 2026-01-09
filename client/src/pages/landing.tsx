@@ -452,7 +452,7 @@ export default function Landing() {
 
       {/* Experience the Difference - Material Science Section */}
       <section 
-        className="relative h-[500px] md:h-[600px] bg-black overflow-hidden"
+        className="relative py-20 md:py-28 bg-black overflow-hidden"
         data-testid="experience-difference-section"
       >
         {/* Dark fabric texture background */}
@@ -463,70 +463,57 @@ export default function Landing() {
           }} />
         </div>
 
-        {/* Center Headline */}
-        <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-8 z-10">
-          <h2 className="font-heading text-2xl md:text-4xl lg:text-5xl font-bold uppercase tracking-tight text-white mb-4">
-            Don't Just See the Difference. Feel It.
-          </h2>
-          <p className="text-white/70 font-body max-w-2xl text-sm md:text-base leading-relaxed">
-            Our custom dual-shell weave offers a cool-to-the-touch sensation that reduces friction while maintaining structural grip.
-          </p>
-        </div>
-
-        {/* Lens A - Inner Core (Left) */}
-        <div className="absolute left-[10%] md:left-[15%] top-1/2 -translate-y-1/2 hidden md:block">
-          <div className="relative">
-            {/* Connecting line */}
-            <div className="absolute left-full top-1/2 w-24 lg:w-32 h-px bg-white/60" />
-            
-            {/* Lens circle */}
-            <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white/80 bg-white/10 backdrop-blur-sm flex items-center justify-center">
-              <div className="w-20 h-20 lg:w-28 lg:h-28 rounded-full bg-gradient-to-br from-neutral-700 to-neutral-900 border border-white/20" />
-            </div>
-            
-            {/* Label */}
-            <div className="absolute left-[calc(100%+6rem)] lg:left-[calc(100%+8rem)] top-1/2 -translate-y-1/2 whitespace-nowrap">
-              <p className="font-heading text-xs lg:text-sm font-bold uppercase tracking-widest text-white mb-1">Inner Core</p>
-              <p className="text-white/60 text-xs max-w-[180px] whitespace-normal">Sweat-wicking grip layer that locks to the skin without stickiness.</p>
-            </div>
+        <div className="relative z-10 max-w-5xl mx-auto px-8">
+          {/* Headline */}
+          <div className="text-center mb-16">
+            <h2 className="font-heading text-2xl md:text-4xl lg:text-5xl font-bold uppercase tracking-tight text-white mb-4">
+              Don't Just See the Difference. Feel It.
+            </h2>
+            <p className="text-white/70 font-body max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
+              Our custom dual-shell weave offers a cool-to-the-touch sensation that reduces friction while maintaining structural grip.
+            </p>
           </div>
-        </div>
 
-        {/* Lens B - Outer Shell (Right) */}
-        <div className="absolute right-[10%] md:right-[15%] top-1/2 -translate-y-1/2 hidden md:block">
-          <div className="relative">
-            {/* Connecting line */}
-            <div className="absolute right-full top-1/2 w-24 lg:w-32 h-px bg-white/60" />
-            
-            {/* Lens circle */}
-            <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white/80 bg-white/10 backdrop-blur-sm flex items-center justify-center">
-              <div className="w-20 h-20 lg:w-28 lg:h-28 rounded-full bg-gradient-to-br from-neutral-600 to-neutral-800 border border-white/20" />
+          {/* Dual Lens Layout */}
+          <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
+            {/* Lens A - Inner Core */}
+            <div className="flex items-center gap-6">
+              <div className="text-right hidden md:block">
+                <p className="font-heading text-xs lg:text-sm font-bold uppercase tracking-widest text-white mb-1">Inner Core</p>
+                <p className="text-white/60 text-xs max-w-[180px]">Sweat-wicking grip layer that locks to the skin without stickiness.</p>
+              </div>
+              <div className="relative">
+                {/* Connecting line - left */}
+                <div className="absolute right-full top-1/2 w-8 h-px bg-white/60 hidden md:block" />
+                {/* Lens circle */}
+                <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white/80 bg-white/5 backdrop-blur-sm flex items-center justify-center shadow-[inset_0_0_30px_rgba(255,255,255,0.1)]">
+                  <div className="w-16 h-16 lg:w-24 lg:h-24 rounded-full bg-gradient-to-br from-neutral-600 to-neutral-900 border border-white/30 shadow-inner" />
+                </div>
+              </div>
+              <div className="text-left md:hidden">
+                <p className="font-heading text-xs font-bold uppercase tracking-widest text-white mb-1">Inner Core</p>
+                <p className="text-white/60 text-xs max-w-[140px]">Sweat-wicking grip layer.</p>
+              </div>
             </div>
-            
-            {/* Label */}
-            <div className="absolute right-[calc(100%+6rem)] lg:right-[calc(100%+8rem)] top-1/2 -translate-y-1/2 whitespace-nowrap text-right">
-              <p className="font-heading text-xs lg:text-sm font-bold uppercase tracking-widest text-white mb-1">Outer Shell</p>
-              <p className="text-white/60 text-xs max-w-[180px] whitespace-normal ml-auto">Matte-finish compression shield with sophisticated low-luster glow.</p>
-            </div>
-          </div>
-        </div>
 
-        {/* Mobile version - stacked below headline */}
-        <div className="absolute bottom-8 left-0 right-0 md:hidden px-8">
-          <div className="grid grid-cols-2 gap-4">
-            <div className="text-center">
-              <div className="w-16 h-16 rounded-full border-2 border-white/80 bg-white/10 mx-auto mb-3 flex items-center justify-center">
-                <div className="w-12 h-12 rounded-full bg-gradient-to-br from-neutral-700 to-neutral-900 border border-white/20" />
+            {/* Lens B - Outer Shell */}
+            <div className="flex items-center gap-6">
+              <div className="text-right md:hidden">
+                <p className="font-heading text-xs font-bold uppercase tracking-widest text-white mb-1">Outer Shell</p>
+                <p className="text-white/60 text-xs max-w-[140px]">Matte compression shield.</p>
               </div>
-              <p className="font-heading text-xs font-bold uppercase tracking-widest text-white mb-1">Inner Core</p>
-              <p className="text-white/60 text-[10px] leading-tight">Sweat-wicking grip layer.</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 rounded-full border-2 border-white/80 bg-white/10 mx-auto mb-3 flex items-center justify-center">
-                <div className="w-12 h-12 rounded-full bg-gradient-to-br from-neutral-600 to-neutral-800 border border-white/20" />
+              <div className="relative">
+                {/* Connecting line - right */}
+                <div className="absolute left-full top-1/2 w-8 h-px bg-white/60 hidden md:block" />
+                {/* Lens circle */}
+                <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white/80 bg-white/5 backdrop-blur-sm flex items-center justify-center shadow-[inset_0_0_30px_rgba(255,255,255,0.1)]">
+                  <div className="w-16 h-16 lg:w-24 lg:h-24 rounded-full bg-gradient-to-br from-neutral-500 to-neutral-700 border border-white/30 shadow-inner" />
+                </div>
               </div>
-              <p className="font-heading text-xs font-bold uppercase tracking-widest text-white mb-1">Outer Shell</p>
-              <p className="text-white/60 text-[10px] leading-tight">Matte compression shield.</p>
+              <div className="text-left hidden md:block">
+                <p className="font-heading text-xs lg:text-sm font-bold uppercase tracking-widest text-white mb-1">Outer Shell</p>
+                <p className="text-white/60 text-xs max-w-[180px]">Matte-finish compression shield with sophisticated low-luster glow.</p>
+              </div>
             </div>
           </div>
         </div>

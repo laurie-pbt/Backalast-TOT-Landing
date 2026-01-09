@@ -232,7 +232,7 @@ export default function Landing() {
               {/* Sequential pulsing glow spots - overlaid on top */}
               {/* Glute/Hip zone glow */}
               <motion.div 
-                className="absolute top-[18%] left-[25%] w-44 h-44 rounded-full pointer-events-none mix-blend-screen"
+                className="absolute top-[22%] left-[35%] w-44 h-44 rounded-full pointer-events-none mix-blend-screen"
                 style={{ 
                   background: 'radial-gradient(circle, rgba(0,255,255,0.5) 0%, rgba(0,200,255,0.3) 30%, transparent 60%)',
                   filter: 'blur(20px)'

@@ -622,28 +622,28 @@ export default function Landing() {
         </div>
       </section>
 
-      <section 
-        className="py-16 md:py-20 bg-white overflow-hidden"
-        data-testid="partners-marquee-section"
-      >
-        <p className="text-center text-xs uppercase tracking-widest text-black/40 font-heading mb-12">
+      <p className="text-center text-xs uppercase tracking-widest text-black/40 font-heading py-6 bg-white">
           Trusted by Leading Institutions & Partners
         </p>
+      <section 
+        className="py-4 bg-white overflow-hidden"
+        data-testid="partners-marquee-section"
+      >
         <div className="relative">
-          <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none" />
-          <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none" />
+          <div className="absolute left-0 top-0 bottom-0 w-20 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none" />
+          <div className="absolute right-0 top-0 bottom-0 w-20 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none" />
           <div className="flex animate-marquee">
             {[...Array(2)].map((_, setIndex) => (
-              <div key={setIndex} className="flex items-center gap-20 md:gap-28 px-14 shrink-0">
-                <img src={logoPBT} alt="PBT" className="h-16 md:h-20 object-contain" />
-                <img src={logoPBTChinese} alt="PBT Chinese Dance" className="h-16 md:h-20 object-contain" />
-                <img src={logoPCT} alt="PCT" className="h-16 md:h-20 object-contain" />
-                <img src={logoYAGP} alt="Youth America Grand Prix" className="h-16 md:h-20 object-contain" />
-                <img src={logoSydney} alt="University of Sydney" className="h-14 md:h-16 object-contain" />
-                <img src={logoIADMS} alt="IADMS" className="h-14 md:h-16 object-contain" />
-                <img src={logoMissouri} alt="Missouri State University" className="h-14 md:h-16 object-contain" />
-                <img src={logoMacquarie} alt="Macquarie University" className="h-14 md:h-16 object-contain" />
-                <img src={logoBloch} alt="Bloch" className="h-12 md:h-14 object-contain" />
+              <div key={setIndex} className="flex items-center gap-12 md:gap-16 shrink-0">
+                <img src={logoPBT} alt="PBT" className="h-20 md:h-24 object-contain" />
+                <img src={logoPBTChinese} alt="PBT Chinese Dance" className="h-20 md:h-24 object-contain" />
+                <img src={logoPCT} alt="PCT" className="h-20 md:h-24 object-contain" />
+                <img src={logoYAGP} alt="Youth America Grand Prix" className="h-20 md:h-24 object-contain" />
+                <img src={logoSydney} alt="University of Sydney" className="h-16 md:h-20 object-contain" />
+                <img src={logoIADMS} alt="IADMS" className="h-16 md:h-20 object-contain" />
+                <img src={logoMissouri} alt="Missouri State University" className="h-16 md:h-20 object-contain" />
+                <img src={logoMacquarie} alt="Macquarie University" className="h-16 md:h-20 object-contain" />
+                <img src={logoBloch} alt="Bloch" className="h-14 md:h-16 object-contain" />
               </div>
             ))}
           </div>

@@ -623,27 +623,27 @@ export default function Landing() {
       </section>
 
       <section 
-        className="py-12 bg-[#F5F5F5] border-t border-b border-black/10 overflow-hidden"
+        className="py-16 md:py-20 bg-white overflow-hidden"
         data-testid="partners-marquee-section"
       >
-        <p className="text-center text-xs uppercase tracking-widest text-black/40 font-heading mb-8">
+        <p className="text-center text-xs uppercase tracking-widest text-black/40 font-heading mb-12">
           Trusted by Leading Institutions & Partners
         </p>
         <div className="relative">
-          <div className="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-[#F5F5F5] to-transparent z-10 pointer-events-none" />
-          <div className="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-[#F5F5F5] to-transparent z-10 pointer-events-none" />
+          <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none" />
+          <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none" />
           <div className="flex animate-marquee">
             {[...Array(2)].map((_, setIndex) => (
-              <div key={setIndex} className="flex items-center gap-16 px-8 shrink-0">
-                <img src={logoPBT} alt="PBT" className="h-12 opacity-60 hover:opacity-100 transition-opacity grayscale" />
-                <img src={logoPBTChinese} alt="PBT Chinese Dance" className="h-12 opacity-60 hover:opacity-100 transition-opacity grayscale" />
-                <img src={logoPCT} alt="PCT" className="h-12 opacity-60 hover:opacity-100 transition-opacity grayscale" />
-                <img src={logoYAGP} alt="Youth America Grand Prix" className="h-12 opacity-60 hover:opacity-100 transition-opacity grayscale" />
-                <img src={logoSydney} alt="University of Sydney" className="h-10 opacity-60 hover:opacity-100 transition-opacity grayscale" />
-                <img src={logoIADMS} alt="IADMS" className="h-10 opacity-60 hover:opacity-100 transition-opacity grayscale" />
-                <img src={logoMissouri} alt="Missouri State University" className="h-10 opacity-60 hover:opacity-100 transition-opacity grayscale" />
-                <img src={logoMacquarie} alt="Macquarie University" className="h-10 opacity-60 hover:opacity-100 transition-opacity grayscale" />
-                <img src={logoBloch} alt="Bloch" className="h-8 opacity-60 hover:opacity-100 transition-opacity grayscale" />
+              <div key={setIndex} className="flex items-center gap-20 md:gap-28 px-14 shrink-0">
+                <img src={logoPBT} alt="PBT" className="h-16 md:h-20 object-contain" />
+                <img src={logoPBTChinese} alt="PBT Chinese Dance" className="h-16 md:h-20 object-contain" />
+                <img src={logoPCT} alt="PCT" className="h-16 md:h-20 object-contain" />
+                <img src={logoYAGP} alt="Youth America Grand Prix" className="h-16 md:h-20 object-contain" />
+                <img src={logoSydney} alt="University of Sydney" className="h-14 md:h-16 object-contain" />
+                <img src={logoIADMS} alt="IADMS" className="h-14 md:h-16 object-contain" />
+                <img src={logoMissouri} alt="Missouri State University" className="h-14 md:h-16 object-contain" />
+                <img src={logoMacquarie} alt="Macquarie University" className="h-14 md:h-16 object-contain" />
+                <img src={logoBloch} alt="Bloch" className="h-12 md:h-14 object-contain" />
               </div>
             ))}
           </div>

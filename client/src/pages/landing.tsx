@@ -475,10 +475,10 @@ export default function Landing() {
           {/* Headline */}
           <div className="text-center mb-16">
             <h2 className="font-heading text-2xl md:text-4xl lg:text-5xl font-bold uppercase tracking-tight text-white mb-4">
-              Don't Just See the Difference. Feel It.
+              Feel The Difference
             </h2>
             <p className="text-white/70 font-body max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
-              Our custom dual-shell weave offers a cool-to-the-touch sensation that reduces friction while maintaining structural grip.
+              Backalast's custom dual-compression shell supports you through every moment.
             </p>
           </div>
 

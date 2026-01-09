@@ -485,14 +485,12 @@ export default function Landing() {
           {/* Dual Lens Layout */}
           <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
             {/* Lens A - Inner Core */}
-            <div className="flex items-center gap-6">
-              <div className="text-right hidden md:block">
-                <p className="font-heading text-xs lg:text-sm font-bold uppercase tracking-widest text-white mb-1">Inner Core</p>
-                <p className="text-white/60 text-xs max-w-[180px]">Sweat-wicking grip layer that locks to the skin without stickiness.</p>
+            <div className="flex items-center gap-6 group cursor-pointer">
+              <div className="text-right hidden md:block transition-all duration-300 group-hover:scale-105 origin-right">
+                <p className="font-heading text-xs lg:text-sm font-bold uppercase tracking-widest text-white mb-1 transition-all duration-300 group-hover:text-base">Inner Core</p>
+                <p className="text-white/60 text-xs max-w-[180px] transition-all duration-300 group-hover:text-white/80">Sweat-wicking grip layer that locks to the skin without stickiness.</p>
               </div>
-              <div className="relative group cursor-pointer">
-                {/* Connecting line - left */}
-                <div className="absolute right-full top-1/2 w-6 h-px bg-white/40 hidden md:block mr-2" />
+              <div className="relative">
                 {/* Lens circle with inner core image */}
                 <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
                   <img 
@@ -509,14 +507,12 @@ export default function Landing() {
             </div>
 
             {/* Lens B - Outer Shell */}
-            <div className="flex items-center gap-6">
+            <div className="flex items-center gap-6 group cursor-pointer">
               <div className="text-right md:hidden">
                 <p className="font-heading text-xs font-bold uppercase tracking-widest text-white mb-1">Outer Shell</p>
                 <p className="text-white/60 text-xs max-w-[140px]">Matte compression shield.</p>
               </div>
-              <div className="relative group cursor-pointer">
-                {/* Connecting line - right */}
-                <div className="absolute left-full top-1/2 w-6 h-px bg-white/40 hidden md:block ml-2" />
+              <div className="relative">
                 {/* Lens circle with outer shell image */}
                 <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
                   <img 
@@ -526,9 +522,9 @@ export default function Landing() {
                   />
                 </div>
               </div>
-              <div className="text-left hidden md:block">
-                <p className="font-heading text-xs lg:text-sm font-bold uppercase tracking-widest text-white mb-1">Outer Shell</p>
-                <p className="text-white/60 text-xs max-w-[180px]">Matte-finish compression shield with sophisticated low-luster glow.</p>
+              <div className="text-left hidden md:block transition-all duration-300 group-hover:scale-105 origin-left">
+                <p className="font-heading text-xs lg:text-sm font-bold uppercase tracking-widest text-white mb-1 transition-all duration-300 group-hover:text-base">Outer Shell</p>
+                <p className="text-white/60 text-xs max-w-[180px] transition-all duration-300 group-hover:text-white/80">Matte-finish compression shield with sophisticated low-luster glow.</p>
               </div>
             </div>
           </div>

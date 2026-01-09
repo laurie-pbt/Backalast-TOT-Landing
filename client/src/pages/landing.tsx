@@ -829,7 +829,7 @@ export default function Landing() {
               >
                 {/* Dividing line */}
                 {index < 2 && (
-                  <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 w-px h-32 bg-black/20" />
+                  <div className="hidden md:block absolute -right-6 top-1/2 -translate-y-1/2 w-px h-32 bg-black/20" />
                 )}
                 
                 {/* Step indicator */}

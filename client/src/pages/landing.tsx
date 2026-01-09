@@ -23,7 +23,7 @@ import proofKneeSupport from "@assets/10_9x16_1767919804219.png";
 import proofGluteEngagement from "@assets/12_1x1_(1)_1767919804220.png";
 import fabricTexture from "@assets/4_1x1_1767924981254.png";
 import macroTexture from "@assets/macro-tot_1767928393315.png";
-import upCloseMaterial from "@assets/upclose-legs_1767928761843.png";
+import premiumFabricBg from "@assets/generated_images/premium_matte_fabric_macro.png";
 import innerCoreImage from "@assets/generated_images/inner_fabric_compression_layer.png";
 import outerShellImage from "@assets/generated_images/black_tights_outer_surface.png";
 import jacketImage from "@assets/Darkblue2-square-blank_1767927164041.png";
@@ -464,7 +464,7 @@ export default function Landing() {
         {/* Flowing fabric background with subtle overlay */}
         <div className="absolute inset-0">
           <img 
-            src={upCloseMaterial}
+            src={premiumFabricBg}
             alt=""
             className="w-full h-full object-cover"
           />

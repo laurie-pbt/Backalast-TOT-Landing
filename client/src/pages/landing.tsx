@@ -661,6 +661,8 @@ export default function Landing() {
             </div>
           </div>
         </div>
+        
+        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-b from-transparent to-[#0a0a0a] pointer-events-none" />
       </section>
 
       <section 
@@ -668,6 +670,9 @@ export default function Landing() {
         data-testid="faq-section"
       >
         <div className="max-w-4xl mx-auto px-8">
+          <div className="flex justify-center mb-6">
+            <div className="w-px h-16 bg-gradient-to-b from-white/0 via-white/30 to-white/0" />
+          </div>
           <img 
             src={logoWhite}
             alt="Backalast"

@@ -509,12 +509,11 @@ export default function Landing() {
               className="group"
               data-testid="visual-proof-1"
             >
-              <div className="relative overflow-hidden border-2 border-black aspect-[9/16] bg-neutral-100">
+              <div className="relative overflow-hidden border-2 border-black aspect-[3/4]">
                 <img 
                   src={proofHipStability}
                   alt="Hip Stability"
                   className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  style={{ imageRendering: 'auto' }}
                 />
               </div>
               <h3 className="font-heading text-lg font-bold uppercase tracking-widest mt-4 text-center">
@@ -530,7 +529,7 @@ export default function Landing() {
               className="group"
               data-testid="visual-proof-2"
             >
-              <div className="relative overflow-hidden border-2 border-black aspect-[9/16]">
+              <div className="relative overflow-hidden border-2 border-black aspect-[3/4]">
                 <img 
                   src={proofKneeSupport}
                   alt="Knee Support"
@@ -550,11 +549,11 @@ export default function Landing() {
               className="group"
               data-testid="visual-proof-3"
             >
-              <div className="relative overflow-hidden border-2 border-black aspect-[9/16] bg-black">
+              <div className="relative overflow-hidden border-2 border-black aspect-[3/4]">
                 <img 
                   src={proofGluteEngagement}
                   alt="Glute Engagement"
-                  className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
+                  className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
               <h3 className="font-heading text-lg font-bold uppercase tracking-widest mt-4 text-center">

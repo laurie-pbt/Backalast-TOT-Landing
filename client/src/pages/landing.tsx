@@ -27,6 +27,7 @@ import premiumFabricBg from "@assets/generated_images/pure_matte_fabric_texture.
 import innerCoreImage from "@assets/generated_images/inner_fabric_compression_layer.png";
 import outerShellImage from "@assets/generated_images/black_tights_outer_surface.png";
 import jacketImage from "@assets/Darkblue2-square-blank_1767927164041.png";
+import anatomyImage from "@assets/generated_images/ballet_dancer_anatomical_turnout_photo.png";
 
 interface SizeResult {
   size: string;
@@ -224,22 +225,21 @@ export default function Landing() {
             <div className="relative flex justify-center order-2 lg:order-1">
               <div className="relative">
                 <img 
-                  src="https://placehold.co/400x500/0a0a0a/1a1a1a?text=Tech+Diagram+Image"
-                  alt="Backalast Tech Diagram"
+                  src={anatomyImage}
+                  alt="Backalast Turnout Tights anatomical zones"
                   className="w-full max-w-sm"
                   data-testid="img-tech-anatomy"
                 />
                 
-                <div className="absolute top-[20%] left-0 flex items-center">
+                <div className="absolute top-[18%] left-0 flex items-center">
                   <div className="text-right pr-3">
-                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Glute</p>
-                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Activation</p>
-                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Zone</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Hip & Glute</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Alignment</p>
                   </div>
                   <div className="w-16 h-px bg-gradient-to-r from-transparent via-neutral-400 to-neutral-300"></div>
                 </div>
                 
-                <div className="absolute top-[45%] left-0 flex items-center">
+                <div className="absolute top-[42%] left-0 flex items-center">
                   <div className="text-right pr-3">
                     <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Hamstring</p>
                     <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Guide</p>
@@ -247,11 +247,10 @@ export default function Landing() {
                   <div className="w-20 h-px bg-gradient-to-r from-transparent via-neutral-400 to-neutral-300"></div>
                 </div>
                 
-                <div className="absolute top-[70%] left-0 flex items-center">
+                <div className="absolute top-[68%] left-0 flex items-center">
                   <div className="text-right pr-3">
-                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Dual</p>
-                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Compression</p>
-                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Layer</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Knee</p>
+                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Support</p>
                   </div>
                   <div className="w-12 h-px bg-gradient-to-r from-transparent via-neutral-400 to-neutral-300"></div>
                 </div>
@@ -270,22 +269,22 @@ export default function Landing() {
                 <li className="flex items-start gap-4">
                   <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
                   <div>
-                    <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Glute Activation:</span>
-                    <span className="text-sm font-body text-white/70 ml-2">Targeted compression layers engage the glutes to support sustained external rotation.</span>
+                    <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Hip & Glute Alignment:</span>
+                    <span className="text-sm font-body text-white/70 ml-2">Turnout originates from the hips through to the inner glutes—our compression maps this path to support sustained external rotation.</span>
                   </div>
                 </li>
                 <li className="flex items-start gap-4">
                   <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
                   <div>
                     <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Hamstring Guide:</span>
-                    <span className="text-sm font-body text-white/70 ml-2">Strategic tension zones stabilize the leg to prevent inward rolling.</span>
+                    <span className="text-sm font-body text-white/70 ml-2">Runs across the top of the inner thigh, providing tactile feedback to aid and reinforce proper turnout.</span>
                   </div>
                 </li>
                 <li className="flex items-start gap-4">
                   <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
                   <div>
-                    <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Dual Compression:</span>
-                    <span className="text-sm font-body text-white/70 ml-2">Medical-grade gradient support reduces fatigue and powers active recovery.</span>
+                    <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Knee Support:</span>
+                    <span className="text-sm font-body text-white/70 ml-2">Graduated compression around the knee reduces strain and supports proper alignment during jumps and landings.</span>
                   </div>
                 </li>
               </ul>

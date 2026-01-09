@@ -23,7 +23,7 @@ import proofKneeSupport from "@assets/10_9x16_1767919804219.png";
 import proofGluteEngagement from "@assets/12_1x1_(1)_1767919804220.png";
 import fabricTexture from "@assets/4_1x1_1767924981254.png";
 import macroTexture from "@assets/macro-tot_1767928393315.png";
-import premiumFabricBg from "@assets/generated_images/premium_matte_fabric_macro.png";
+import premiumFabricBg from "@assets/generated_images/pure_matte_fabric_texture.png";
 import innerCoreImage from "@assets/generated_images/inner_fabric_compression_layer.png";
 import outerShellImage from "@assets/generated_images/black_tights_outer_surface.png";
 import jacketImage from "@assets/Darkblue2-square-blank_1767927164041.png";

@@ -18,7 +18,7 @@ import logoMissouri from "@assets/Missouri_State_Logo_1767916956983.png";
 import logoMacquarie from "@assets/Macquarie_University_Logo_1767916956983.png";
 import logoBloch from "@assets/Bloch_Logo_1767916956983.png";
 
-import proofHipStability from "@assets/2_9x16_1767918067893.png";
+import proofHipStability from "@assets/2_9x16_1767918120740.jpg";
 import proofKneeSupport from "@assets/10_9x16_1767917856018.png";
 import proofGluteEngagement from "@assets/12_1x1_(1)_1767917875245.png";
 

@@ -294,7 +294,6 @@ export default function Landing() {
           </div>
         </div>
       </section>
-
       {/* Comparison Section */}
       <section 
         className="py-20 md:py-32 bg-white"
@@ -315,24 +314,24 @@ export default function Landing() {
                 Feature
               </div>
               <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center border-r border-white/20 text-white/60">
-                Standard Ballet Tights
+                Standard Tights
               </div>
               <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center">
                 Backalast Turnout Tights
               </div>
             </div>
             
-            {/* Row 1: Aesthetic Finish */}
+            {/* Row 1: Origin & R&D */}
             <div className="grid grid-cols-3 border-b-2 border-black">
               <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
-                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Aesthetic Finish</p>
+                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Origin & R&D</p>
               </div>
               <div className="p-4 md:p-6 border-r-2 border-black bg-white">
                 <div className="flex items-start gap-3">
                   <span className="text-neutral-400 text-xl mt-0.5">✕</span>
                   <div>
-                    <p className="font-heading text-sm font-semibold text-neutral-500">High-Shine Nylon</p>
-                    <p className="text-xs text-neutral-400 mt-1">Reflects stage light, widens the appearance of the leg.</p>
+                    <p className="font-heading text-sm font-semibold text-neutral-500">Factory White-Label</p>
+                    <p className="text-xs text-neutral-400 mt-1">Selected from a generic catalog. Zero innovation.</p>
                   </div>
                 </div>
               </div>
@@ -340,24 +339,24 @@ export default function Landing() {
                 <div className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
                   <div>
-                    <p className="font-heading text-sm font-bold">Professional Matte Dual-Shell</p>
-                    <p className="text-xs text-black/60 mt-1">Absorbs light for a cleaner, slimmer leg line.</p>
+                    <p className="font-heading text-sm font-bold">2-Year Custom Engineering</p>
+                    <p className="text-xs text-black/60 mt-1">12+ prototypes developed, tested, and refined in-studio.</p>
                   </div>
                 </div>
               </div>
             </div>
             
-            {/* Row 2: Compression Dynamics */}
+            {/* Row 2: Structural Composition */}
             <div className="grid grid-cols-3 border-b-2 border-black">
               <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
-                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Compression Dynamics</p>
+                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Structural Composition</p>
               </div>
               <div className="p-4 md:p-6 border-r-2 border-black bg-white">
                 <div className="flex items-start gap-3">
                   <span className="text-neutral-400 text-xl mt-0.5">✕</span>
                   <div>
-                    <p className="font-heading text-sm font-semibold text-neutral-500">Uniform Constriction</p>
-                    <p className="text-xs text-neutral-400 mt-1">"Sausage-casing" effect that disrupts blood flow.</p>
+                    <p className="font-heading text-sm font-semibold text-neutral-500">Single-Layer Nylon</p>
+                    <p className="text-xs text-neutral-400 mt-1">Thin fabric offering cosmetic coverage only.</p>
                   </div>
                 </div>
               </div>
@@ -365,24 +364,24 @@ export default function Landing() {
                 <div className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
                   <div>
-                    <p className="font-heading text-sm font-bold">Sculpted Gradient</p>
-                    <p className="text-xs text-black/60 mt-1">Tapered pressure that supports ankles while freeing the knee.</p>
+                    <p className="font-heading text-sm font-bold">Dual-Layer Support System</p>
+                    <p className="text-xs text-black/60 mt-1">Inner compression shell + Outer sculpting layer.</p>
                   </div>
                 </div>
               </div>
             </div>
             
-            {/* Row 3: Proprioception (Feel) */}
+            {/* Row 3: Alignment Guidance */}
             <div className="grid grid-cols-3 border-b-2 border-black">
               <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
-                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Proprioception (Feel)</p>
+                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Alignment Guidance</p>
               </div>
               <div className="p-4 md:p-6 border-r-2 border-black bg-white">
                 <div className="flex items-start gap-3">
                   <span className="text-neutral-400 text-xl mt-0.5">✕</span>
                   <div>
-                    <p className="font-heading text-sm font-semibold text-neutral-500">Passive Fabric</p>
-                    <p className="text-xs text-neutral-400 mt-1">Numb sensation; disconnects brain from muscle.</p>
+                    <p className="font-heading text-sm font-semibold text-neutral-500">Passive Elasticity</p>
+                    <p className="text-xs text-neutral-400 mt-1">Relies entirely on your muscle force to maintain rotation.</p>
                   </div>
                 </div>
               </div>
@@ -390,24 +389,49 @@ export default function Landing() {
                 <div className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
                   <div>
-                    <p className="font-heading text-sm font-bold">Active Alignment Feedback</p>
-                    <p className="text-xs text-black/60 mt-1">Dual-shell resistance heightens turnout awareness.</p>
+                    <p className="font-heading text-sm font-bold">3D-Printed Directional Cues</p>
+                    <p className="text-xs text-black/60 mt-1">Silicone mapping guides turnout through glutes & knees.</p>
                   </div>
                 </div>
               </div>
             </div>
             
-            {/* Row 4: Coverage & Opacity */}
+            {/* Row 4: Fit Profiling */}
+            <div className="grid grid-cols-3 border-b-2 border-black">
+              <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
+                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Fit Profiling</p>
+              </div>
+              <div className="p-4 md:p-6 border-r-2 border-black bg-white">
+                <div className="flex items-start gap-3">
+                  <span className="text-neutral-400 text-xl mt-0.5">✕</span>
+                  <div>
+                    <p className="font-heading text-sm font-semibold text-neutral-500">Universal Tube Sizing</p>
+                    <p className="text-xs text-neutral-400 mt-1">One length fits all; prone to bagging or gaps.</p>
+                  </div>
+                </div>
+              </div>
+              <div className="p-4 md:p-6 bg-white">
+                <div className="flex items-start gap-3">
+                  <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
+                  <div>
+                    <p className="font-heading text-sm font-bold">Precision Fit Options</p>
+                    <p className="text-xs text-black/60 mt-1">Available in Standard & Petite for tailored inseam sculpting.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Row 5: Finish & Feel */}
             <div className="grid grid-cols-3">
               <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
-                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Coverage & Opacity</p>
+                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Finish & Feel</p>
               </div>
               <div className="p-4 md:p-6 border-r-2 border-black bg-white">
                 <div className="flex items-start gap-3">
                   <span className="text-neutral-400 text-xl mt-0.5">✕</span>
                   <div>
-                    <p className="font-heading text-sm font-semibold text-neutral-500">Sheer in Plié</p>
-                    <p className="text-xs text-neutral-400 mt-1">Becomes transparent under studio & stage lighting.</p>
+                    <p className="font-heading text-sm font-semibold text-neutral-500">High-Friction Synthetic</p>
+                    <p className="text-xs text-neutral-400 mt-1">Often feels dry or scratchy against the skin.</p>
                   </div>
                 </div>
               </div>
@@ -415,8 +439,8 @@ export default function Landing() {
                 <div className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
                   <div>
-                    <p className="font-heading text-sm font-bold">Total Density</p>
-                    <p className="text-xs text-black/60 mt-1">Remains 100% opaque during Grand Pliés and deep stretches.</p>
+                    <p className="font-heading text-sm font-bold">Silky Premium Finish</p>
+                    <p className="text-xs text-black/60 mt-1">Ultra-smooth, second-skin glide with a sophisticated, low-luster glow.</p>
                   </div>
                 </div>
               </div>
@@ -424,7 +448,6 @@ export default function Landing() {
           </div>
         </div>
       </section>
-
       <section 
         className="py-20 md:py-32 bg-[#F5F5F5]"
         data-testid="fit-calculator-section"
@@ -780,7 +803,6 @@ export default function Landing() {
           </div>
         </div>
       </section>
-
       <p className="text-center text-xs uppercase tracking-widest text-black/40 font-heading py-6 bg-white">
           Trusted by Global Leaders & Institutions
         </p>
@@ -808,7 +830,6 @@ export default function Landing() {
           </div>
         </div>
       </section>
-
       <section 
         className="py-20 md:py-32 bg-[#1a1a1a] text-white text-center relative overflow-hidden"
         data-testid="guarantee-section"
@@ -861,7 +882,6 @@ export default function Landing() {
         
         <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-b from-transparent to-[#0a0a0a] pointer-events-none" />
       </section>
-
       <section 
         className="py-20 md:py-32 bg-[#0a0a0a] text-white"
         data-testid="faq-section"
@@ -1045,7 +1065,6 @@ export default function Landing() {
           </div>
         </div>
       </section>
-
       <div className="h-24 md:h-20" />
       <div 
         className="fixed bottom-0 left-0 right-0 z-50 bg-white border-t-2 border-black"

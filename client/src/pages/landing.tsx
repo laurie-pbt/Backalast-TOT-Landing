@@ -634,9 +634,9 @@ export default function Landing() {
                 Size Calculator
               </h3>
               
-              <div className="grid grid-cols-3 gap-4 mb-6 items-end">
+              <div className="grid grid-cols-3 gap-4 mb-6">
                 <div>
-                  <label className="block text-xs uppercase tracking-widest font-semibold mb-2 font-heading min-h-[2rem] flex items-end">
+                  <label className="block text-xs uppercase tracking-widest font-semibold mb-2 font-heading">
                     Height ({unit})
                   </label>
                   <input
@@ -649,7 +649,7 @@ export default function Landing() {
                   />
                 </div>
                 <div>
-                  <label className="block text-xs uppercase tracking-widest font-semibold mb-2 font-heading min-h-[2rem] flex items-end">
+                  <label className="block text-xs uppercase tracking-widest font-semibold mb-2 font-heading">
                     Waist ({unit})
                   </label>
                   <input
@@ -662,7 +662,7 @@ export default function Landing() {
                   />
                 </div>
                 <div>
-                  <label className="block text-xs uppercase tracking-widest font-semibold mb-2 font-heading min-h-[2rem] flex items-end">
+                  <label className="block text-xs uppercase tracking-widest font-semibold mb-2 font-heading">
                     Hip ({unit})
                   </label>
                   <input

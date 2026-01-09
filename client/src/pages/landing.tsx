@@ -844,7 +844,7 @@ export default function Landing() {
         </div>
       </section>
       <section 
-        className="py-20 md:py-32 bg-[#F5F5F5] relative overflow-hidden"
+        className="py-20 md:py-32 bg-black text-white relative overflow-hidden"
         data-testid="brand-authority-section"
       >
         <img 
@@ -874,10 +874,10 @@ export default function Landing() {
               <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-6 tracking-tight leading-tight">
                 Built on the Legacy of the Backalast Jacket
               </h2>
-              <p className="text-black/60 font-body leading-relaxed mb-8">We spent four years perfecting the Backalast Jacket, proving that the right compression can transform a dancer's posture. Now, we've brought that expertise to your legs. By applying the same rigorous R&D principles, we've created the Turnout Tights, designed to activate and support your lower body with the same precision we brought to your upper body.</p>
+              <p className="text-white/70 font-body leading-relaxed mb-8">We spent four years perfecting the Backalast Jacket, proving that the right compression can transform a dancer's posture. Now, we've brought that expertise to your legs. By applying the same rigorous R&D principles, we've created the Turnout Tights, designed to activate and support your lower body with the same precision we brought to your upper body.</p>
               <a 
                 href="#"
-                className="inline-block border-b-2 border-black uppercase tracking-widest text-sm font-semibold font-heading hover:border-black/50 transition-colors"
+                className="inline-block border-b-2 border-white uppercase tracking-widest text-sm font-semibold font-heading hover:border-white/50 transition-colors"
                 data-testid="link-explore-collection"
               >
                 Explore Full Collection

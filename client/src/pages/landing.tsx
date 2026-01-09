@@ -356,11 +356,11 @@ export default function Landing() {
         className="py-20 md:py-32 bg-white"
         data-testid="comparison-section"
       >
-        <div className="max-w-5xl mx-auto px-8">
-          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-4 tracking-tight">
+        <div className="max-w-5xl mx-auto px-4 md:px-8">
+          <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-3 md:mb-4 tracking-tight">
             The Technical Difference
           </h2>
-          <p className="text-black/60 font-body text-center mb-12 max-w-2xl mx-auto">
+          <p className="text-black/60 font-body text-center mb-8 md:mb-12 max-w-2xl mx-auto text-sm md:text-base">
             See how Backalast Turnout Tights outperform standard ballet tights in every category.
           </p>
           
@@ -381,24 +381,24 @@ export default function Landing() {
             
             {/* Row 1: Origin & R&D */}
             <div className="grid grid-cols-3 border-b-2 border-black">
-              <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
-                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Origin & R&D</p>
+              <div className="p-3 md:p-6 bg-[#F5F5F5] border-r-2 border-black flex items-center">
+                <p className="font-heading text-xs md:text-base font-bold uppercase tracking-wider md:tracking-widest">Origin & R&D</p>
               </div>
-              <div className="p-4 md:p-6 border-r-2 border-black bg-white">
-                <div className="flex items-start gap-3">
-                  <span className="text-neutral-400 text-xl mt-0.5">✕</span>
+              <div className="p-3 md:p-6 border-r-2 border-black bg-white">
+                <div className="flex items-start gap-2 md:gap-3">
+                  <span className="text-neutral-400 text-lg md:text-xl mt-0.5">✕</span>
                   <div>
-                    <p className="font-heading text-sm font-semibold text-neutral-500">Factory White-Label</p>
-                    <p className="text-xs text-neutral-400 mt-1">Selected from a generic catalog. Zero innovation.</p>
+                    <p className="font-heading text-xs md:text-sm font-semibold text-neutral-500">Factory White-Label</p>
+                    <p className="text-xs text-neutral-400 mt-1 hidden md:block">Selected from a generic catalog. Zero innovation.</p>
                   </div>
                 </div>
               </div>
-              <div className="p-4 md:p-6 bg-white">
-                <div className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
+              <div className="p-3 md:p-6 bg-white">
+                <div className="flex items-start gap-2 md:gap-3">
+                  <Check className="w-4 h-4 md:w-5 md:h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
                   <div>
-                    <p className="font-heading text-sm font-bold">2-Year Custom Engineering</p>
-                    <p className="text-xs text-black/60 mt-1">12+ prototypes developed, tested, and refined in-studio.</p>
+                    <p className="font-heading text-xs md:text-sm font-bold">2-Year Custom Engineering</p>
+                    <p className="text-xs text-black/60 mt-1 hidden md:block">12+ prototypes developed, tested, and refined in-studio.</p>
                   </div>
                 </div>
               </div>
@@ -406,24 +406,24 @@ export default function Landing() {
             
             {/* Row 2: Structural Composition */}
             <div className="grid grid-cols-3 border-b-2 border-black">
-              <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
-                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Structural Composition</p>
+              <div className="p-3 md:p-6 bg-[#F5F5F5] border-r-2 border-black flex items-center">
+                <p className="font-heading text-xs md:text-base font-bold uppercase tracking-wider md:tracking-widest">Structure</p>
               </div>
-              <div className="p-4 md:p-6 border-r-2 border-black bg-white">
-                <div className="flex items-start gap-3">
-                  <span className="text-neutral-400 text-xl mt-0.5">✕</span>
+              <div className="p-3 md:p-6 border-r-2 border-black bg-white">
+                <div className="flex items-start gap-2 md:gap-3">
+                  <span className="text-neutral-400 text-lg md:text-xl mt-0.5">✕</span>
                   <div>
-                    <p className="font-heading text-sm font-semibold text-neutral-500">Single-Layer Nylon</p>
-                    <p className="text-xs text-neutral-400 mt-1">Thin fabric offering cosmetic coverage only.</p>
+                    <p className="font-heading text-xs md:text-sm font-semibold text-neutral-500">Single-Layer Nylon</p>
+                    <p className="text-xs text-neutral-400 mt-1 hidden md:block">Thin fabric offering cosmetic coverage only.</p>
                   </div>
                 </div>
               </div>
-              <div className="p-4 md:p-6 bg-white">
-                <div className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
+              <div className="p-3 md:p-6 bg-white">
+                <div className="flex items-start gap-2 md:gap-3">
+                  <Check className="w-4 h-4 md:w-5 md:h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
                   <div>
-                    <p className="font-heading text-sm font-bold">Dual-Layer Support System</p>
-                    <p className="text-xs text-black/60 mt-1">Inner compression shell + Outer sculpting layer.</p>
+                    <p className="font-heading text-xs md:text-sm font-bold">Dual-Layer System</p>
+                    <p className="text-xs text-black/60 mt-1 hidden md:block">Inner compression shell + Outer sculpting layer.</p>
                   </div>
                 </div>
               </div>
@@ -431,24 +431,24 @@ export default function Landing() {
             
             {/* Row 3: Alignment Guidance */}
             <div className="grid grid-cols-3 border-b-2 border-black">
-              <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
-                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Alignment Guidance</p>
+              <div className="p-3 md:p-6 bg-[#F5F5F5] border-r-2 border-black flex items-center">
+                <p className="font-heading text-xs md:text-base font-bold uppercase tracking-wider md:tracking-widest">Alignment</p>
               </div>
-              <div className="p-4 md:p-6 border-r-2 border-black bg-white">
-                <div className="flex items-start gap-3">
-                  <span className="text-neutral-400 text-xl mt-0.5">✕</span>
+              <div className="p-3 md:p-6 border-r-2 border-black bg-white">
+                <div className="flex items-start gap-2 md:gap-3">
+                  <span className="text-neutral-400 text-lg md:text-xl mt-0.5">✕</span>
                   <div>
-                    <p className="font-heading text-sm font-semibold text-neutral-500">Passive Elasticity</p>
-                    <p className="text-xs text-neutral-400 mt-1">Relies entirely on your muscle force to maintain rotation.</p>
+                    <p className="font-heading text-xs md:text-sm font-semibold text-neutral-500">Passive Elasticity</p>
+                    <p className="text-xs text-neutral-400 mt-1 hidden md:block">Relies entirely on your muscle force to maintain rotation.</p>
                   </div>
                 </div>
               </div>
-              <div className="p-4 md:p-6 bg-white">
-                <div className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
+              <div className="p-3 md:p-6 bg-white">
+                <div className="flex items-start gap-2 md:gap-3">
+                  <Check className="w-4 h-4 md:w-5 md:h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
                   <div>
-                    <p className="font-heading text-sm font-bold">3D-Printed Directional Cues</p>
-                    <p className="text-xs text-black/60 mt-1">Silicone mapping guides turnout through glutes & knees.</p>
+                    <p className="font-heading text-xs md:text-sm font-bold">3D Directional Cues</p>
+                    <p className="text-xs text-black/60 mt-1 hidden md:block">Silicone mapping guides turnout through glutes & knees.</p>
                   </div>
                 </div>
               </div>
@@ -456,24 +456,24 @@ export default function Landing() {
             
             {/* Row 4: Fit Profiling */}
             <div className="grid grid-cols-3 border-b-2 border-black">
-              <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
-                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Fit Profiling</p>
+              <div className="p-3 md:p-6 bg-[#F5F5F5] border-r-2 border-black flex items-center">
+                <p className="font-heading text-xs md:text-base font-bold uppercase tracking-wider md:tracking-widest">Fit</p>
               </div>
-              <div className="p-4 md:p-6 border-r-2 border-black bg-white">
-                <div className="flex items-start gap-3">
-                  <span className="text-neutral-400 text-xl mt-0.5">✕</span>
+              <div className="p-3 md:p-6 border-r-2 border-black bg-white">
+                <div className="flex items-start gap-2 md:gap-3">
+                  <span className="text-neutral-400 text-lg md:text-xl mt-0.5">✕</span>
                   <div>
-                    <p className="font-heading text-sm font-semibold text-neutral-500">Universal Tube Sizing</p>
-                    <p className="text-xs text-neutral-400 mt-1">One length fits all; prone to bagging or gaps.</p>
+                    <p className="font-heading text-xs md:text-sm font-semibold text-neutral-500">Universal Tube Sizing</p>
+                    <p className="text-xs text-neutral-400 mt-1 hidden md:block">One length fits all; prone to bagging or gaps.</p>
                   </div>
                 </div>
               </div>
-              <div className="p-4 md:p-6 bg-white">
-                <div className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
+              <div className="p-3 md:p-6 bg-white">
+                <div className="flex items-start gap-2 md:gap-3">
+                  <Check className="w-4 h-4 md:w-5 md:h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
                   <div>
-                    <p className="font-heading text-sm font-bold">Precision Fit Options</p>
-                    <p className="text-xs text-black/60 mt-1">Available in Standard & Petite for tailored inseam sculpting.</p>
+                    <p className="font-heading text-xs md:text-sm font-bold">Precision Fit Options</p>
+                    <p className="text-xs text-black/60 mt-1 hidden md:block">Available in Standard & Petite for tailored inseam sculpting.</p>
                   </div>
                 </div>
               </div>
@@ -481,24 +481,24 @@ export default function Landing() {
             
             {/* Row 5: Finish & Feel */}
             <div className="grid grid-cols-3">
-              <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
-                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Finish & Feel</p>
+              <div className="p-3 md:p-6 bg-[#F5F5F5] border-r-2 border-black flex items-center">
+                <p className="font-heading text-xs md:text-base font-bold uppercase tracking-wider md:tracking-widest">Finish</p>
               </div>
-              <div className="p-4 md:p-6 border-r-2 border-black bg-white">
-                <div className="flex items-start gap-3">
-                  <span className="text-neutral-400 text-xl mt-0.5">✕</span>
+              <div className="p-3 md:p-6 border-r-2 border-black bg-white">
+                <div className="flex items-start gap-2 md:gap-3">
+                  <span className="text-neutral-400 text-lg md:text-xl mt-0.5">✕</span>
                   <div>
-                    <p className="font-heading text-sm font-semibold text-neutral-500">High-Friction Synthetic</p>
-                    <p className="text-xs text-neutral-400 mt-1">Often feels dry or scratchy against the skin.</p>
+                    <p className="font-heading text-xs md:text-sm font-semibold text-neutral-500">High-Friction Synthetic</p>
+                    <p className="text-xs text-neutral-400 mt-1 hidden md:block">Often feels dry or scratchy against the skin.</p>
                   </div>
                 </div>
               </div>
-              <div className="p-4 md:p-6 bg-white">
-                <div className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
+              <div className="p-3 md:p-6 bg-white">
+                <div className="flex items-start gap-2 md:gap-3">
+                  <Check className="w-4 h-4 md:w-5 md:h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
                   <div>
-                    <p className="font-heading text-sm font-bold">Silky Premium Finish</p>
-                    <p className="text-xs text-black/60 mt-1">Ultra-smooth, second-skin glide with a sophisticated, low-luster glow.</p>
+                    <p className="font-heading text-xs md:text-sm font-bold">Silky Premium Finish</p>
+                    <p className="text-xs text-black/60 mt-1 hidden md:block">Ultra-smooth, second-skin glide with a sophisticated glow.</p>
                   </div>
                 </div>
               </div>

@@ -1,6 +1,7 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronDown, Check, RotateCcw, Shield, Sparkles, CalendarCheck, Package, Truck } from "lucide-react";
+import { ChevronDown, ChevronLeft, ChevronRight, Check, RotateCcw, Shield, Sparkles, CalendarCheck, Package, Truck, Plus, Minus } from "lucide-react";
+import useEmblaCarousel from "embla-carousel-react";
 
 import logoWhite from "@assets/Backalast_Logo_WHITE_1767909619909.png";
 import logoBlack from "@assets/logo_backalast_1767909619910.png";
@@ -46,6 +47,37 @@ export default function Landing() {
   const [calcError, setCalcError] = useState<string | null>(null);
   const [techSectionVisible, setTechSectionVisible] = useState(false);
   const techSectionRef = useRef<HTMLDivElement>(null);
+  const [sizeChartOpen, setSizeChartOpen] = useState(false);
+  
+  // Carousel for proof images on mobile
+  const [proofCarouselRef, proofCarouselApi] = useEmblaCarousel({ loop: true });
+  const [proofCurrentIndex, setProofCurrentIndex] = useState(0);
+  
+  // Carousel for pre-order steps on mobile
+  const [stepsCarouselRef, stepsCarouselApi] = useEmblaCarousel({ loop: true });
+  const [stepsCurrentIndex, setStepsCurrentIndex] = useState(0);
+  
+  const onProofSelect = useCallback(() => {
+    if (!proofCarouselApi) return;
+    setProofCurrentIndex(proofCarouselApi.selectedScrollSnap());
+  }, [proofCarouselApi]);
+  
+  const onStepsSelect = useCallback(() => {
+    if (!stepsCarouselApi) return;
+    setStepsCurrentIndex(stepsCarouselApi.selectedScrollSnap());
+  }, [stepsCarouselApi]);
+  
+  useEffect(() => {
+    if (!proofCarouselApi) return;
+    proofCarouselApi.on("select", onProofSelect);
+    return () => { proofCarouselApi.off("select", onProofSelect); };
+  }, [proofCarouselApi, onProofSelect]);
+  
+  useEffect(() => {
+    if (!stepsCarouselApi) return;
+    stepsCarouselApi.on("select", onStepsSelect);
+    return () => { stepsCarouselApi.off("select", onStepsSelect); };
+  }, [stepsCarouselApi, onStepsSelect]);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -175,30 +207,30 @@ export default function Landing() {
         </div>
       </div>
       <section 
-        className="relative h-screen flex items-end"
+        className="relative min-h-screen md:h-screen flex items-end"
         data-testid="hero-section"
       >
         <div 
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          className="absolute inset-0 bg-cover bg-[center_30%] md:bg-center bg-no-repeat"
           style={{
             backgroundImage: `url(${heroBanner})`
           }}
         >
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10 md:from-black/70 md:via-black/20 md:to-transparent" />
         </div>
         
-        <div className="relative z-10 p-8 md:p-16 lg:p-24 max-w-3xl">
+        <div className="relative z-10 p-6 pt-24 pb-12 md:p-16 lg:p-24 max-w-3xl w-full">
           <h1 
-            className="font-heading text-5xl md:text-6xl lg:text-7xl font-bold uppercase text-white tracking-tight leading-none mb-4"
+            className="font-heading text-4xl md:text-6xl lg:text-7xl font-bold uppercase text-white tracking-tight leading-none mb-3 md:mb-4"
             data-testid="hero-title"
           >
             Master Your Turnout
           </h1>
-          <p className="text-white/80 text-lg md:text-xl tracking-wide mb-8 font-body">
+          <p className="text-white/80 text-base md:text-xl tracking-wide mb-6 md:mb-8 font-body">
             Dual Layer Compression Technology
           </p>
           <button 
-            className="bg-black text-white border-2 border-white px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
+            className="w-full md:w-auto bg-black text-white border-2 border-white px-6 md:px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
             data-testid="button-preorder-hero"
           >
             Pre-Order Priority Access
@@ -686,52 +718,127 @@ export default function Landing() {
             </div>
 
             <div>
-              <h3 className="font-heading text-lg font-bold uppercase tracking-widest mb-6 pb-4 border-b-2 border-black">
-                Size Chart
-              </h3>
+              {/* Desktop size chart - always visible */}
+              <div className="hidden lg:block">
+                <h3 className="font-heading text-lg font-bold uppercase tracking-widest mb-6 pb-4 border-b-2 border-black">
+                  Size Chart
+                </h3>
 
-              <div className="mb-6 space-y-2">
-                <p className="text-sm font-body">
-                  <span className="font-semibold">Standard Fit:</span> Best for heights 166cm (5'5") and above.
-                </p>
-                <p className="text-sm font-body">
-                  <span className="font-semibold">Petite Fit:</span> Best for heights under 166cm (5'5"). Features a shorter inseam.
-                </p>
-              </div>
+                <div className="mb-6 space-y-2">
+                  <p className="text-sm font-body">
+                    <span className="font-semibold">Standard Fit:</span> Best for heights 166cm (5'5") and above.
+                  </p>
+                  <p className="text-sm font-body">
+                    <span className="font-semibold">Petite Fit:</span> Best for heights under 166cm (5'5"). Features a shorter inseam.
+                  </p>
+                </div>
 
-              <div className="overflow-x-auto">
-                <table className="w-full text-sm" data-testid="size-chart-table">
-                  <thead>
-                    <tr className="border-b-2 border-black">
-                      <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">Size</th>
-                      <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">US</th>
-                      <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">UK/AU</th>
-                      <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">Waist ({unit})</th>
-                      <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">Hip ({unit})</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {sizeChartData.map((row, index) => (
-                      <tr 
-                        key={row.size} 
-                        className={index % 2 === 0 ? "bg-white" : "bg-black/5"}
-                        data-testid={`size-row-${row.size}`}
-                      >
-                        <td className="py-3 px-4 font-semibold">
-                          {row.size}{row.note && <span className="text-black/50">*</span>}
-                        </td>
-                        <td className="py-3 px-4">{row.us}</td>
-                        <td className="py-3 px-4">{row.uk}</td>
-                        <td className="py-3 px-4">{formatRange(row.waistMin, row.waistMax)}</td>
-                        <td className="py-3 px-4">{formatRange(row.hipMin, row.hipMax)}</td>
+                <div className="overflow-x-auto">
+                  <table className="w-full text-sm" data-testid="size-chart-table">
+                    <thead>
+                      <tr className="border-b-2 border-black">
+                        <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">Size</th>
+                        <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">US</th>
+                        <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">UK/AU</th>
+                        <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">Waist ({unit})</th>
+                        <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">Hip ({unit})</th>
                       </tr>
-                    ))}
-                  </tbody>
-                </table>
+                    </thead>
+                    <tbody>
+                      {sizeChartData.map((row, index) => (
+                        <tr 
+                          key={row.size} 
+                          className={index % 2 === 0 ? "bg-white" : "bg-black/5"}
+                          data-testid={`size-row-${row.size}`}
+                        >
+                          <td className="py-3 px-4 font-semibold">
+                            {row.size}{row.note && <span className="text-black/50">*</span>}
+                          </td>
+                          <td className="py-3 px-4">{row.us}</td>
+                          <td className="py-3 px-4">{row.uk}</td>
+                          <td className="py-3 px-4">{formatRange(row.waistMin, row.waistMax)}</td>
+                          <td className="py-3 px-4">{formatRange(row.hipMin, row.hipMax)}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <p className="text-xs text-black/50 font-body mt-4 italic">
+                  *Size XXS is only available in Standard Fit.
+                </p>
               </div>
-              <p className="text-xs text-black/50 font-body mt-4 italic">
-                *Size XXS is only available in Standard Fit.
-              </p>
+              
+              {/* Mobile size chart accordion */}
+              <div className="lg:hidden">
+                <button
+                  onClick={() => setSizeChartOpen(!sizeChartOpen)}
+                  className="w-full flex items-center justify-between py-4 border-b-2 border-black"
+                  data-testid="size-chart-accordion-toggle"
+                >
+                  <h3 className="font-heading text-base font-bold uppercase tracking-widest">
+                    Size Chart
+                  </h3>
+                  <div className="w-8 h-8 border-2 border-black flex items-center justify-center">
+                    {sizeChartOpen ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
+                  </div>
+                </button>
+                
+                <AnimatePresence>
+                  {sizeChartOpen && (
+                    <motion.div
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: "auto", opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.3 }}
+                      className="overflow-hidden"
+                    >
+                      <div className="py-4">
+                        <div className="mb-4 space-y-2">
+                          <p className="text-xs font-body">
+                            <span className="font-semibold">Standard:</span> 166cm+ (5'5"+)
+                          </p>
+                          <p className="text-xs font-body">
+                            <span className="font-semibold">Petite:</span> Under 166cm (5'5")
+                          </p>
+                        </div>
+                        
+                        <div className="overflow-x-auto -mx-4 px-4">
+                          <table className="w-full text-xs" data-testid="size-chart-table-mobile">
+                            <thead>
+                              <tr className="border-b-2 border-black">
+                                <th className="text-left py-2 pr-2 font-heading uppercase tracking-wider">Size</th>
+                                <th className="text-left py-2 px-2 font-heading uppercase tracking-wider">US</th>
+                                <th className="text-left py-2 px-2 font-heading uppercase tracking-wider">UK</th>
+                                <th className="text-left py-2 px-2 font-heading uppercase tracking-wider">Waist</th>
+                                <th className="text-left py-2 pl-2 font-heading uppercase tracking-wider">Hip</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              {sizeChartData.map((row, index) => (
+                                <tr 
+                                  key={row.size} 
+                                  className={index % 2 === 0 ? "bg-white" : "bg-black/5"}
+                                >
+                                  <td className="py-2 pr-2 font-semibold">
+                                    {row.size}{row.note && <span className="text-black/50">*</span>}
+                                  </td>
+                                  <td className="py-2 px-2">{row.us}</td>
+                                  <td className="py-2 px-2">{row.uk}</td>
+                                  <td className="py-2 px-2 whitespace-nowrap">{formatRange(row.waistMin, row.waistMax)}</td>
+                                  <td className="py-2 pl-2 whitespace-nowrap">{formatRange(row.hipMin, row.hipMax)}</td>
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                        <p className="text-xs text-black/50 font-body mt-3 italic">
+                          *XXS: Standard Fit only. Units: {unit}
+                        </p>
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
             </div>
           </div>
         </div>
@@ -751,71 +858,76 @@ export default function Landing() {
             height: '200%',
           }}
         />
-        <div className="max-w-6xl mx-auto px-8 relative z-10">
-          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
+        <div className="max-w-6xl mx-auto px-4 md:px-8 relative z-10">
+          <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-8 md:mb-16 tracking-tight">
             Support in Every Move
           </h2>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0, duration: 0.5 }}
-              viewport={{ once: true }}
-              className="group"
-              data-testid="visual-proof-1"
-            >
-              <div className="relative overflow-hidden border-2 border-black aspect-[3/4]">
-                <img 
-                  src={proofHipStability}
-                  alt="Hip Stability"
-                  className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                />
+          {/* Desktop grid */}
+          <div className="hidden md:grid md:grid-cols-3 gap-8">
+            {[
+              { img: proofHipStability, title: "Hip Stability" },
+              { img: proofKneeSupport, title: "Knee Support" },
+              { img: proofGluteEngagement, title: "Glute Engagement" }
+            ].map((item, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: index * 0.1, duration: 0.5 }}
+                viewport={{ once: true }}
+                className="group"
+                data-testid={`visual-proof-${index + 1}`}
+              >
+                <div className="relative overflow-hidden border-2 border-black aspect-[3/4]">
+                  <img 
+                    src={item.img}
+                    alt={item.title}
+                    className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+                <h3 className="font-heading text-lg font-bold uppercase tracking-widest mt-4 text-center">
+                  {item.title}
+                </h3>
+              </motion.div>
+            ))}
+          </div>
+          
+          {/* Mobile carousel */}
+          <div className="md:hidden">
+            <div className="overflow-hidden" ref={proofCarouselRef}>
+              <div className="flex">
+                {[
+                  { img: proofHipStability, title: "Hip Stability" },
+                  { img: proofKneeSupport, title: "Knee Support" },
+                  { img: proofGluteEngagement, title: "Glute Engagement" }
+                ].map((item, index) => (
+                  <div key={index} className="flex-[0_0_85%] min-w-0 mr-4 first:ml-4">
+                    <div className="relative overflow-hidden border-2 border-black aspect-[3/4]">
+                      <img 
+                        src={item.img}
+                        alt={item.title}
+                        className="w-full h-full object-cover object-center"
+                      />
+                    </div>
+                    <h3 className="font-heading text-base font-bold uppercase tracking-widest mt-4 text-center">
+                      {item.title}
+                    </h3>
+                  </div>
+                ))}
               </div>
-              <h3 className="font-heading text-lg font-bold uppercase tracking-widest mt-4 text-center">
-                Hip Stability
-              </h3>
-            </motion.div>
-            
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.1, duration: 0.5 }}
-              viewport={{ once: true }}
-              className="group"
-              data-testid="visual-proof-2"
-            >
-              <div className="relative overflow-hidden border-2 border-black aspect-[3/4]">
-                <img 
-                  src={proofKneeSupport}
-                  alt="Knee Support"
-                  className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+            </div>
+            {/* Carousel dots */}
+            <div className="flex justify-center gap-2 mt-6">
+              {[0, 1, 2].map((index) => (
+                <button
+                  key={index}
+                  onClick={() => proofCarouselApi?.scrollTo(index)}
+                  className={`w-2 h-2 transition-all duration-300 ${proofCurrentIndex === index ? 'bg-black w-6' : 'bg-black/30'}`}
+                  aria-label={`Go to slide ${index + 1}`}
                 />
-              </div>
-              <h3 className="font-heading text-lg font-bold uppercase tracking-widest mt-4 text-center">
-                Knee Support
-              </h3>
-            </motion.div>
-            
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2, duration: 0.5 }}
-              viewport={{ once: true }}
-              className="group"
-              data-testid="visual-proof-3"
-            >
-              <div className="relative overflow-hidden border-2 border-black aspect-[3/4]">
-                <img 
-                  src={proofGluteEngagement}
-                  alt="Glute Engagement"
-                  className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                />
-              </div>
-              <h3 className="font-heading text-lg font-bold uppercase tracking-widest mt-4 text-center">
-                Glute Engagement
-              </h3>
-            </motion.div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -830,12 +942,13 @@ export default function Landing() {
           aria-hidden="true"
         />
         <div className="max-w-7xl mx-auto px-4 relative z-10">
-          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-4 tracking-tight">
+          <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-2 md:mb-4 tracking-tight">
             The Pre-Order Process
           </h2>
-          <p className="text-center text-black/60 font-body mb-16">3 easy steps to secure your Turnout Tights</p>
+          <p className="text-center text-black/60 font-body mb-8 md:mb-16 text-sm md:text-base">3 easy steps to secure your Turnout Tights</p>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12 relative">
+          {/* Desktop grid */}
+          <div className="hidden md:grid md:grid-cols-3 gap-6 md:gap-12 relative">
             {[
               { icon: CalendarCheck, title: "RESERVE", desc: "Secure your pair with a 50% deposit. Priority access guaranteed.", detail: "Step 1" },
               { icon: Package, title: "CRAFTED", desc: "Your order is taken and preferred sizing is reserved as part of the production run. You'll be notified when your pre-order is fulfilled and dispatched.", detail: "Step 2" },
@@ -846,21 +959,15 @@ export default function Landing() {
                 className="relative text-center px-6 py-10 group cursor-pointer transition-all duration-300 hover:bg-black/[0.02]"
                 data-testid={`timeline-step-${index + 1}`}
               >
-                {/* Dividing line */}
                 {index < 2 && (
                   <div className="hidden md:block absolute -right-6 top-1/2 -translate-y-1/2 w-px h-32 bg-black/20" />
                 )}
-                
-                {/* Step indicator */}
                 <span className="text-xs font-heading uppercase tracking-widest text-black/40 mb-4 block">
                   {item.detail}
                 </span>
-                
-                {/* Icon container */}
                 <div className="w-16 h-16 mx-auto mb-6 border-2 border-black flex items-center justify-center transition-all duration-300 group-hover:bg-black group-hover:text-white">
                   <item.icon className="w-7 h-7" strokeWidth={1.5} />
                 </div>
-                
                 <h3 className="font-heading text-lg font-bold uppercase tracking-widest mb-3">
                   {item.title}
                 </h3>
@@ -869,6 +976,45 @@ export default function Landing() {
                 </p>
               </div>
             ))}
+          </div>
+          
+          {/* Mobile carousel */}
+          <div className="md:hidden">
+            <div className="overflow-hidden" ref={stepsCarouselRef}>
+              <div className="flex">
+                {[
+                  { icon: CalendarCheck, title: "RESERVE", desc: "Secure your pair with a 50% deposit. Priority access guaranteed.", detail: "Step 1" },
+                  { icon: Package, title: "CRAFTED", desc: "Your order is taken and preferred sizing is reserved as part of the production run. You'll be notified when fulfilled.", detail: "Step 2" },
+                  { icon: Truck, title: "DELIVERED", desc: "Delivered by our trusted worldwide fulfilment network. Pay remaining balance when fulfilled.", detail: "Step 3" }
+                ].map((item, index) => (
+                  <div key={index} className="flex-[0_0_85%] min-w-0 mr-4 first:ml-4 text-center py-6">
+                    <span className="text-xs font-heading uppercase tracking-widest text-black/40 mb-4 block">
+                      {item.detail}
+                    </span>
+                    <div className="w-14 h-14 mx-auto mb-4 border-2 border-black flex items-center justify-center">
+                      <item.icon className="w-6 h-6" strokeWidth={1.5} />
+                    </div>
+                    <h3 className="font-heading text-base font-bold uppercase tracking-widest mb-3">
+                      {item.title}
+                    </h3>
+                    <p className="text-sm text-black/60 font-body leading-relaxed px-4">
+                      {item.desc}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            {/* Carousel dots */}
+            <div className="flex justify-center gap-2 mt-4">
+              {[0, 1, 2].map((index) => (
+                <button
+                  key={index}
+                  onClick={() => stepsCarouselApi?.scrollTo(index)}
+                  className={`w-2 h-2 transition-all duration-300 ${stepsCurrentIndex === index ? 'bg-black w-6' : 'bg-black/30'}`}
+                  aria-label={`Go to step ${index + 1}`}
+                />
+              ))}
+            </div>
           </div>
         </div>
       </section>

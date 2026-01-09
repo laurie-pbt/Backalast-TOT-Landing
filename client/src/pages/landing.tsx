@@ -524,7 +524,7 @@ export default function Landing() {
                 className="group"
                 data-testid={`visual-proof-${index + 1}`}
               >
-                <div className="relative overflow-hidden border-2 border-black aspect-[4/5]">
+                <div className="relative overflow-hidden border-2 border-black aspect-[9/16]">
                   <img 
                     src={item.image}
                     alt={item.label}

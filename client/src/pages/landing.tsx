@@ -222,16 +222,22 @@ export default function Landing() {
         />
                 <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-            <div className="relative flex justify-center order-2 lg:order-1 overflow-visible">
-              {/* Sequential pulsing glow spots */}
+            <div className="relative flex justify-center order-2 lg:order-1">
+              <img 
+                src={anatomyImage}
+                alt="Backalast Turnout Tights on ballet dancer"
+                className="w-full max-w-md relative"
+                data-testid="img-tech-anatomy"
+              />
+              {/* Sequential pulsing glow spots - overlaid on top */}
               {/* Glute/Hip zone glow */}
               <motion.div 
-                className="absolute top-[20%] left-[20%] w-40 h-40 rounded-full blur-3xl pointer-events-none"
-                style={{ background: 'radial-gradient(circle, rgba(34,211,238,0.6) 0%, rgba(34,211,238,0.2) 40%, transparent 70%)' }}
-                animate={{ 
-                  opacity: [0, 1, 1, 0, 0, 0],
-                  scale: [0.9, 1.2, 1.2, 0.9, 0.9, 0.9]
+                className="absolute top-[18%] left-[25%] w-44 h-44 rounded-full pointer-events-none mix-blend-screen"
+                style={{ 
+                  background: 'radial-gradient(circle, rgba(0,255,255,0.5) 0%, rgba(0,200,255,0.3) 30%, transparent 60%)',
+                  filter: 'blur(20px)'
                 }}
+                animate={{ opacity: [0, 1, 1, 0, 0, 0] }}
                 transition={{ 
                   duration: 6,
                   repeat: Infinity,
@@ -241,12 +247,12 @@ export default function Landing() {
               />
               {/* Knee zone glow */}
               <motion.div 
-                className="absolute top-[50%] right-[5%] w-36 h-36 rounded-full blur-3xl pointer-events-none"
-                style={{ background: 'radial-gradient(circle, rgba(34,211,238,0.6) 0%, rgba(34,211,238,0.2) 40%, transparent 70%)' }}
-                animate={{ 
-                  opacity: [0, 0, 0, 1, 1, 0, 0],
-                  scale: [0.9, 0.9, 0.9, 1.2, 1.2, 0.9, 0.9]
+                className="absolute top-[48%] right-[8%] w-40 h-40 rounded-full pointer-events-none mix-blend-screen"
+                style={{ 
+                  background: 'radial-gradient(circle, rgba(0,255,255,0.5) 0%, rgba(0,200,255,0.3) 30%, transparent 60%)',
+                  filter: 'blur(20px)'
                 }}
+                animate={{ opacity: [0, 0, 0, 1, 1, 0, 0] }}
                 transition={{ 
                   duration: 6,
                   repeat: Infinity,
@@ -256,24 +262,18 @@ export default function Landing() {
               />
               {/* Leg line glow */}
               <motion.div 
-                className="absolute top-[55%] left-[15%] w-24 h-56 rounded-full blur-3xl pointer-events-none"
-                style={{ background: 'radial-gradient(circle, rgba(34,211,238,0.5) 0%, rgba(34,211,238,0.15) 40%, transparent 70%)' }}
-                animate={{ 
-                  opacity: [0, 0, 0, 0, 1, 1, 0],
-                  scale: [0.9, 0.9, 0.9, 0.9, 1.2, 1.2, 0.9]
+                className="absolute top-[50%] left-[18%] w-28 h-52 rounded-full pointer-events-none mix-blend-screen"
+                style={{ 
+                  background: 'radial-gradient(circle, rgba(0,255,255,0.4) 0%, rgba(0,200,255,0.2) 30%, transparent 60%)',
+                  filter: 'blur(20px)'
                 }}
+                animate={{ opacity: [0, 0, 0, 0, 1, 1, 0] }}
                 transition={{ 
                   duration: 6,
                   repeat: Infinity,
                   times: [0, 0.33, 0.61, 0.66, 0.71, 0.95, 1],
                   ease: "easeInOut"
                 }}
-              />
-              <img 
-                src={anatomyImage}
-                alt="Backalast Turnout Tights on ballet dancer"
-                className="w-full max-w-md relative"
-                data-testid="img-tech-anatomy"
               />
             </div>
             

@@ -22,6 +22,7 @@ import proofHipStability from "@assets/2_9x16_1767919804220.png";
 import proofKneeSupport from "@assets/10_9x16_1767919804219.png";
 import proofGluteEngagement from "@assets/12_1x1_(1)_1767919804220.png";
 import fabricTexture from "@assets/4_1x1_1767924981254.png";
+import jacketImage from "@assets/Darkblue2-square-blank_1767927164041.png";
 
 interface SizeResult {
   size: string;
@@ -856,7 +857,7 @@ export default function Landing() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div>
               <img 
-                src="https://placehold.co/600x400/1a1a1a/444444?text=Backalast+Jacket"
+                src={jacketImage}
                 alt="Backalast Jacket"
                 className="w-full"
                 data-testid="img-jacket"

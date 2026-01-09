@@ -223,21 +223,49 @@ export default function Landing() {
                 <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div className="relative flex justify-center order-2 lg:order-1">
-              {/* Animated glow effect behind dancer */}
-              <div className="absolute inset-0 flex items-center justify-center">
-                <motion.div 
-                  className="w-[300px] h-[400px] rounded-full bg-gradient-radial from-cyan-500/20 via-cyan-500/5 to-transparent blur-3xl"
-                  animate={{ 
-                    scale: [1, 1.1, 1],
-                    opacity: [0.4, 0.6, 0.4]
-                  }}
-                  transition={{ 
-                    duration: 4,
-                    repeat: Infinity,
-                    ease: "easeInOut"
-                  }}
-                />
-              </div>
+              {/* Sequential pulsing glow spots */}
+              {/* Glute/Hip zone glow */}
+              <motion.div 
+                className="absolute top-[25%] left-[30%] w-32 h-32 rounded-full bg-gradient-radial from-cyan-400/40 via-cyan-500/10 to-transparent blur-2xl z-0"
+                animate={{ 
+                  opacity: [0, 0.8, 0.8, 0],
+                  scale: [0.8, 1.1, 1.1, 0.8]
+                }}
+                transition={{ 
+                  duration: 4,
+                  repeat: Infinity,
+                  times: [0, 0.1, 0.3, 0.33],
+                  ease: "easeInOut"
+                }}
+              />
+              {/* Knee zone glow */}
+              <motion.div 
+                className="absolute top-[55%] right-[15%] w-28 h-28 rounded-full bg-gradient-radial from-cyan-400/40 via-cyan-500/10 to-transparent blur-2xl z-0"
+                animate={{ 
+                  opacity: [0, 0, 0.8, 0.8, 0],
+                  scale: [0.8, 0.8, 1.1, 1.1, 0.8]
+                }}
+                transition={{ 
+                  duration: 4,
+                  repeat: Infinity,
+                  times: [0, 0.33, 0.43, 0.63, 0.66],
+                  ease: "easeInOut"
+                }}
+              />
+              {/* Leg line glow */}
+              <motion.div 
+                className="absolute top-[50%] left-[25%] w-20 h-48 rounded-full bg-gradient-radial from-cyan-400/30 via-cyan-500/10 to-transparent blur-2xl z-0"
+                animate={{ 
+                  opacity: [0, 0, 0.7, 0.7, 0],
+                  scale: [0.8, 0.8, 1.1, 1.1, 0.8]
+                }}
+                transition={{ 
+                  duration: 4,
+                  repeat: Infinity,
+                  times: [0, 0.66, 0.76, 0.96, 1],
+                  ease: "easeInOut"
+                }}
+              />
               <img 
                 src={anatomyImage}
                 alt="Backalast Turnout Tights on ballet dancer"

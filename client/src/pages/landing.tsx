@@ -23,6 +23,8 @@ import proofKneeSupport from "@assets/10_9x16_1767919804219.png";
 import proofGluteEngagement from "@assets/12_1x1_(1)_1767919804220.png";
 import fabricTexture from "@assets/4_1x1_1767924981254.png";
 import macroTexture from "@assets/macro-tot_1767928393315.png";
+import innerCoreImage from "@assets/generated_images/inner_fabric_compression_layer.png";
+import outerShellImage from "@assets/generated_images/outer_shell_fabric_surface.png";
 import jacketImage from "@assets/Darkblue2-square-blank_1767927164041.png";
 
 interface SizeResult {
@@ -490,12 +492,12 @@ export default function Landing() {
               <div className="relative">
                 {/* Connecting line - left */}
                 <div className="absolute right-full top-1/2 w-8 h-px bg-white/60 hidden md:block" />
-                {/* Lens circle with zoomed fabric */}
+                {/* Lens circle with inner core image */}
                 <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)]">
                   <img 
-                    src={fabricTexture}
+                    src={innerCoreImage}
                     alt="Inner core fabric detail"
-                    className="w-full h-full object-cover scale-[3] object-[30%_20%] brightness-90"
+                    className="w-full h-full object-cover"
                   />
                 </div>
               </div>
@@ -514,12 +516,12 @@ export default function Landing() {
               <div className="relative">
                 {/* Connecting line - right */}
                 <div className="absolute left-full top-1/2 w-8 h-px bg-white/60 hidden md:block" />
-                {/* Lens circle with zoomed fabric */}
+                {/* Lens circle with outer shell image */}
                 <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)]">
                   <img 
-                    src={fabricTexture}
+                    src={outerShellImage}
                     alt="Outer shell fabric detail"
-                    className="w-full h-full object-cover scale-[3] object-[70%_40%] brightness-110"
+                    className="w-full h-full object-cover"
                   />
                 </div>
               </div>

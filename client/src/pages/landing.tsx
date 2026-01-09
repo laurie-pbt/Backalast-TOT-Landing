@@ -1041,7 +1041,9 @@ export default function Landing() {
         />
         <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div>
+            <div className="relative">
+              <div className="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black pointer-events-none z-10" />
+              <div className="absolute inset-0 bg-gradient-to-b from-black via-transparent to-black pointer-events-none z-10" />
               <img 
                 src={jacketImage}
                 alt="Backalast Jacket"

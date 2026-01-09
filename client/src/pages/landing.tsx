@@ -223,10 +223,25 @@ export default function Landing() {
                 <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div className="relative flex justify-center order-2 lg:order-1">
+              {/* Animated glow effect behind dancer */}
+              <div className="absolute inset-0 flex items-center justify-center">
+                <motion.div 
+                  className="w-[300px] h-[400px] rounded-full bg-gradient-radial from-cyan-500/20 via-cyan-500/5 to-transparent blur-3xl"
+                  animate={{ 
+                    scale: [1, 1.1, 1],
+                    opacity: [0.4, 0.6, 0.4]
+                  }}
+                  transition={{ 
+                    duration: 4,
+                    repeat: Infinity,
+                    ease: "easeInOut"
+                  }}
+                />
+              </div>
               <img 
                 src={anatomyImage}
                 alt="Backalast Turnout Tights on ballet dancer"
-                className="w-full max-w-sm"
+                className="w-full max-w-md relative z-10"
                 data-testid="img-tech-anatomy"
               />
             </div>

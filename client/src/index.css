@@ -74,6 +74,12 @@
 }
 
 @layer utilities {
+  .bg-gradient-radial {
+    background: radial-gradient(circle, var(--tw-gradient-stops));
+  }
+}
+
+@layer utilities {
   .font-heading {
     font-family: var(--font-heading);
   }

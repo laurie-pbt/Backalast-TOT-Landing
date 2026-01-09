@@ -8,6 +8,7 @@ import logoBlack from "@assets/logo_backalast_1767909619910.png";
 import figureWhite from "@assets/Backalast_Figure_Only_White_1767909619909.png";
 import figureBlack from "@assets/Backalast_Figure_Only_1767909619909.png";
 import heroBanner from "@assets/3_16x9_1767909726386.png";
+import heroMobile from "@assets/3_9X16_1767934077754.png";
 
 import logoPBT from "@assets/PBT_Logo_1767916956982.png";
 import logoPBTChinese from "@assets/PBT_CHINESE_DANCE_1767916956981.png";
@@ -210,13 +211,23 @@ export default function Landing() {
         className="relative min-h-screen md:h-screen flex items-end"
         data-testid="hero-section"
       >
+        {/* Mobile hero image */}
         <div 
-          className="absolute inset-0 bg-cover bg-[center_30%] md:bg-center bg-no-repeat"
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat md:hidden"
+          style={{
+            backgroundImage: `url(${heroMobile})`
+          }}
+        >
+          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
+        </div>
+        {/* Desktop hero image */}
+        <div 
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat hidden md:block"
           style={{
             backgroundImage: `url(${heroBanner})`
           }}
         >
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10 md:from-black/70 md:via-black/20 md:to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
         </div>
         
         <div className="relative z-10 p-6 pt-24 pb-12 md:p-16 lg:p-24 max-w-3xl w-full">

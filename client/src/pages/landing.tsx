@@ -398,7 +398,7 @@ export default function Landing() {
             </div>
             
             {/* Row 4: Coverage & Opacity */}
-            <div className="grid grid-cols-3 border-b-2 border-black">
+            <div className="grid grid-cols-3">
               <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
                 <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Coverage & Opacity</p>
               </div>
@@ -417,31 +417,6 @@ export default function Landing() {
                   <div>
                     <p className="font-heading text-sm font-bold">Total Density</p>
                     <p className="text-xs text-black/60 mt-1">Remains 100% opaque during Grand Pliés and deep stretches.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            {/* Row 5: Waistband Profile */}
-            <div className="grid grid-cols-3">
-              <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
-                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Waistband Profile</p>
-              </div>
-              <div className="p-4 md:p-6 border-r-2 border-black bg-white">
-                <div className="flex items-start gap-3">
-                  <span className="text-neutral-400 text-xl mt-0.5">✕</span>
-                  <div>
-                    <p className="font-heading text-sm font-semibold text-neutral-500">Rolling Elastic</p>
-                    <p className="text-xs text-neutral-400 mt-1">Digs in and ruins the line under a leotard.</p>
-                  </div>
-                </div>
-              </div>
-              <div className="p-4 md:p-6 bg-white">
-                <div className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
-                  <div>
-                    <p className="font-heading text-sm font-bold">Seamless Core-Lock</p>
-                    <p className="text-xs text-black/60 mt-1">Lays distinctively flat for a smooth profile under leotards.</p>
                   </div>
                 </div>
               </div>

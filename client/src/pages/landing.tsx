@@ -310,15 +310,15 @@ export default function Landing() {
           <div className="border-2 border-black overflow-hidden">
             {/* Header Row */}
             <div className="grid grid-cols-3 bg-black text-white">
-              <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold border-r border-white/20 flex items-center justify-center">
+              <div className="px-3 py-2 md:px-4 md:py-3 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold border-r border-white/20 flex items-center justify-center">
                 Feature
               </div>
-              <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center border-r border-white/20 text-white/60 flex flex-col items-center justify-center gap-1">
+              <div className="px-3 py-2 md:px-4 md:py-3 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center border-r border-white/20 text-white/60 flex flex-col items-center justify-center">
                 <span>Standard</span>
                 <span>Tights</span>
               </div>
-              <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center flex flex-col items-center justify-center gap-2">
-                <img src={logoWhite} alt="Backalast" className="h-7 md:h-10" />
+              <div className="px-3 py-2 md:px-4 md:py-3 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center flex flex-col items-center justify-center gap-1">
+                <img src={logoWhite} alt="Backalast" className="h-5 md:h-6" />
                 <span>Turnout Tights</span>
               </div>
             </div>

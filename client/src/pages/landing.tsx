@@ -27,7 +27,7 @@ import premiumFabricBg from "@assets/generated_images/pure_matte_fabric_texture.
 import innerCoreImage from "@assets/generated_images/inner_fabric_compression_layer.png";
 import outerShellImage from "@assets/generated_images/black_tights_outer_surface.png";
 import jacketImage from "@assets/Darkblue2-square-blank_1767927164041.png";
-import anatomyImage from "@assets/generated_images/ballet_dancer_anatomical_turnout_photo.png";
+import anatomyImage from "@assets/generated_images/ballerina_in_backalast_tights_black_bg.png";
 
 interface SizeResult {
   size: string;
@@ -223,38 +223,12 @@ export default function Landing() {
                 <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div className="relative flex justify-center order-2 lg:order-1">
-              <div className="relative">
-                <img 
-                  src={anatomyImage}
-                  alt="Backalast Turnout Tights anatomical zones"
-                  className="w-full max-w-sm"
-                  data-testid="img-tech-anatomy"
-                />
-                
-                <div className="absolute top-[18%] left-0 flex items-center">
-                  <div className="text-right pr-3">
-                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Hip & Glute</p>
-                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Alignment</p>
-                  </div>
-                  <div className="w-16 h-px bg-gradient-to-r from-transparent via-neutral-400 to-neutral-300"></div>
-                </div>
-                
-                <div className="absolute top-[42%] left-0 flex items-center">
-                  <div className="text-right pr-3">
-                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Hamstring</p>
-                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Guide</p>
-                  </div>
-                  <div className="w-20 h-px bg-gradient-to-r from-transparent via-neutral-400 to-neutral-300"></div>
-                </div>
-                
-                <div className="absolute top-[68%] left-0 flex items-center">
-                  <div className="text-right pr-3">
-                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Knee</p>
-                    <p className="text-xs uppercase tracking-widest font-heading font-semibold text-white/90">Support</p>
-                  </div>
-                  <div className="w-12 h-px bg-gradient-to-r from-transparent via-neutral-400 to-neutral-300"></div>
-                </div>
-              </div>
+              <img 
+                src={anatomyImage}
+                alt="Backalast Turnout Tights on ballet dancer"
+                className="w-full max-w-sm"
+                data-testid="img-tech-anatomy"
+              />
             </div>
             
             <div className="order-1 lg:order-2">

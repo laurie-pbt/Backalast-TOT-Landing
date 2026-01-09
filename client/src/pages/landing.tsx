@@ -1042,8 +1042,12 @@ export default function Landing() {
         <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="relative">
-              <div className="absolute top-0 left-0 right-0 h-24 bg-gradient-to-b from-black to-transparent pointer-events-none z-10" />
-              <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-black to-transparent pointer-events-none z-10" />
+              <div className="absolute inset-0 pointer-events-none z-10" style={{
+                background: `
+                  linear-gradient(to right, black 0%, transparent 8%, transparent 92%, black 100%),
+                  linear-gradient(to bottom, black 0%, transparent 5%, transparent 95%, black 100%)
+                `
+              }} />
               <img 
                 src={jacketImage}
                 alt="Backalast Jacket"

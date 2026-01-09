@@ -294,6 +294,162 @@ export default function Landing() {
           </div>
         </div>
       </section>
+
+      {/* Comparison Section */}
+      <section 
+        className="py-20 md:py-32 bg-white"
+        data-testid="comparison-section"
+      >
+        <div className="max-w-5xl mx-auto px-8">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-4 tracking-tight">
+            The Technical Difference
+          </h2>
+          <p className="text-black/60 font-body text-center mb-12 max-w-2xl mx-auto">
+            See how Backalast Turnout Tights outperform standard ballet tights in every category.
+          </p>
+          
+          <div className="border-2 border-black overflow-hidden">
+            {/* Header Row */}
+            <div className="grid grid-cols-3 bg-black text-white">
+              <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold border-r border-white/20">
+                Feature
+              </div>
+              <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center border-r border-white/20 text-white/60">
+                Standard Ballet Tights
+              </div>
+              <div className="p-4 md:p-6 font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center">
+                Backalast Turnout Tights
+              </div>
+            </div>
+            
+            {/* Row 1: Construction */}
+            <div className="grid grid-cols-3 border-b-2 border-black">
+              <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
+                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Construction</p>
+              </div>
+              <div className="p-4 md:p-6 border-r-2 border-black bg-white">
+                <div className="flex items-start gap-3">
+                  <span className="text-neutral-400 text-xl mt-0.5">✕</span>
+                  <div>
+                    <p className="font-heading text-sm font-semibold text-neutral-500">Single-Layer Nylon</p>
+                    <p className="text-xs text-neutral-400 mt-1">Thin, sheer, lacks structural integrity.</p>
+                  </div>
+                </div>
+              </div>
+              <div className="p-4 md:p-6 bg-white">
+                <div className="flex items-start gap-3">
+                  <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
+                  <div>
+                    <p className="font-heading text-sm font-bold">Dual-Shell Tech Blend</p>
+                    <p className="text-xs text-black/60 mt-1">Inner core for grip, outer shell for graduated compression.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Row 2: Compression Profile */}
+            <div className="grid grid-cols-3 border-b-2 border-black">
+              <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
+                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Compression Profile</p>
+              </div>
+              <div className="p-4 md:p-6 border-r-2 border-black bg-white">
+                <div className="flex items-start gap-3">
+                  <span className="text-neutral-400 text-xl mt-0.5">✕</span>
+                  <div>
+                    <p className="font-heading text-sm font-semibold text-neutral-500">Uniform Squeeze</p>
+                    <p className="text-xs text-neutral-400 mt-1">Restricts blood flow and range of motion.</p>
+                  </div>
+                </div>
+              </div>
+              <div className="p-4 md:p-6 bg-white">
+                <div className="flex items-start gap-3">
+                  <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
+                  <div>
+                    <p className="font-heading text-sm font-bold">Targeted Zoning</p>
+                    <p className="text-xs text-black/60 mt-1">Tighter at ankles for recovery, flexible at knees for pliés.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Row 3: Muscle Feedback */}
+            <div className="grid grid-cols-3 border-b-2 border-black">
+              <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
+                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Muscle Feedback</p>
+              </div>
+              <div className="p-4 md:p-6 border-r-2 border-black bg-white">
+                <div className="flex items-start gap-3">
+                  <span className="text-neutral-400 text-xl mt-0.5">✕</span>
+                  <div>
+                    <p className="font-heading text-sm font-semibold text-neutral-500">Numb / Passive</p>
+                    <p className="text-xs text-neutral-400 mt-1">Hides muscle engagement.</p>
+                  </div>
+                </div>
+              </div>
+              <div className="p-4 md:p-6 bg-white">
+                <div className="flex items-start gap-3">
+                  <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
+                  <div>
+                    <p className="font-heading text-sm font-bold">High Proprioception</p>
+                    <p className="text-xs text-black/60 mt-1">Dual-layer resistance alerts you to alignment shifts.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Row 4: Opacity & Finish */}
+            <div className="grid grid-cols-3 border-b-2 border-black">
+              <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
+                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Opacity & Finish</p>
+              </div>
+              <div className="p-4 md:p-6 border-r-2 border-black bg-white">
+                <div className="flex items-start gap-3">
+                  <span className="text-neutral-400 text-xl mt-0.5">✕</span>
+                  <div>
+                    <p className="font-heading text-sm font-semibold text-neutral-500">Sheer / See-Through</p>
+                    <p className="text-xs text-neutral-400 mt-1">Becomes transparent under stage lights.</p>
+                  </div>
+                </div>
+              </div>
+              <div className="p-4 md:p-6 bg-white">
+                <div className="flex items-start gap-3">
+                  <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
+                  <div>
+                    <p className="font-heading text-sm font-bold">100% Opaque Shield</p>
+                    <p className="text-xs text-black/60 mt-1">Squat-proof density for zero transparency.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Row 5: Thermoregulation */}
+            <div className="grid grid-cols-3">
+              <div className="p-4 md:p-6 bg-[#F5F5F5] border-r-2 border-black">
+                <p className="font-heading text-sm md:text-base font-bold uppercase tracking-widest">Thermoregulation</p>
+              </div>
+              <div className="p-4 md:p-6 border-r-2 border-black bg-white">
+                <div className="flex items-start gap-3">
+                  <span className="text-neutral-400 text-xl mt-0.5">✕</span>
+                  <div>
+                    <p className="font-heading text-sm font-semibold text-neutral-500">Traps Moisture</p>
+                    <p className="text-xs text-neutral-400 mt-1">Cold when wet.</p>
+                  </div>
+                </div>
+              </div>
+              <div className="p-4 md:p-6 bg-white">
+                <div className="flex items-start gap-3">
+                  <Check className="w-5 h-5 text-black mt-0.5 shrink-0" strokeWidth={3} />
+                  <div>
+                    <p className="font-heading text-sm font-bold">Active Wicking</p>
+                    <p className="text-xs text-black/60 mt-1">Inner shell pulls sweat; outer shell evaporates it.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section 
         className="py-20 md:py-32 bg-[#F5F5F5]"
         data-testid="fit-calculator-section"

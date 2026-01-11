@@ -636,7 +636,7 @@ export default function Landing() {
               
               <div className="grid grid-cols-3 gap-4 mb-6">
                 <div>
-                  <label className="block text-xs uppercase tracking-widest font-semibold mb-2 font-heading">
+                  <label className="block text-xs uppercase tracking-widest font-semibold h-5 font-heading">
                     Height ({unit})
                   </label>
                   <input
@@ -644,12 +644,12 @@ export default function Landing() {
                     value={height}
                     onChange={(e) => setHeight(e.target.value)}
                     placeholder={unit === "cm" ? "168" : "66"}
-                    className="w-full bg-transparent border-b-2 border-black py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body"
+                    className="w-full bg-transparent border-b-2 border-black py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body mt-2"
                     data-testid="input-height"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs uppercase tracking-widest font-semibold mb-2 font-heading">
+                  <label className="block text-xs uppercase tracking-widest font-semibold h-5 font-heading">
                     Waist ({unit})
                   </label>
                   <input
@@ -657,12 +657,12 @@ export default function Landing() {
                     value={waist}
                     onChange={(e) => setWaist(e.target.value)}
                     placeholder={unit === "cm" ? "70" : "28"}
-                    className="w-full bg-transparent border-b-2 border-black py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body"
+                    className="w-full bg-transparent border-b-2 border-black py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body mt-2"
                     data-testid="input-waist"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs uppercase tracking-widest font-semibold mb-2 font-heading">
+                  <label className="block text-xs uppercase tracking-widest font-semibold h-5 font-heading">
                     Hip ({unit})
                   </label>
                   <input
@@ -670,7 +670,7 @@ export default function Landing() {
                     value={hip}
                     onChange={(e) => setHip(e.target.value)}
                     placeholder={unit === "cm" ? "95" : "38"}
-                    className="w-full bg-transparent border-b-2 border-black py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body"
+                    className="w-full bg-transparent border-b-2 border-black py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body mt-2"
                     data-testid="input-hip"
                   />
                 </div>

@@ -817,7 +817,7 @@ export default function Landing() {
                           <table className="w-full text-xs" data-testid="size-chart-table-mobile">
                             <thead>
                               <tr className="border-b-2 border-black">
-                                <th className="text-left py-2 pr-2 font-heading uppercase tracking-wider">Size</th>
+                                <th className="text-left py-2 px-2 font-heading uppercase tracking-wider">Size</th>
                                 <th className="text-left py-2 px-2 font-heading uppercase tracking-wider">US</th>
                                 <th className="text-left py-2 px-2 font-heading uppercase tracking-wider">UK</th>
                                 <th className="text-left py-2 px-2 font-heading uppercase tracking-wider">Waist</th>
@@ -830,7 +830,7 @@ export default function Landing() {
                                   key={row.size} 
                                   className={index % 2 === 0 ? "bg-white" : "bg-black/5"}
                                 >
-                                  <td className="py-2 pr-2 font-semibold">
+                                  <td className="py-2 px-2 font-semibold">
                                     {row.size}{row.note && <span className="text-black/50">*</span>}
                                   </td>
                                   <td className="py-2 px-2">{row.us}</td>

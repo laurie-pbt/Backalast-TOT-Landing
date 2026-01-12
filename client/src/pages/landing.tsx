@@ -1068,7 +1068,7 @@ export default function Landing() {
                 data-testid="logo-brand-section"
               />
               <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-6 tracking-tight leading-tight">
-                Built on the Legacy of the Backalast Jacket
+                Built on the <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>Legacy</span> of the Backalast Jacket
               </h2>
               <p className="text-white/70 font-body leading-relaxed mb-8">We spent four years perfecting the Backalast Jacket, proving that the right compression can transform a dancer's posture. Now, we've brought that expertise to your legs. By applying the same rigorous R&D principles, we've created the Turnout Tights, designed to activate and support your lower body with the same precision we brought to your upper body.</p>
               <a 

@@ -281,7 +281,7 @@ export default function Landing() {
               <motion.div 
                 className="absolute top-[22%] left-[35%] w-44 h-44 rounded-full pointer-events-none mix-blend-screen"
                 style={{ 
-                  background: 'radial-gradient(circle, rgba(72,83,176,0.5) 0%, rgba(72,83,176,0.3) 30%, transparent 60%)',
+                  background: 'radial-gradient(circle, rgba(72,83,176,0.75) 0%, rgba(72,83,176,0.5) 30%, transparent 60%)',
                   filter: 'blur(20px)'
                 }}
                 animate={{ opacity: [0, 1, 1, 0, 0, 0] }}
@@ -296,7 +296,7 @@ export default function Landing() {
               <motion.div 
                 className="absolute top-[48%] right-[8%] w-40 h-40 rounded-full pointer-events-none mix-blend-screen"
                 style={{ 
-                  background: 'radial-gradient(circle, rgba(72,83,176,0.5) 0%, rgba(72,83,176,0.3) 30%, transparent 60%)',
+                  background: 'radial-gradient(circle, rgba(72,83,176,0.75) 0%, rgba(72,83,176,0.5) 30%, transparent 60%)',
                   filter: 'blur(20px)'
                 }}
                 animate={{ opacity: [0, 0, 0, 1, 1, 0, 0] }}
@@ -311,7 +311,7 @@ export default function Landing() {
               <motion.div 
                 className="absolute top-[50%] left-[18%] w-28 h-52 rounded-full pointer-events-none mix-blend-screen"
                 style={{ 
-                  background: 'radial-gradient(circle, rgba(72,83,176,0.4) 0%, rgba(72,83,176,0.2) 30%, transparent 60%)',
+                  background: 'radial-gradient(circle, rgba(72,83,176,0.65) 0%, rgba(72,83,176,0.4) 30%, transparent 60%)',
                   filter: 'blur(20px)'
                 }}
                 animate={{ opacity: [0, 0, 0, 0, 1, 1, 0] }}

@@ -325,7 +325,7 @@ export default function Landing() {
             </div>
             
             <div className="order-1 lg:order-2">
-              <h2 className="font-heading text-4xl md:text-5xl font-bold uppercase tracking-tight mb-6 leading-tight italic">
+              <h2 className="font-heading text-4xl md:text-5xl font-bold uppercase tracking-tight mb-6 leading-tight">
                 It doesn't just<br/>fit your body,<br/><span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>it teaches it.</span>
               </h2>
               <p className="text-white/70 font-body leading-relaxed mb-8">
@@ -372,7 +372,7 @@ export default function Landing() {
         data-testid="comparison-section"
       >
         <div className="max-w-5xl mx-auto px-4 md:px-8">
-          <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-3 md:mb-4 tracking-tight italic">
+          <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-3 md:mb-4 tracking-tight">
             The <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>Technical</span> Difference
           </h2>
           <p className="text-black/60 font-body text-center mb-8 md:mb-12 max-w-2xl mx-auto text-sm md:text-base">
@@ -540,7 +540,7 @@ export default function Landing() {
         <div className="relative z-10 max-w-5xl mx-auto px-8">
           {/* Headline */}
           <div className="text-center mb-16">
-            <h2 className="font-heading text-2xl md:text-4xl lg:text-5xl font-bold uppercase tracking-tight text-white mb-4 italic">
+            <h2 className="font-heading text-2xl md:text-4xl lg:text-5xl font-bold uppercase tracking-tight text-white mb-4">
               Feel The <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>Difference</span>
             </h2>
             <p className="text-white/70 font-body max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
@@ -602,7 +602,7 @@ export default function Landing() {
         data-testid="fit-calculator-section"
       >
         <div className="max-w-5xl mx-auto px-8">
-          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-4 tracking-tight text-center italic">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-4 tracking-tight text-center">
             Find Your Fit
           </h2>
           <p className="text-black/60 font-body mb-8 text-center">
@@ -874,7 +874,7 @@ export default function Landing() {
           }}
         />
         <div className="max-w-6xl mx-auto px-4 md:px-8 relative z-10">
-          <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-8 md:mb-16 tracking-tight italic">
+          <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-8 md:mb-16 tracking-tight">
             Support in Every Move
           </h2>
           
@@ -957,7 +957,7 @@ export default function Landing() {
           aria-hidden="true"
         />
         <div className="max-w-7xl mx-auto px-4 relative z-10">
-          <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-2 md:mb-4 tracking-tight italic">
+          <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-2 md:mb-4 tracking-tight">
             The Pre-Order Process
           </h2>
           <p className="text-center text-black/60 font-body mb-8 md:mb-16 text-sm md:text-base">3 easy steps to secure your Turnout Tights</p>
@@ -1067,7 +1067,7 @@ export default function Landing() {
                 className="h-16 md:h-20 mb-8 mx-auto"
                 data-testid="logo-brand-section"
               />
-              <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-6 tracking-tight leading-tight italic">
+              <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-6 tracking-tight leading-tight">
                 Built on the Legacy of the Backalast Jacket
               </h2>
               <p className="text-white/70 font-body leading-relaxed mb-8">We spent four years perfecting the Backalast Jacket, proving that the right compression can transform a dancer's posture. Now, we've brought that expertise to your legs. By applying the same rigorous R&D principles, we've created the Turnout Tights, designed to activate and support your lower body with the same precision we brought to your upper body.</p>
@@ -1128,7 +1128,7 @@ export default function Landing() {
           <div className="w-20 h-20 border-2 border-white flex items-center justify-center mx-auto mb-8">
             <span className="font-heading text-3xl font-bold">30</span>
           </div>
-          <h2 className="font-heading text-3xl md:text-5xl font-bold uppercase mb-6 tracking-tight italic">
+          <h2 className="font-heading text-3xl md:text-5xl font-bold uppercase mb-6 tracking-tight">
             30-Day Risk-Free Trial
           </h2>
           <p className="text-white/70 font-body leading-relaxed mb-4 text-lg">
@@ -1175,7 +1175,7 @@ export default function Landing() {
             className="h-8 md:h-10 mx-auto mb-8"
             data-testid="logo-faq-section"
           />
-          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight italic">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
             Frequently Asked Questions
           </h2>
           

@@ -403,7 +403,7 @@ export default function Landing() {
                 <div className="p-4 md:p-6 bg-[#F5F5F5] border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Origin & R&D</p>
                 </div>
-                <div className="p-4 md:p-6 border-r border-black/10 bg-[#EBEBEB] group-hover:bg-[#E5E5E5] transition-colors">
+                <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
                     <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-400 flex items-center justify-center shrink-0 mt-0.5">
                       <span className="text-white text-xs md:text-sm font-bold">✕</span>
@@ -432,7 +432,7 @@ export default function Landing() {
                 <div className="p-4 md:p-6 bg-[#F5F5F5] border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Structure</p>
                 </div>
-                <div className="p-4 md:p-6 border-r border-black/10 bg-[#EBEBEB] group-hover:bg-[#E5E5E5] transition-colors">
+                <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
                     <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-400 flex items-center justify-center shrink-0 mt-0.5">
                       <span className="text-white text-xs md:text-sm font-bold">✕</span>
@@ -461,7 +461,7 @@ export default function Landing() {
                 <div className="p-4 md:p-6 bg-[#F5F5F5] border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Alignment</p>
                 </div>
-                <div className="p-4 md:p-6 border-r border-black/10 bg-[#EBEBEB] group-hover:bg-[#E5E5E5] transition-colors">
+                <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
                     <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-400 flex items-center justify-center shrink-0 mt-0.5">
                       <span className="text-white text-xs md:text-sm font-bold">✕</span>
@@ -490,7 +490,7 @@ export default function Landing() {
                 <div className="p-4 md:p-6 bg-[#F5F5F5] border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Fit</p>
                 </div>
-                <div className="p-4 md:p-6 border-r border-black/10 bg-[#EBEBEB] group-hover:bg-[#E5E5E5] transition-colors">
+                <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
                     <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-400 flex items-center justify-center shrink-0 mt-0.5">
                       <span className="text-white text-xs md:text-sm font-bold">✕</span>
@@ -519,7 +519,7 @@ export default function Landing() {
                 <div className="p-4 md:p-6 bg-[#F5F5F5] border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Finish</p>
                 </div>
-                <div className="p-4 md:p-6 border-r border-black/10 bg-[#EBEBEB] group-hover:bg-[#E5E5E5] transition-colors">
+                <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
                     <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-400 flex items-center justify-center shrink-0 mt-0.5">
                       <span className="text-white text-xs md:text-sm font-bold">✕</span>

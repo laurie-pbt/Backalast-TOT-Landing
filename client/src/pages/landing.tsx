@@ -326,7 +326,7 @@ export default function Landing() {
             
             <div className="order-1 lg:order-2">
               <h2 className="font-heading text-4xl md:text-5xl font-bold uppercase tracking-tight mb-6 leading-tight">
-                It doesn't just fit your body—it teaches it.
+                It doesn't just<br/>fit your body,<br/><span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>it teaches it.</span>
               </h2>
               <p className="text-white/70 font-body leading-relaxed mb-8">
                 Introducing the world's first Turnout Tights by Backalast. Born from 18 months of R&D, these tights fuse technical nylon-spandex with a dual-acting compression system to actively aid your turnout. Get the dynamic feedback you need to hold your alignment longer and recover faster.

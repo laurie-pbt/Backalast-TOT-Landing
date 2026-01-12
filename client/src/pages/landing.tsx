@@ -231,8 +231,8 @@ export default function Landing() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
         </div>
         
-        {/* Left gradient for text contrast */}
-        <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/30 to-transparent pointer-events-none hidden md:block" />
+        {/* Left gradient for text contrast - stops at center */}
+        <div className="absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-black/60 via-black/30 to-transparent pointer-events-none hidden md:block" />
         
         <div className="relative z-10 p-6 pt-24 pb-12 md:p-16 lg:p-24 max-w-3xl w-full">
           <h1 

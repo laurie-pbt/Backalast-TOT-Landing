@@ -208,7 +208,7 @@ export default function Landing() {
         </div>
       </div>
       <section 
-        className="relative min-h-screen md:h-screen flex items-end"
+        className="relative min-h-[85vh] md:h-[85vh] flex items-end"
         data-testid="hero-section"
       >
         {/* Mobile hero image */}
@@ -222,9 +222,10 @@ export default function Landing() {
         </div>
         {/* Desktop hero image */}
         <div 
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat hidden md:block"
+          className="absolute inset-0 bg-cover bg-no-repeat hidden md:block"
           style={{
-            backgroundImage: `url(${heroBanner})`
+            backgroundImage: `url(${heroBanner})`,
+            backgroundPosition: 'center 30%'
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />

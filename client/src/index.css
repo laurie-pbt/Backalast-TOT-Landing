@@ -78,7 +78,7 @@
   --color-platinum: #F5F5F5;
 
   --font-heading: 'Causten', sans-serif;
-  --font-body: 'Inter', sans-serif;
+  --font-body: "soleil", "Avenir", "Helvetica Neue", Arial, sans-serif;
 }
 
 :root {
@@ -103,7 +103,7 @@
   --ring: 0 0% 0%;
   --radius: 0;
 
-  --font-sans: 'Inter', sans-serif;
+  --font-sans: "soleil", "Avenir", "Helvetica Neue", Arial, sans-serif;
   --font-serif: Georgia, serif;
   --font-mono: Menlo, monospace;
 }

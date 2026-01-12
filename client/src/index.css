@@ -1,6 +1,54 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+@font-face {
+  font-family: 'Causten';
+  src: url('/attached_assets/Causten-Regular_1768194271195.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Causten';
+  src: url('/attached_assets/Causten-Medium_1768194271194.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Causten';
+  src: url('/attached_assets/Causten-SemiBold_1768194271195.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Causten';
+  src: url('/attached_assets/Causten-Bold_1768194271195.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Causten';
+  src: url('/attached_assets/Causten-ExtraBold_1768194271194.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Causten';
+  src: url('/attached_assets/Causten-Black_1768194271193.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
@@ -29,7 +77,7 @@
   --color-ring: hsl(var(--ring));
   --color-platinum: #F5F5F5;
 
-  --font-heading: 'Archivo', sans-serif;
+  --font-heading: 'Causten', sans-serif;
   --font-body: 'Inter', sans-serif;
 }
 

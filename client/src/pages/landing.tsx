@@ -231,6 +231,9 @@ export default function Landing() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
         </div>
         
+        {/* Left gradient for text contrast */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/30 to-transparent pointer-events-none hidden md:block" />
+        
         <div className="relative z-10 p-6 pt-24 pb-12 md:p-16 lg:p-24 max-w-3xl w-full">
           <h1 
             className="font-heading text-4xl md:text-6xl lg:text-7xl font-bold uppercase text-white tracking-tight leading-none mb-3 md:mb-4"

@@ -603,7 +603,7 @@ export default function Landing() {
       >
         <div className="max-w-5xl mx-auto px-8">
           <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-4 tracking-tight text-center">
-            Find Your Fit
+            Find <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>your</span> Fit
           </h2>
           <p className="text-black/60 font-body mb-8 text-center">
             Use the calculator or chart below to determine your fit.

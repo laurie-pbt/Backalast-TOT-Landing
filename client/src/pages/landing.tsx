@@ -29,7 +29,7 @@ import premiumFabricBg from "@assets/generated_images/pure_matte_fabric_texture.
 import innerCoreImage from "@assets/generated_images/inner_fabric_compression_layer.png";
 import outerShellImage from "@assets/generated_images/black_tights_outer_surface.png";
 import jacketImage from "@assets/Darkblue2-square-blank_1767927164041.png";
-import techAnatomyBg from "@assets/Backalast_leggings_BG_1768262153405.png";
+import techAnatomyBg from "@assets/Backalast_leggings_BG_1768262293401.png";
 import anatomyImage from "@assets/Backalast_tights_compression_with_arrows_1768258189749.png";
 
 interface SizeResult {

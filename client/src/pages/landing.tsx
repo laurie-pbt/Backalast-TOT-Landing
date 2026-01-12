@@ -1129,7 +1129,7 @@ export default function Landing() {
             <span className="font-heading text-3xl font-bold">30</span>
           </div>
           <h2 className="font-heading text-3xl md:text-5xl font-bold uppercase mb-6 tracking-tight">
-            30-Day Risk-Free Trial
+            30-Day <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>Risk-Free</span> Trial
           </h2>
           <p className="text-white/70 font-body leading-relaxed mb-4 text-lg">
             We're confident you'll love the Backalast Turnout Tights. Try them in class, feel the difference in your turnout, and experience the support for yourself. If they're not right for you, return them within 30 days for a full refund.

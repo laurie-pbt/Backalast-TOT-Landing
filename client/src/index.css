@@ -58,6 +58,14 @@
 }
 
 @font-face {
+  font-family: 'Perfectly Nineties';
+  src: url('/attached_assets/PerfectlyNineties-Italic_1768195738476.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
   font-family: 'Causten';
   src: url('/attached_assets/Causten-ExtraBoldOblique_1768194271193.otf') format('opentype');
   font-weight: 800;

@@ -29,6 +29,7 @@ import premiumFabricBg from "@assets/generated_images/pure_matte_fabric_texture.
 import innerCoreImage from "@assets/generated_images/inner_fabric_compression_layer.png";
 import outerShellImage from "@assets/generated_images/black_tights_outer_surface.png";
 import jacketImage from "@assets/Darkblue2-square-blank_1767927164041.png";
+import techAnatomyBg from "@assets/Frame_6_1768261992036.png";
 import anatomyImage from "@assets/Backalast_tights_compression_with_arrows_1768258189749.png";
 
 interface SizeResult {
@@ -256,17 +257,13 @@ export default function Landing() {
         className="bg-black text-white py-20 md:py-32 relative overflow-hidden"
         data-testid="tech-anatomy-section"
       >
-        <div 
-          className="absolute -inset-1/2 opacity-[0.12] pointer-events-none rotate-45"
-          aria-hidden="true"
-          style={{
-            backgroundImage: `url(${figureWhite})`,
-            backgroundSize: '8px',
-            backgroundRepeat: 'repeat',
-            width: '200%',
-            height: '200%',
-          }}
-        />
+        <div className="absolute inset-0" aria-hidden="true">
+          <img 
+            src={techAnatomyBg} 
+            alt="" 
+            className="w-full h-full object-cover"
+          />
+        </div>
                 <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div className="relative flex justify-center order-2 lg:order-1">

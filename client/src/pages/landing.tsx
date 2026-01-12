@@ -239,7 +239,7 @@ export default function Landing() {
             className="font-heading text-4xl md:text-6xl lg:text-7xl font-bold uppercase text-white tracking-tight leading-none mb-3 md:mb-4"
             data-testid="hero-title"
           >
-            Master Your Turnout
+            MASTER<br/><span style={{ fontFamily: '"noto-serif", serif', fontStyle: 'italic', textTransform: 'lowercase' }}>your</span> TURNOUT
           </h1>
           <p className="text-white/80 text-base md:text-xl tracking-wide mb-6 md:mb-8 font-body">
             Dual Layer Compression Technology

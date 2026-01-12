@@ -373,7 +373,7 @@ export default function Landing() {
       >
         <div className="max-w-5xl mx-auto px-4 md:px-8">
           <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-3 md:mb-4 tracking-tight">
-            The Technical <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>Difference</span>
+            The <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>Technical</span> Difference
           </h2>
           <p className="text-black/60 font-body text-center mb-8 md:mb-12 max-w-2xl mx-auto text-sm md:text-base">
             See how Backalast Turnout Tights outperform standard ballet tights in every category.

@@ -49,6 +49,22 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: 'Causten';
+  src: url('/attached_assets/Causten-BoldOblique_1768194271194.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Causten';
+  src: url('/attached_assets/Causten-ExtraBoldOblique_1768194271193.otf') format('opentype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {

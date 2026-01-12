@@ -958,7 +958,7 @@ export default function Landing() {
         />
         <div className="max-w-7xl mx-auto px-4 relative z-10">
           <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-2 md:mb-4 tracking-tight">
-            The Pre-Order Process
+            The Pre-Order <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>Process</span>
           </h2>
           <p className="text-center text-black/60 font-body mb-8 md:mb-16 text-sm md:text-base">3 easy steps to secure your Turnout Tights</p>
           

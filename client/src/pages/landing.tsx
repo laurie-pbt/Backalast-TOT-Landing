@@ -394,7 +394,7 @@ export default function Landing() {
                   <span>Tights</span>
                 </div>
                 <div className="px-3 py-5 md:px-6 md:py-6 bg-black font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center flex items-center justify-center">
-                  <img src={logoWhite} alt="Backalast" className="h-8 md:h-10" />
+                  <img src={logoWhite} alt="Backalast" className="h-10 md:h-12" />
                 </div>
               </div>
               
@@ -416,7 +416,7 @@ export default function Landing() {
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-gradient-to-br from-[#6366F1] via-[#7C8ADB] to-[#64748B] flex items-center justify-center shrink-0 mt-0.5">
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
@@ -445,7 +445,7 @@ export default function Landing() {
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-gradient-to-br from-[#6366F1] via-[#7C8ADB] to-[#64748B] flex items-center justify-center shrink-0 mt-0.5">
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
@@ -474,7 +474,7 @@ export default function Landing() {
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-gradient-to-br from-[#6366F1] via-[#7C8ADB] to-[#64748B] flex items-center justify-center shrink-0 mt-0.5">
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
@@ -503,7 +503,7 @@ export default function Landing() {
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-gradient-to-br from-[#6366F1] via-[#7C8ADB] to-[#64748B] flex items-center justify-center shrink-0 mt-0.5">
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
@@ -532,7 +532,7 @@ export default function Landing() {
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-gradient-to-br from-[#6366F1] via-[#7C8ADB] to-[#64748B] flex items-center justify-center shrink-0 mt-0.5">
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>

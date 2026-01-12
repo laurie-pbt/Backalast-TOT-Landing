@@ -1176,7 +1176,7 @@ export default function Landing() {
             data-testid="logo-faq-section"
           />
           <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
-            Frequently Asked Questions
+            Frequently <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>Asked</span> Questions
           </h2>
           
           <div className="mb-12">

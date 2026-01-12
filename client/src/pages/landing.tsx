@@ -386,158 +386,158 @@ export default function Landing() {
             <div className="relative border border-black/10 overflow-hidden shadow-[0_4px_60px_-15px_rgba(0,0,0,0.15)]">
               {/* Header Row */}
               <div className="grid grid-cols-3">
-                <div className="px-3 py-4 md:px-6 md:py-5 bg-[#F5F5F5] font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold border-r border-black/10 flex items-center justify-center text-black/40">
+                <div className="px-3 py-4 md:px-6 md:py-5 bg-black font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold border-r border-white/10 flex items-center justify-center text-white/60">
                   Feature
                 </div>
-                <div className="px-3 py-4 md:px-6 md:py-5 bg-[#F5F5F5] font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold text-center border-r border-black/10 text-black/40 flex flex-col items-center justify-center">
+                <div className="px-3 py-4 md:px-6 md:py-5 bg-[#E8E8E8] font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold text-center border-r border-black/10 text-black/50 flex flex-col items-center justify-center">
                   <span>Standard</span>
                   <span>Tights</span>
                 </div>
-                <div className="px-3 py-4 md:px-6 md:py-5 bg-black font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center flex items-center justify-center">
-                  <img src={logoWhite} alt="Backalast" className="h-6 md:h-8" />
+                <div className="px-3 py-5 md:px-6 md:py-6 bg-black font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center flex items-center justify-center">
+                  <img src={logoWhite} alt="Backalast" className="h-8 md:h-10" />
                 </div>
               </div>
               
               {/* Row 1: Origin & R&D */}
-              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300 hover:bg-black/[0.02]">
-                <div className="p-4 md:p-6 bg-white border-r border-black/10 flex items-center">
-                  <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black/70">Origin & R&D</p>
+              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
+                <div className="p-4 md:p-6 bg-[#F5F5F5] border-r border-black/10 flex items-center">
+                  <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Origin & R&D</p>
                 </div>
-                <div className="p-4 md:p-6 border-r border-black/10 bg-white">
+                <div className="p-4 md:p-6 border-r border-black/10 bg-[#EBEBEB] group-hover:bg-[#E5E5E5] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-100 flex items-center justify-center shrink-0 mt-0.5">
-                      <span className="text-neutral-300 text-xs md:text-sm font-medium">✕</span>
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <span className="text-white text-xs md:text-sm font-bold">✕</span>
                     </div>
                     <div>
-                      <p className="font-heading text-xs md:text-sm font-medium text-neutral-400">Factory White-Label</p>
-                      <p className="text-[11px] text-neutral-300 mt-1 hidden md:block leading-relaxed">Selected from a generic catalog. Zero innovation.</p>
+                      <p className="font-heading text-xs md:text-sm font-medium text-black/60">Factory White-Label</p>
+                      <p className="text-[11px] text-black/40 mt-1 hidden md:block leading-relaxed">Selected from a generic catalog. Zero innovation.</p>
                     </div>
                   </div>
                 </div>
-                <div className="p-4 md:p-6 bg-gradient-to-r from-white to-[#FAFAFA]">
+                <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
                     <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-bold text-black">2-Year Custom Engineering</p>
-                      <p className="text-[11px] text-black/50 mt-1 hidden md:block leading-relaxed">12+ prototypes developed, tested, and refined in-studio.</p>
+                      <p className="text-[11px] text-black/60 mt-1 hidden md:block leading-relaxed">12+ prototypes developed, tested, and refined in-studio.</p>
                     </div>
                   </div>
                 </div>
               </div>
               
               {/* Row 2: Structural Composition */}
-              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300 hover:bg-black/[0.02]">
-                <div className="p-4 md:p-6 bg-white border-r border-black/10 flex items-center">
-                  <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black/70">Structure</p>
+              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
+                <div className="p-4 md:p-6 bg-[#F5F5F5] border-r border-black/10 flex items-center">
+                  <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Structure</p>
                 </div>
-                <div className="p-4 md:p-6 border-r border-black/10 bg-white">
+                <div className="p-4 md:p-6 border-r border-black/10 bg-[#EBEBEB] group-hover:bg-[#E5E5E5] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-100 flex items-center justify-center shrink-0 mt-0.5">
-                      <span className="text-neutral-300 text-xs md:text-sm font-medium">✕</span>
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <span className="text-white text-xs md:text-sm font-bold">✕</span>
                     </div>
                     <div>
-                      <p className="font-heading text-xs md:text-sm font-medium text-neutral-400">Single-Layer Nylon</p>
-                      <p className="text-[11px] text-neutral-300 mt-1 hidden md:block leading-relaxed">Thin fabric offering cosmetic coverage only.</p>
+                      <p className="font-heading text-xs md:text-sm font-medium text-black/60">Single-Layer Nylon</p>
+                      <p className="text-[11px] text-black/40 mt-1 hidden md:block leading-relaxed">Thin fabric offering cosmetic coverage only.</p>
                     </div>
                   </div>
                 </div>
-                <div className="p-4 md:p-6 bg-gradient-to-r from-white to-[#FAFAFA]">
+                <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
                     <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-bold text-black">Dual-Layer System</p>
-                      <p className="text-[11px] text-black/50 mt-1 hidden md:block leading-relaxed">Inner compression shell + Outer sculpting layer.</p>
+                      <p className="text-[11px] text-black/60 mt-1 hidden md:block leading-relaxed">Inner compression shell + Outer sculpting layer.</p>
                     </div>
                   </div>
                 </div>
               </div>
               
               {/* Row 3: Alignment Guidance */}
-              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300 hover:bg-black/[0.02]">
-                <div className="p-4 md:p-6 bg-white border-r border-black/10 flex items-center">
-                  <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black/70">Alignment</p>
+              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
+                <div className="p-4 md:p-6 bg-[#F5F5F5] border-r border-black/10 flex items-center">
+                  <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Alignment</p>
                 </div>
-                <div className="p-4 md:p-6 border-r border-black/10 bg-white">
+                <div className="p-4 md:p-6 border-r border-black/10 bg-[#EBEBEB] group-hover:bg-[#E5E5E5] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-100 flex items-center justify-center shrink-0 mt-0.5">
-                      <span className="text-neutral-300 text-xs md:text-sm font-medium">✕</span>
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <span className="text-white text-xs md:text-sm font-bold">✕</span>
                     </div>
                     <div>
-                      <p className="font-heading text-xs md:text-sm font-medium text-neutral-400">Passive Elasticity</p>
-                      <p className="text-[11px] text-neutral-300 mt-1 hidden md:block leading-relaxed">Relies entirely on your muscle force to maintain rotation.</p>
+                      <p className="font-heading text-xs md:text-sm font-medium text-black/60">Passive Elasticity</p>
+                      <p className="text-[11px] text-black/40 mt-1 hidden md:block leading-relaxed">Relies entirely on your muscle force to maintain rotation.</p>
                     </div>
                   </div>
                 </div>
-                <div className="p-4 md:p-6 bg-gradient-to-r from-white to-[#FAFAFA]">
+                <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
                     <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-bold text-black">3D Directional Cues</p>
-                      <p className="text-[11px] text-black/50 mt-1 hidden md:block leading-relaxed">Silicone mapping guides turnout through glutes & knees.</p>
+                      <p className="text-[11px] text-black/60 mt-1 hidden md:block leading-relaxed">Silicone mapping guides turnout through glutes & knees.</p>
                     </div>
                   </div>
                 </div>
               </div>
               
               {/* Row 4: Fit Profiling */}
-              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300 hover:bg-black/[0.02]">
-                <div className="p-4 md:p-6 bg-white border-r border-black/10 flex items-center">
-                  <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black/70">Fit</p>
+              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
+                <div className="p-4 md:p-6 bg-[#F5F5F5] border-r border-black/10 flex items-center">
+                  <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Fit</p>
                 </div>
-                <div className="p-4 md:p-6 border-r border-black/10 bg-white">
+                <div className="p-4 md:p-6 border-r border-black/10 bg-[#EBEBEB] group-hover:bg-[#E5E5E5] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-100 flex items-center justify-center shrink-0 mt-0.5">
-                      <span className="text-neutral-300 text-xs md:text-sm font-medium">✕</span>
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <span className="text-white text-xs md:text-sm font-bold">✕</span>
                     </div>
                     <div>
-                      <p className="font-heading text-xs md:text-sm font-medium text-neutral-400">Universal Tube Sizing</p>
-                      <p className="text-[11px] text-neutral-300 mt-1 hidden md:block leading-relaxed">One length fits all; prone to bagging or gaps.</p>
+                      <p className="font-heading text-xs md:text-sm font-medium text-black/60">Universal Tube Sizing</p>
+                      <p className="text-[11px] text-black/40 mt-1 hidden md:block leading-relaxed">One length fits all; prone to bagging or gaps.</p>
                     </div>
                   </div>
                 </div>
-                <div className="p-4 md:p-6 bg-gradient-to-r from-white to-[#FAFAFA]">
+                <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
                     <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-bold text-black">Precision Fit Options</p>
-                      <p className="text-[11px] text-black/50 mt-1 hidden md:block leading-relaxed">Available in Standard & Petite for tailored inseam sculpting.</p>
+                      <p className="text-[11px] text-black/60 mt-1 hidden md:block leading-relaxed">Available in Standard & Petite for tailored inseam sculpting.</p>
                     </div>
                   </div>
                 </div>
               </div>
               
               {/* Row 5: Finish & Feel */}
-              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300 hover:bg-black/[0.02]">
-                <div className="p-4 md:p-6 bg-white border-r border-black/10 flex items-center">
-                  <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black/70">Finish</p>
+              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
+                <div className="p-4 md:p-6 bg-[#F5F5F5] border-r border-black/10 flex items-center">
+                  <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Finish</p>
                 </div>
-                <div className="p-4 md:p-6 border-r border-black/10 bg-white">
+                <div className="p-4 md:p-6 border-r border-black/10 bg-[#EBEBEB] group-hover:bg-[#E5E5E5] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-100 flex items-center justify-center shrink-0 mt-0.5">
-                      <span className="text-neutral-300 text-xs md:text-sm font-medium">✕</span>
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-neutral-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <span className="text-white text-xs md:text-sm font-bold">✕</span>
                     </div>
                     <div>
-                      <p className="font-heading text-xs md:text-sm font-medium text-neutral-400">High-Friction Synthetic</p>
-                      <p className="text-[11px] text-neutral-300 mt-1 hidden md:block leading-relaxed">Often feels dry or scratchy against the skin.</p>
+                      <p className="font-heading text-xs md:text-sm font-medium text-black/60">High-Friction Synthetic</p>
+                      <p className="text-[11px] text-black/40 mt-1 hidden md:block leading-relaxed">Often feels dry or scratchy against the skin.</p>
                     </div>
                   </div>
                 </div>
-                <div className="p-4 md:p-6 bg-gradient-to-r from-white to-[#FAFAFA]">
+                <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
                     <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-bold text-black">Silky Premium Finish</p>
-                      <p className="text-[11px] text-black/50 mt-1 hidden md:block leading-relaxed">Ultra-smooth, second-skin glide with a sophisticated glow.</p>
+                      <p className="text-[11px] text-black/60 mt-1 hidden md:block leading-relaxed">Ultra-smooth, second-skin glide with a sophisticated glow.</p>
                     </div>
                   </div>
                 </div>

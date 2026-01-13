@@ -247,7 +247,7 @@ export default function Landing() {
             Dual Layer Compression Technology
           </p>
           <button 
-            className="w-full md:w-auto bg-black text-white border-2 border-white px-6 md:px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
+            className="w-full md:w-auto bg-black text-white border border-white px-6 md:px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
             data-testid="button-preorder-hero"
           >
             Pre-Order Priority Access
@@ -364,7 +364,7 @@ export default function Landing() {
               </ul>
               
               <button 
-                className="bg-transparent text-white border-2 border-white px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
+                className="bg-transparent text-white border border-white px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
                 data-testid="button-preorder-june"
               >
                 Pre-Order for June 2026
@@ -1383,7 +1383,7 @@ export default function Landing() {
           </div>
           
           <button 
-            className="bg-black text-white border-2 border-black px-6 md:px-8 py-3 md:py-4 uppercase tracking-widest text-xs md:text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
+            className="bg-black text-white border border-black px-6 md:px-8 py-3 md:py-4 uppercase tracking-widest text-xs md:text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
             data-testid="button-secure-preorder"
           >
             Secure Pre-Order

@@ -333,7 +333,7 @@ export default function Landing() {
             
             <div className="order-1 lg:order-2">
               <h2 className="font-heading text-4xl md:text-5xl font-bold uppercase tracking-tight mb-6 leading-tight">
-                It doesn't just<br/>fit your body,<br/><span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: '36px' }}>it teaches it.</span>
+                It doesn't just<br/>fit your body,<br/><span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: 'inherit' }}>it teaches it.</span>
               </h2>
               <p className="text-white/70 font-body leading-relaxed mb-8">
                 Introducing the world's first Turnout Tights by Backalast. Born from 18 months of R&D, these tights fuse technical nylon-spandex with a dual-acting compression system to actively aid your turnout. Get the dynamic feedback you need to hold your alignment longer and recover faster.
@@ -380,7 +380,7 @@ export default function Landing() {
       >
         <div className="max-w-5xl mx-auto px-4 md:px-8">
           <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-3 md:mb-4 tracking-tight">
-            The <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: '36px' }}>Technical</span> Difference
+            The <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: 'inherit' }}>Technical</span> Difference
           </h2>
           <p className="text-black/60 font-body text-center mb-8 md:mb-12 max-w-2xl mx-auto text-sm md:text-base">
             See how Backalast Turnout Tights outperform standard ballet tights in every category.
@@ -564,7 +564,7 @@ export default function Landing() {
           {/* Headline */}
           <div className="text-center mb-12">
             <h2 className="font-heading text-2xl md:text-4xl lg:text-5xl font-bold uppercase tracking-tight text-white mb-4">
-              Feel The <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: '36px' }}>Difference</span>
+              Feel The <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: 'inherit' }}>Difference</span>
             </h2>
             <p className="text-white/70 font-body max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
               Backalast's custom dual-compression shell supports you through every moment.
@@ -626,7 +626,7 @@ export default function Landing() {
       >
         <div className="max-w-5xl mx-auto px-8">
           <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-4 tracking-tight text-center">
-            Find <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: '36px' }}>your</span> Fit
+            Find <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: 'inherit' }}>your</span> Fit
           </h2>
           <p className="text-black/60 font-body mb-8 text-center">
             Use the calculator or chart below to determine your fit.
@@ -892,7 +892,7 @@ export default function Landing() {
       >
         <div className="max-w-6xl mx-auto px-4 md:px-8 relative z-10">
           <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-8 md:mb-16 tracking-tight">
-            Support in <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: '36px' }}>every</span> Move
+            Support in <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: 'inherit' }}>every</span> Move
           </h2>
           
           {/* Desktop grid */}
@@ -975,7 +975,7 @@ export default function Landing() {
         />
         <div className="max-w-7xl mx-auto px-4 relative z-10">
           <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-2 md:mb-4 tracking-tight">
-            The Pre-Order <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: '36px' }}>Process</span>
+            The Pre-Order <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: 'inherit' }}>Process</span>
           </h2>
           <p className="text-center text-black/60 font-body mb-8 md:mb-16 text-sm md:text-base">3 easy steps to secure your Turnout Tights</p>
           
@@ -1079,7 +1079,7 @@ export default function Landing() {
                 data-testid="logo-brand-section"
               />
               <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase mb-6 tracking-tight leading-tight">
-                Built on the <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: '36px' }}>Legacy</span> of the Backalast Jacket
+                Built on the <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: 'inherit' }}>Legacy</span> of the Backalast Jacket
               </h2>
               <p className="text-white/70 font-body leading-relaxed mb-8">We spent four years perfecting the Backalast Jacket, proving that the right compression can transform a dancer's posture. Now, we've brought that expertise to your legs. By applying the same rigorous R&D principles, we've created the Turnout Tights, designed to activate and support your lower body with the same precision we brought to your upper body.</p>
               <a 
@@ -1137,7 +1137,7 @@ export default function Landing() {
         />
         <div className="max-w-3xl mx-auto px-8 relative z-10">
           <h2 className="font-heading text-3xl md:text-5xl font-bold uppercase mb-6 tracking-tight">
-            30-Day <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: '36px' }}>Risk-Free</span> Trial
+            30-Day <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: 'inherit' }}>Risk-Free</span> Trial
           </h2>
           <p className="text-white/70 font-body leading-relaxed mb-4 text-base">
             We're confident you'll love the Backalast Turnout Tights. Try them in class, feel the difference in your turnout, and experience the support for yourself. If they're not right for you, return them within 30 days for a full refund.
@@ -1181,7 +1181,7 @@ export default function Landing() {
             data-testid="logo-faq-section"
           />
           <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase text-center mb-16 tracking-tight">
-            Frequently <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: '36px' }}>Asked</span> Questions
+            Frequently <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: 'inherit' }}>Asked</span> Questions
           </h2>
           
           <div className="mb-12">

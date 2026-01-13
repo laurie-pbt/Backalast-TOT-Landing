@@ -423,7 +423,7 @@ export default function Landing() {
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#414467' }}>
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
@@ -452,7 +452,7 @@ export default function Landing() {
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#414467' }}>
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
@@ -481,7 +481,7 @@ export default function Landing() {
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#414467' }}>
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
@@ -510,7 +510,7 @@ export default function Landing() {
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#414467' }}>
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
@@ -539,7 +539,7 @@ export default function Landing() {
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#FAFAFA] transition-colors">
                   <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-black flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#414467' }}>
                       <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>

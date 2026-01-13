@@ -621,7 +621,7 @@ export default function Landing() {
       </section>
 
       <section 
-        className="py-20 md:py-32 bg-[#F4F5FC]"
+        className="py-20 md:py-32 bg-gradient-to-b from-[#F4F5FC] to-[#ECECF0]"
         data-testid="fit-calculator-section"
       >
         <div className="max-w-5xl mx-auto px-8">

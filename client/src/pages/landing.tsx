@@ -257,12 +257,22 @@ export default function Landing() {
           <p className="text-white/80 text-base md:text-xl tracking-wide mb-6 md:mb-8 font-body">
             Dual Layer Compression Technology
           </p>
-          <button 
-            className="w-full md:w-auto bg-black text-white border border-white px-6 md:px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
-            data-testid="button-preorder-hero"
-          >
-            Pre-Order Priority Access
-          </button>
+          <div className="relative w-full md:w-auto group">
+            <div className="absolute -inset-[1px] overflow-hidden">
+              <div 
+                className="absolute inset-0 animate-border-sweep"
+                style={{
+                  background: 'conic-gradient(from 45deg, transparent 0%, transparent 70%, #6F79C0 85%, #a5aadb 92%, white 100%)',
+                }}
+              />
+            </div>
+            <button 
+              className="relative w-full bg-black text-white px-6 md:px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300 border border-white"
+              data-testid="button-preorder-hero"
+            >
+              Pre-Order Priority Access
+            </button>
+          </div>
         </div>
       </section>
       <section 

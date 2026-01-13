@@ -632,7 +632,7 @@ export default function Landing() {
           </p>
 
           <div className="flex justify-center mb-8">
-            <div className="inline-flex bg-white border-2 border-black" data-testid="unit-toggle">
+            <div className="inline-flex bg-white border border-black/10 shadow-[0_2px_20px_-5px_rgba(0,0,0,0.1)]" data-testid="unit-toggle">
               <button
                 onClick={() => setUnit("cm")}
                 className={`px-6 py-3 uppercase tracking-widest text-xs font-semibold font-heading transition-colors ${
@@ -654,15 +654,19 @@ export default function Landing() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            <div className="bg-white border-2 border-black p-8">
-              <h3 className="font-heading text-lg font-bold uppercase tracking-widest mb-6 pb-4 border-b-2 border-black">
-                Size Calculator
-              </h3>
+          <div className="relative">
+            {/* Subtle glow behind */}
+            <div className="absolute -inset-4 md:-inset-8 bg-gradient-to-b from-black/5 via-transparent to-black/5 rounded-sm blur-2xl opacity-50" />
+            
+            <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-0">
+              <div className="bg-white border border-black/10 p-8 shadow-[0_4px_60px_-15px_rgba(0,0,0,0.15)] lg:border-r-0">
+                <h3 className="font-heading text-sm font-bold uppercase tracking-widest mb-6 pb-4 border-b border-black/10 text-black/80">
+                  Size Calculator
+                </h3>
               
               <div className="grid grid-cols-3 gap-4 mb-6">
                 <div>
-                  <label className="block text-xs uppercase tracking-widest font-semibold h-5 font-heading">
+                  <label className="block text-xs uppercase tracking-widest font-semibold h-5 font-heading text-black/70">
                     Height ({unit})
                   </label>
                   <input
@@ -670,12 +674,12 @@ export default function Landing() {
                     value={height}
                     onChange={(e) => setHeight(e.target.value)}
                     placeholder={unit === "cm" ? "168" : "66"}
-                    className="w-full bg-transparent border-b-2 border-black py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body mt-2"
+                    className="w-full bg-transparent border-b border-black/20 py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body mt-2"
                     data-testid="input-height"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs uppercase tracking-widest font-semibold h-5 font-heading">
+                  <label className="block text-xs uppercase tracking-widest font-semibold h-5 font-heading text-black/70">
                     Waist ({unit})
                   </label>
                   <input
@@ -683,12 +687,12 @@ export default function Landing() {
                     value={waist}
                     onChange={(e) => setWaist(e.target.value)}
                     placeholder={unit === "cm" ? "70" : "28"}
-                    className="w-full bg-transparent border-b-2 border-black py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body mt-2"
+                    className="w-full bg-transparent border-b border-black/20 py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body mt-2"
                     data-testid="input-waist"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs uppercase tracking-widest font-semibold h-5 font-heading">
+                  <label className="block text-xs uppercase tracking-widest font-semibold h-5 font-heading text-black/70">
                     Hip ({unit})
                   </label>
                   <input
@@ -696,7 +700,7 @@ export default function Landing() {
                     value={hip}
                     onChange={(e) => setHip(e.target.value)}
                     placeholder={unit === "cm" ? "95" : "38"}
-                    className="w-full bg-transparent border-b-2 border-black py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body mt-2"
+                    className="w-full bg-transparent border-b border-black/20 py-3 text-lg focus:outline-none focus:border-black/50 transition-colors font-body mt-2"
                     data-testid="input-hip"
                   />
                 </div>
@@ -704,7 +708,7 @@ export default function Landing() {
 
               <button
                 onClick={calculateSize}
-                className="w-full bg-black text-white border-2 border-black px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
+                className="w-full bg-black text-white border border-black px-8 py-4 uppercase tracking-widest text-sm font-semibold hover:bg-white hover:text-black transition-colors duration-300"
                 data-testid="button-calculate"
               >
                 Calculate Size
@@ -716,7 +720,7 @@ export default function Landing() {
                     initial={{ opacity: 0, y: -10 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -10 }}
-                    className="mt-6 p-4 border-2 border-black/20 bg-white text-center"
+                    className="mt-6 p-4 border border-black/10 bg-[#FAFAFA] text-center"
                     data-testid="calc-error"
                   >
                     <p className="text-sm font-body text-black/70">{calcError}</p>
@@ -728,7 +732,7 @@ export default function Landing() {
                     initial={{ opacity: 0, y: -10 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -10 }}
-                    className="mt-6 p-6 border-2 border-black bg-white text-center"
+                    className="mt-6 p-6 border border-black/10 bg-[#FAFAFA] text-center shadow-[0_2px_20px_-5px_rgba(0,0,0,0.1)]"
                     data-testid="calc-result"
                   >
                     <p className="text-sm font-body text-black/60 mb-2">We recommend:</p>
@@ -754,127 +758,128 @@ export default function Landing() {
               </p>
             </div>
 
-            <div>
-              {/* Desktop size chart - always visible */}
-              <div className="hidden lg:block">
-                <h3 className="font-heading text-lg font-bold uppercase tracking-widest mb-6 pb-4 border-b-2 border-black">
-                  Size Chart
-                </h3>
-
-                <div className="mb-6 space-y-2">
-                  <p className="text-sm font-body">
-                    <span className="font-semibold">Standard Fit:</span> Best for heights 166cm (5'5") and above.
-                  </p>
-                  <p className="text-sm font-body">
-                    <span className="font-semibold">Petite Fit:</span> Best for heights under 166cm (5'5"). Features a shorter inseam.
-                  </p>
-                </div>
-
-                <div className="overflow-x-auto">
-                  <table className="w-full text-sm" data-testid="size-chart-table">
-                    <thead>
-                      <tr className="border-b-2 border-black">
-                        <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">Size</th>
-                        <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">US</th>
-                        <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">UK/AU</th>
-                        <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">Waist ({unit})</th>
-                        <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest">Hip ({unit})</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {sizeChartData.map((row, index) => (
-                        <tr 
-                          key={row.size} 
-                          className={index % 2 === 0 ? "bg-white" : "bg-black/5"}
-                          data-testid={`size-row-${row.size}`}
-                        >
-                          <td className="py-3 px-4 font-semibold">
-                            {row.size}{row.note && <span className="text-black/50">*</span>}
-                          </td>
-                          <td className="py-3 px-4">{row.us}</td>
-                          <td className="py-3 px-4">{row.uk}</td>
-                          <td className="py-3 px-4">{formatRange(row.waistMin, row.waistMax)}</td>
-                          <td className="py-3 px-4">{formatRange(row.hipMin, row.hipMax)}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-                <p className="text-xs text-black/50 font-body mt-4 italic">
-                  *Size XXS is only available in Standard Fit.
-                </p>
-              </div>
-              
-              {/* Mobile size chart accordion */}
-              <div className="lg:hidden">
-                <button
-                  onClick={() => setSizeChartOpen(!sizeChartOpen)}
-                  className="w-full flex items-center justify-between py-4 border-b-2 border-black"
-                  data-testid="size-chart-accordion-toggle"
-                >
-                  <h3 className="font-heading text-base font-bold uppercase tracking-widest">
+              <div className="bg-white border border-black/10 p-8 shadow-[0_4px_60px_-15px_rgba(0,0,0,0.15)]">
+                {/* Desktop size chart - always visible */}
+                <div className="hidden lg:block">
+                  <h3 className="font-heading text-sm font-bold uppercase tracking-widest mb-6 pb-4 border-b border-black/10 text-black/80">
                     Size Chart
                   </h3>
-                  <div className="w-8 h-8 border-2 border-black flex items-center justify-center">
-                    {sizeChartOpen ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
+
+                  <div className="mb-6 space-y-2">
+                    <p className="text-sm font-body text-black/70">
+                      <span className="font-semibold text-black">Standard Fit:</span> Best for heights 166cm (5'5") and above.
+                    </p>
+                    <p className="text-sm font-body text-black/70">
+                      <span className="font-semibold text-black">Petite Fit:</span> Best for heights under 166cm (5'5"). Features a shorter inseam.
+                    </p>
                   </div>
-                </button>
+
+                  <div className="overflow-x-auto border border-black/10">
+                    <table className="w-full text-sm" data-testid="size-chart-table">
+                      <thead>
+                        <tr className="border-b border-black/10 bg-black">
+                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white/70">Size</th>
+                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white/70">US</th>
+                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white/70">UK/AU</th>
+                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white/70">Waist ({unit})</th>
+                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white/70">Hip ({unit})</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {sizeChartData.map((row, index) => (
+                          <tr 
+                            key={row.size} 
+                            className={`${index % 2 === 0 ? "bg-white" : "bg-[#FAFAFA]"} hover:bg-black/5 transition-colors`}
+                            data-testid={`size-row-${row.size}`}
+                          >
+                            <td className="py-3 px-4 font-semibold border-r border-black/5">
+                              {row.size}{row.note && <span className="text-black/50">*</span>}
+                            </td>
+                            <td className="py-3 px-4 text-black/70">{row.us}</td>
+                            <td className="py-3 px-4 text-black/70">{row.uk}</td>
+                            <td className="py-3 px-4 text-black/70">{formatRange(row.waistMin, row.waistMax)}</td>
+                            <td className="py-3 px-4 text-black/70">{formatRange(row.hipMin, row.hipMax)}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  <p className="text-xs text-black/50 font-body mt-4 italic">
+                    *Size XXS is only available in Standard Fit.
+                  </p>
+                </div>
+              
+              {/* Mobile size chart accordion */}
+                <div className="lg:hidden">
+                  <button
+                    onClick={() => setSizeChartOpen(!sizeChartOpen)}
+                    className="w-full flex items-center justify-between py-4 border-b border-black/10"
+                    data-testid="size-chart-accordion-toggle"
+                  >
+                    <h3 className="font-heading text-sm font-bold uppercase tracking-widest text-black/80">
+                      Size Chart
+                    </h3>
+                    <div className="w-8 h-8 border border-black/20 flex items-center justify-center">
+                      {sizeChartOpen ? <Minus className="w-4 h-4 text-black/60" /> : <Plus className="w-4 h-4 text-black/60" />}
+                    </div>
+                  </button>
                 
                 <AnimatePresence>
-                  {sizeChartOpen && (
-                    <motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3 }}
-                      className="overflow-hidden"
-                    >
-                      <div className="py-4">
-                        <div className="mb-4 space-y-2">
-                          <p className="text-xs font-body">
-                            <span className="font-semibold">Standard:</span> 166cm+ (5'5"+)
-                          </p>
-                          <p className="text-xs font-body">
-                            <span className="font-semibold">Petite:</span> Under 166cm (5'5")
-                          </p>
-                        </div>
-                        
-                        <div className="overflow-x-auto -mx-4 px-4">
-                          <table className="w-full text-xs" data-testid="size-chart-table-mobile">
-                            <thead>
-                              <tr className="border-b-2 border-black">
-                                <th className="text-left py-2 px-2 font-heading uppercase tracking-wider">Size</th>
-                                <th className="text-left py-2 px-2 font-heading uppercase tracking-wider">US</th>
-                                <th className="text-left py-2 px-2 font-heading uppercase tracking-wider">UK</th>
-                                <th className="text-left py-2 px-2 font-heading uppercase tracking-wider">Waist</th>
-                                <th className="text-left py-2 pl-2 font-heading uppercase tracking-wider">Hip</th>
-                              </tr>
-                            </thead>
-                            <tbody>
-                              {sizeChartData.map((row, index) => (
-                                <tr 
-                                  key={row.size} 
-                                  className={index % 2 === 0 ? "bg-white" : "bg-black/5"}
-                                >
-                                  <td className="py-2 px-2 font-semibold">
-                                    {row.size}{row.note && <span className="text-black/50">*</span>}
-                                  </td>
-                                  <td className="py-2 px-2">{row.us}</td>
-                                  <td className="py-2 px-2">{row.uk}</td>
-                                  <td className="py-2 px-2 whitespace-nowrap">{formatRange(row.waistMin, row.waistMax)}</td>
-                                  <td className="py-2 pl-2 whitespace-nowrap">{formatRange(row.hipMin, row.hipMax)}</td>
+                    {sizeChartOpen && (
+                      <motion.div
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: "auto", opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.3 }}
+                        className="overflow-hidden"
+                      >
+                        <div className="py-4">
+                          <div className="mb-4 space-y-2">
+                            <p className="text-xs font-body text-black/70">
+                              <span className="font-semibold text-black">Standard:</span> 166cm+ (5'5"+)
+                            </p>
+                            <p className="text-xs font-body text-black/70">
+                              <span className="font-semibold text-black">Petite:</span> Under 166cm (5'5")
+                            </p>
+                          </div>
+                          
+                          <div className="overflow-x-auto -mx-4 px-4 border border-black/10">
+                            <table className="w-full text-xs" data-testid="size-chart-table-mobile">
+                              <thead>
+                                <tr className="border-b border-black/10 bg-black">
+                                  <th className="text-left py-2 px-2 font-heading uppercase tracking-wider text-white/70">Size</th>
+                                  <th className="text-left py-2 px-2 font-heading uppercase tracking-wider text-white/70">US</th>
+                                  <th className="text-left py-2 px-2 font-heading uppercase tracking-wider text-white/70">UK</th>
+                                  <th className="text-left py-2 px-2 font-heading uppercase tracking-wider text-white/70">Waist</th>
+                                  <th className="text-left py-2 pl-2 font-heading uppercase tracking-wider text-white/70">Hip</th>
                                 </tr>
-                              ))}
-                            </tbody>
-                          </table>
+                              </thead>
+                              <tbody>
+                                {sizeChartData.map((row, index) => (
+                                  <tr 
+                                    key={row.size} 
+                                    className={index % 2 === 0 ? "bg-white" : "bg-[#FAFAFA]"}
+                                  >
+                                    <td className="py-2 px-2 font-semibold border-r border-black/5">
+                                      {row.size}{row.note && <span className="text-black/50">*</span>}
+                                    </td>
+                                    <td className="py-2 px-2 text-black/70">{row.us}</td>
+                                    <td className="py-2 px-2 text-black/70">{row.uk}</td>
+                                    <td className="py-2 px-2 whitespace-nowrap text-black/70">{formatRange(row.waistMin, row.waistMax)}</td>
+                                    <td className="py-2 pl-2 whitespace-nowrap text-black/70">{formatRange(row.hipMin, row.hipMax)}</td>
+                                  </tr>
+                                ))}
+                              </tbody>
+                            </table>
+                          </div>
+                          <p className="text-xs text-black/50 font-body mt-3 italic">
+                            *XXS: Standard Fit only. Units: {unit}
+                          </p>
                         </div>
-                        <p className="text-xs text-black/50 font-body mt-3 italic">
-                          *XXS: Standard Fit only. Units: {unit}
-                        </p>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
               </div>
             </div>
           </div>

@@ -263,6 +263,9 @@ export default function Landing() {
           >
             Pre-Order Priority Access
           </button>
+          <p className="text-white/60 text-xs md:text-sm tracking-wide mt-4 font-body">
+            50% deposit today • Ships June 2026 • 30-day risk-free trial
+          </p>
         </div>
       </section>
       <section 

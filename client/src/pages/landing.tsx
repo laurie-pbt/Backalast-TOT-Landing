@@ -375,7 +375,7 @@ export default function Landing() {
       </section>
       {/* Comparison Section */}
       <section 
-        className="py-20 md:py-32 bg-white"
+        className="py-20 md:py-32 bg-[#F4F5FC]"
         data-testid="comparison-section"
       >
         <div className="max-w-5xl mx-auto px-4 md:px-8">

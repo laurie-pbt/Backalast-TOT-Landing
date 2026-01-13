@@ -887,19 +887,9 @@ export default function Landing() {
         </div>
       </section>
       <section 
-        className="py-20 md:py-32 bg-white relative overflow-hidden"
+        className="py-20 md:py-32 bg-white"
         data-testid="visual-proof-section"
       >
-        <div 
-          className="absolute inset-0 opacity-20 pointer-events-none"
-          aria-hidden="true"
-        >
-          <img 
-            src={luxuryTexture}
-            alt=""
-            className="w-full h-full object-cover"
-          />
-        </div>
         <div className="max-w-6xl mx-auto px-4 md:px-8 relative z-10">
           <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-8 md:mb-16 tracking-tight">
             Support in <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>every</span> Move

@@ -390,7 +390,7 @@ export default function Landing() {
             {/* Subtle glow behind the table */}
             <div className="absolute -inset-4 md:-inset-8 bg-gradient-to-b from-black/5 via-transparent to-black/5 rounded-sm blur-2xl opacity-50" />
             
-            <div className="relative border border-black/10 overflow-hidden shadow-[0_4px_60px_-15px_rgba(80,84,133,0.25)]">
+            <div className="relative border border-black/10 overflow-hidden shadow-[0_4px_60px_-15px_rgba(80,84,133,0.35)]">
               {/* Header Row */}
               <div className="grid grid-cols-3">
                 <div className="px-3 py-4 md:px-6 md:py-5 bg-black font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold border-r border-white/10 flex items-center justify-center text-white/60">

@@ -392,28 +392,28 @@ export default function Landing() {
             
             <div className="relative border border-black/10 overflow-hidden shadow-[0_4px_60px_-15px_rgba(0,0,0,0.25)]">
               {/* Header Row */}
-              <div className="grid grid-cols-3">
-                <div className="px-3 py-4 md:px-6 md:py-5 bg-black font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold border-r border-white/10 flex items-center justify-center text-white">
+              <div className="grid" style={{ gridTemplateColumns: 'minmax(60px, 0.7fr) 1fr 1fr' }}>
+                <div className="px-2 py-4 md:px-6 md:py-5 bg-black font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold border-r border-white/10 flex items-center justify-center text-white">
                   Feature
                 </div>
-                <div className="px-3 py-4 md:px-6 md:py-5 bg-[#9B9BB0] font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold text-center border-r border-black/10 text-white flex flex-col items-center justify-center">
+                <div className="px-2 py-4 md:px-6 md:py-5 bg-[#9B9BB0] font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold text-center border-r border-black/10 text-white flex flex-col items-center justify-center">
                   <span>Standard</span>
                   <span>Tights</span>
                 </div>
-                <div className="px-3 py-5 md:px-6 md:py-6 bg-black font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center flex items-center justify-center">
+                <div className="px-2 py-5 md:px-6 md:py-6 bg-black font-heading text-xs md:text-sm uppercase tracking-widest font-semibold text-center flex items-center justify-center">
                   <img src={logoWhite} alt="Backalast" className="h-10 md:h-12" />
                 </div>
               </div>
               
               {/* Row 1: Origin & R&D */}
-              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
-                <div className="p-4 md:p-6 bg-[#FAFAFA] border-r border-black/10 flex items-center">
+              <div className="grid border-t border-black/10 group transition-colors duration-300" style={{ gridTemplateColumns: 'minmax(60px, 0.7fr) 1fr 1fr' }}>
+                <div className="p-2 md:p-6 bg-[#FAFAFA] border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Origin & R&D</p>
                 </div>
                 <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#F8F8FC] transition-colors">
-                  <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-[#9B9BB0] flex items-center justify-center shrink-0 mt-0.5">
-                      <span className="text-white text-xs md:text-sm font-bold">✕</span>
+                  <div className="flex items-start gap-1.5 md:gap-3">
+                    <div className="w-4 h-4 md:w-6 md:h-6 rounded-full bg-[#9B9BB0] flex items-center justify-center shrink-0 mt-0.5">
+                      <span className="text-white text-[10px] md:text-sm font-bold">✕</span>
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-medium text-black/60">Factory White-Label</p>
@@ -422,9 +422,9 @@ export default function Landing() {
                   </div>
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#F8F8FC] transition-colors">
-                  <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#505485' }}>
-                      <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
+                  <div className="flex items-start gap-1.5 md:gap-3">
+                    <div className="w-4 h-4 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#505485' }}>
+                      <Check className="w-2.5 h-2.5 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-bold text-black">2-Year Custom Engineering</p>
@@ -435,14 +435,14 @@ export default function Landing() {
               </div>
               
               {/* Row 2: Structural Composition */}
-              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
-                <div className="p-4 md:p-6 bg-[#FAFAFA] border-r border-black/10 flex items-center">
+              <div className="grid border-t border-black/10 group transition-colors duration-300" style={{ gridTemplateColumns: 'minmax(60px, 0.7fr) 1fr 1fr' }}>
+                <div className="p-2 md:p-6 bg-[#FAFAFA] border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Structure</p>
                 </div>
                 <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#F8F8FC] transition-colors">
-                  <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-[#9B9BB0] flex items-center justify-center shrink-0 mt-0.5">
-                      <span className="text-white text-xs md:text-sm font-bold">✕</span>
+                  <div className="flex items-start gap-1.5 md:gap-3">
+                    <div className="w-4 h-4 md:w-6 md:h-6 rounded-full bg-[#9B9BB0] flex items-center justify-center shrink-0 mt-0.5">
+                      <span className="text-white text-[10px] md:text-sm font-bold">✕</span>
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-medium text-black/60">Single-Layer Nylon</p>
@@ -451,9 +451,9 @@ export default function Landing() {
                   </div>
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#F8F8FC] transition-colors">
-                  <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#505485' }}>
-                      <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
+                  <div className="flex items-start gap-1.5 md:gap-3">
+                    <div className="w-4 h-4 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#505485' }}>
+                      <Check className="w-2.5 h-2.5 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-bold text-black">Dual-Layer System</p>
@@ -464,14 +464,14 @@ export default function Landing() {
               </div>
               
               {/* Row 3: Alignment Guidance */}
-              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
-                <div className="p-4 md:p-6 bg-[#FAFAFA] border-r border-black/10 flex items-center">
+              <div className="grid border-t border-black/10 group transition-colors duration-300" style={{ gridTemplateColumns: 'minmax(60px, 0.7fr) 1fr 1fr' }}>
+                <div className="p-2 md:p-6 bg-[#FAFAFA] border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Alignment</p>
                 </div>
                 <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#F8F8FC] transition-colors">
-                  <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-[#9B9BB0] flex items-center justify-center shrink-0 mt-0.5">
-                      <span className="text-white text-xs md:text-sm font-bold">✕</span>
+                  <div className="flex items-start gap-1.5 md:gap-3">
+                    <div className="w-4 h-4 md:w-6 md:h-6 rounded-full bg-[#9B9BB0] flex items-center justify-center shrink-0 mt-0.5">
+                      <span className="text-white text-[10px] md:text-sm font-bold">✕</span>
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-medium text-black/60">Passive Elasticity</p>
@@ -480,9 +480,9 @@ export default function Landing() {
                   </div>
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#F8F8FC] transition-colors">
-                  <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#505485' }}>
-                      <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
+                  <div className="flex items-start gap-1.5 md:gap-3">
+                    <div className="w-4 h-4 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#505485' }}>
+                      <Check className="w-2.5 h-2.5 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-bold text-black">3D Directional Cues</p>
@@ -493,14 +493,14 @@ export default function Landing() {
               </div>
               
               {/* Row 4: Fit Profiling */}
-              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
-                <div className="p-4 md:p-6 bg-[#FAFAFA] border-r border-black/10 flex items-center">
+              <div className="grid border-t border-black/10 group transition-colors duration-300" style={{ gridTemplateColumns: 'minmax(60px, 0.7fr) 1fr 1fr' }}>
+                <div className="p-2 md:p-6 bg-[#FAFAFA] border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Fit</p>
                 </div>
                 <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#F8F8FC] transition-colors">
-                  <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-[#9B9BB0] flex items-center justify-center shrink-0 mt-0.5">
-                      <span className="text-white text-xs md:text-sm font-bold">✕</span>
+                  <div className="flex items-start gap-1.5 md:gap-3">
+                    <div className="w-4 h-4 md:w-6 md:h-6 rounded-full bg-[#9B9BB0] flex items-center justify-center shrink-0 mt-0.5">
+                      <span className="text-white text-[10px] md:text-sm font-bold">✕</span>
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-medium text-black/60">Universal Tube Sizing</p>
@@ -509,9 +509,9 @@ export default function Landing() {
                   </div>
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#F8F8FC] transition-colors">
-                  <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#505485' }}>
-                      <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
+                  <div className="flex items-start gap-1.5 md:gap-3">
+                    <div className="w-4 h-4 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#505485' }}>
+                      <Check className="w-2.5 h-2.5 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-bold text-black">Precision Fit Options</p>
@@ -522,14 +522,14 @@ export default function Landing() {
               </div>
               
               {/* Row 5: Finish & Feel */}
-              <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
-                <div className="p-4 md:p-6 bg-[#FAFAFA] border-r border-black/10 flex items-center">
+              <div className="grid border-t border-black/10 group transition-colors duration-300" style={{ gridTemplateColumns: 'minmax(60px, 0.7fr) 1fr 1fr' }}>
+                <div className="p-2 md:p-6 bg-[#FAFAFA] border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Finish</p>
                 </div>
                 <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#F8F8FC] transition-colors">
-                  <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full bg-[#9B9BB0] flex items-center justify-center shrink-0 mt-0.5">
-                      <span className="text-white text-xs md:text-sm font-bold">✕</span>
+                  <div className="flex items-start gap-1.5 md:gap-3">
+                    <div className="w-4 h-4 md:w-6 md:h-6 rounded-full bg-[#9B9BB0] flex items-center justify-center shrink-0 mt-0.5">
+                      <span className="text-white text-[10px] md:text-sm font-bold">✕</span>
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-medium text-black/60">High-Friction Synthetic</p>
@@ -538,9 +538,9 @@ export default function Landing() {
                   </div>
                 </div>
                 <div className="p-4 md:p-6 bg-white group-hover:bg-[#F8F8FC] transition-colors">
-                  <div className="flex items-start gap-2 md:gap-3">
-                    <div className="w-5 h-5 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#505485' }}>
-                      <Check className="w-3 h-3 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
+                  <div className="flex items-start gap-1.5 md:gap-3">
+                    <div className="w-4 h-4 md:w-6 md:h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5" style={{ backgroundColor: '#505485' }}>
+                      <Check className="w-2.5 h-2.5 md:w-3.5 md:h-3.5 text-white" strokeWidth={3} />
                     </div>
                     <div>
                       <p className="font-heading text-xs md:text-sm font-bold text-black">Silky Premium Finish</p>

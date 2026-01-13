@@ -1136,9 +1136,6 @@ export default function Landing() {
           }}
         />
         <div className="max-w-3xl mx-auto px-8 relative z-10">
-          <div className="w-20 h-20 border-2 border-white flex items-center justify-center mx-auto mb-8">
-            <span className="font-heading text-3xl font-bold">30</span>
-          </div>
           <h2 className="font-heading text-3xl md:text-5xl font-bold uppercase mb-6 tracking-tight">
             30-Day <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>Risk-Free</span> Trial
           </h2>

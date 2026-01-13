@@ -1146,21 +1146,21 @@ export default function Landing() {
             Customer is responsible for return shipping. Please review our FAQ and Returns Policy for full terms and conditions.
           </p>
           <div className="grid grid-cols-3 gap-4 md:gap-8 mt-12 max-w-lg mx-auto">
-            <div className="text-center">
-              <div className="w-14 h-14 border-2 border-white flex items-center justify-center mx-auto mb-4">
-                <RotateCcw className="w-6 h-6" strokeWidth={1.5} />
+            <div className="text-center group cursor-pointer">
+              <div className="w-14 h-14 border border-white flex items-center justify-center mx-auto mb-4 transition-all duration-300 group-hover:bg-white group-hover:shadow-lg">
+                <RotateCcw className="w-6 h-6 transition-colors duration-300 group-hover:text-[#505485]" strokeWidth={1.5} />
               </div>
               <p className="text-xs uppercase tracking-widest font-heading">Easy Returns</p>
             </div>
-            <div className="text-center">
-              <div className="w-14 h-14 border-2 border-white flex items-center justify-center mx-auto mb-4">
-                <Shield className="w-6 h-6" strokeWidth={1.5} />
+            <div className="text-center group cursor-pointer">
+              <div className="w-14 h-14 border border-white flex items-center justify-center mx-auto mb-4 transition-all duration-300 group-hover:bg-white group-hover:shadow-lg">
+                <Shield className="w-6 h-6 transition-colors duration-300 group-hover:text-[#505485]" strokeWidth={1.5} />
               </div>
               <p className="text-xs uppercase tracking-widest font-heading">Full Refund</p>
             </div>
-            <div className="text-center">
-              <div className="w-14 h-14 border-2 border-white flex items-center justify-center mx-auto mb-4">
-                <Sparkles className="w-6 h-6" strokeWidth={1.5} />
+            <div className="text-center group cursor-pointer">
+              <div className="w-14 h-14 border border-white flex items-center justify-center mx-auto mb-4 transition-all duration-300 group-hover:bg-white group-hover:shadow-lg">
+                <Sparkles className="w-6 h-6 transition-colors duration-300 group-hover:text-[#505485]" strokeWidth={1.5} />
               </div>
               <p className="text-xs uppercase tracking-widest font-heading">No Risk</p>
             </div>

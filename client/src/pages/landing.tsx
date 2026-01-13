@@ -997,8 +997,8 @@ export default function Landing() {
                 <span className="text-xs font-heading uppercase tracking-widest text-black/40 mb-4 block">
                   {item.detail}
                 </span>
-                <div className="w-16 h-16 mx-auto mb-6 border-2 border-black flex items-center justify-center transition-all duration-300 group-hover:bg-black group-hover:text-white">
-                  <item.icon className="w-7 h-7" strokeWidth={1.5} />
+                <div className="w-16 h-16 mx-auto mb-6 border border-black/10 bg-white flex items-center justify-center transition-all duration-300 shadow-[0_4px_20px_-5px_rgba(0,0,0,0.1)] group-hover:bg-[#505485] group-hover:text-white group-hover:border-[#505485]">
+                  <item.icon className="w-7 h-7 text-[#505485] group-hover:text-white transition-colors" strokeWidth={1.5} />
                 </div>
                 <h3 className="font-heading text-lg font-bold uppercase tracking-widest mb-3">
                   {item.title}
@@ -1023,8 +1023,8 @@ export default function Landing() {
                     <span className="text-xs font-heading uppercase tracking-widest text-black/40 mb-4 block">
                       {item.detail}
                     </span>
-                    <div className="w-14 h-14 mx-auto mb-4 border-2 border-black flex items-center justify-center">
-                      <item.icon className="w-6 h-6" strokeWidth={1.5} />
+                    <div className="w-14 h-14 mx-auto mb-4 border border-black/10 bg-white flex items-center justify-center shadow-[0_4px_20px_-5px_rgba(0,0,0,0.1)]">
+                      <item.icon className="w-6 h-6 text-[#505485]" strokeWidth={1.5} />
                     </div>
                     <h3 className="font-heading text-base font-bold uppercase tracking-widest mb-3">
                       {item.title}

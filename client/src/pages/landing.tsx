@@ -340,21 +340,21 @@ export default function Landing() {
               
               <ul className="space-y-4 mb-10">
                 <li className="flex items-start gap-4">
-                  <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
+                  <span className="w-2.5 h-2.5 rounded-full border-2 mt-1.5 shrink-0" style={{ borderColor: '#6F79C0' }}></span>
                   <div>
                     <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Hip & Glute Alignment:</span>
                     <span className="text-sm font-body text-white/70 ml-2">Turnout originates from the hips through to the inner glutes—our compression maps this path to support sustained external rotation.</span>
                   </div>
                 </li>
                 <li className="flex items-start gap-4">
-                  <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
+                  <span className="w-2.5 h-2.5 rounded-full border-2 mt-1.5 shrink-0" style={{ borderColor: '#6F79C0' }}></span>
                   <div>
                     <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Hamstring Guide:</span>
                     <span className="text-sm font-body text-white/70 ml-2">Runs across the top of the inner thigh, providing tactile feedback to aid and reinforce proper turnout.</span>
                   </div>
                 </li>
                 <li className="flex items-start gap-4">
-                  <span className="w-2 h-2 bg-neutral-300 mt-2 shrink-0"></span>
+                  <span className="w-2.5 h-2.5 rounded-full border-2 mt-1.5 shrink-0" style={{ borderColor: '#6F79C0' }}></span>
                   <div>
                     <span className="text-sm font-heading font-semibold uppercase tracking-widest text-white">Knee Support:</span>
                     <span className="text-sm font-body text-white/70 ml-2">Graduated compression around the knee reduces strain and supports proper alignment during jumps and landings.</span>

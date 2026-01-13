@@ -556,7 +556,7 @@ export default function Landing() {
       {/* Experience the Difference - Material Science Section */}
       <section 
         className="relative py-20 md:py-28 overflow-hidden"
-        style={{ background: 'radial-gradient(ellipse at center, #505485 0%, #101010 70%)' }}
+        style={{ background: 'radial-gradient(ellipse at center 65%, #505485 0%, #101010 70%)' }}
         data-testid="experience-difference-section"
       >
         <div className="relative z-10 max-w-5xl mx-auto px-8">
@@ -571,16 +571,16 @@ export default function Landing() {
           </div>
 
           {/* Dual Lens Layout */}
-          <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
+          <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8">
             {/* Lens A - Inner Core */}
             <div className="flex items-center gap-6 group cursor-pointer">
               <div className="text-right hidden md:block transition-all duration-300 group-hover:scale-105 origin-right">
-                <p className="font-heading text-xs lg:text-sm font-bold uppercase tracking-widest text-white mb-1 transition-all duration-300 group-hover:text-base">Inner Core</p>
-                <p className="text-white/60 text-xs max-w-[180px] transition-all duration-300 group-hover:text-white/80">Sweat-wicking grip layer that locks to the skin without stickiness.</p>
+                <p className="font-heading text-sm font-bold uppercase tracking-widest text-white mb-1">Inner Core</p>
+                <p className="text-white/60 text-sm max-w-[180px] transition-all duration-300 group-hover:text-white/80">Sweat-wicking grip layer that locks to the skin without stickiness.</p>
               </div>
               <div className="relative">
-                {/* Rectangular frame with subtle curve */}
-                <div className="w-36 h-24 lg:w-48 lg:h-32 rounded-lg border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
+                {/* Rectangular frame with 20px curve */}
+                <div className="w-36 h-24 lg:w-48 lg:h-32 rounded-[20px] border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
                   <img 
                     src={innerCoreImage}
                     alt="Inner core fabric detail"
@@ -589,20 +589,20 @@ export default function Landing() {
                 </div>
               </div>
               <div className="text-left md:hidden">
-                <p className="font-heading text-xs font-bold uppercase tracking-widest text-white mb-1">Inner Core</p>
-                <p className="text-white/60 text-xs max-w-[140px]">Sweat-wicking grip layer.</p>
+                <p className="font-heading text-sm font-bold uppercase tracking-widest text-white mb-1">Inner Core</p>
+                <p className="text-white/60 text-sm max-w-[140px]">Sweat-wicking grip layer.</p>
               </div>
             </div>
 
             {/* Lens B - Outer Shell */}
             <div className="flex items-center gap-6 group cursor-pointer">
               <div className="text-right md:hidden">
-                <p className="font-heading text-xs font-bold uppercase tracking-widest text-white mb-1">Outer Shell</p>
-                <p className="text-white/60 text-xs max-w-[140px]">Matte compression shield.</p>
+                <p className="font-heading text-sm font-bold uppercase tracking-widest text-white mb-1">Outer Shell</p>
+                <p className="text-white/60 text-sm max-w-[140px]">Matte compression shield.</p>
               </div>
               <div className="relative">
-                {/* Rectangular frame with subtle curve */}
-                <div className="w-36 h-24 lg:w-48 lg:h-32 rounded-lg border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
+                {/* Rectangular frame with 20px curve */}
+                <div className="w-36 h-24 lg:w-48 lg:h-32 rounded-[20px] border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
                   <img 
                     src={outerShellImage}
                     alt="Outer shell fabric detail"
@@ -611,8 +611,8 @@ export default function Landing() {
                 </div>
               </div>
               <div className="text-left hidden md:block transition-all duration-300 group-hover:scale-105 origin-left">
-                <p className="font-heading text-xs lg:text-sm font-bold uppercase tracking-widest text-white mb-1 transition-all duration-300 group-hover:text-base">Outer Shell</p>
-                <p className="text-white/60 text-xs max-w-[180px] transition-all duration-300 group-hover:text-white/80">Matte-finish compression shield with sophisticated low-luster glow.</p>
+                <p className="font-heading text-sm font-bold uppercase tracking-widest text-white mb-1">Outer Shell</p>
+                <p className="text-white/60 text-sm max-w-[180px] transition-all duration-300 group-hover:text-white/80">Matte-finish compression shield with sophisticated low-luster glow.</p>
               </div>
             </div>
           </div>

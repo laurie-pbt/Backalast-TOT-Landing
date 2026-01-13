@@ -407,7 +407,7 @@ export default function Landing() {
               
               {/* Row 1: Origin & R&D */}
               <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
-                <div className="p-4 md:p-6 bg-[#F3F3F8] border-r border-black/10 flex items-center">
+                <div className="p-4 md:p-6 bg-white border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Origin & R&D</p>
                 </div>
                 <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#F8F8FC] transition-colors">
@@ -436,7 +436,7 @@ export default function Landing() {
               
               {/* Row 2: Structural Composition */}
               <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
-                <div className="p-4 md:p-6 bg-[#F3F3F8] border-r border-black/10 flex items-center">
+                <div className="p-4 md:p-6 bg-white border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Structure</p>
                 </div>
                 <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#F8F8FC] transition-colors">
@@ -465,7 +465,7 @@ export default function Landing() {
               
               {/* Row 3: Alignment Guidance */}
               <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
-                <div className="p-4 md:p-6 bg-[#F3F3F8] border-r border-black/10 flex items-center">
+                <div className="p-4 md:p-6 bg-white border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Alignment</p>
                 </div>
                 <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#F8F8FC] transition-colors">
@@ -494,7 +494,7 @@ export default function Landing() {
               
               {/* Row 4: Fit Profiling */}
               <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
-                <div className="p-4 md:p-6 bg-[#F3F3F8] border-r border-black/10 flex items-center">
+                <div className="p-4 md:p-6 bg-white border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Fit</p>
                 </div>
                 <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#F8F8FC] transition-colors">
@@ -523,7 +523,7 @@ export default function Landing() {
               
               {/* Row 5: Finish & Feel */}
               <div className="grid grid-cols-3 border-t border-black/10 group transition-colors duration-300">
-                <div className="p-4 md:p-6 bg-[#F3F3F8] border-r border-black/10 flex items-center">
+                <div className="p-4 md:p-6 bg-white border-r border-black/10 flex items-center">
                   <p className="font-heading text-[10px] md:text-xs font-bold uppercase tracking-wider md:tracking-widest text-black">Finish</p>
                 </div>
                 <div className="p-4 md:p-6 border-r border-black/10 bg-white group-hover:bg-[#F8F8FC] transition-colors">

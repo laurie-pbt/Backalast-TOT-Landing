@@ -267,13 +267,13 @@ export default function Landing() {
                 <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div className="relative flex justify-center order-2 lg:order-1">
-              {/* Floor shadow */}
+              {/* Floor reflection/shadow */}
               <div 
-                className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[80%] h-8 pointer-events-none"
+                className="absolute -bottom-4 left-1/2 w-[70%] h-6 pointer-events-none"
                 style={{
-                  background: 'radial-gradient(ellipse 100% 100% at 50% 0%, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.3) 40%, transparent 70%)',
-                  filter: 'blur(12px)',
-                  transform: 'translateX(-50%) translateY(50%)',
+                  background: 'radial-gradient(ellipse 100% 100% at 50% 50%, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0.08) 40%, transparent 70%)',
+                  filter: 'blur(8px)',
+                  transform: 'translateX(-50%)',
                 }}
               />
               <img 

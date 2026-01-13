@@ -911,7 +911,7 @@ export default function Landing() {
                 className="group"
                 data-testid={`visual-proof-${index + 1}`}
               >
-                <div className="relative overflow-hidden border-2 border-black aspect-[3/4]">
+                <div className="relative overflow-hidden border border-black aspect-[3/4]">
                   <img 
                     src={item.img}
                     alt={item.title}
@@ -935,7 +935,7 @@ export default function Landing() {
                   { img: proofGluteEngagement, title: "Glute Engagement" }
                 ].map((item, index) => (
                   <div key={index} className="flex-[0_0_85%] min-w-0 mr-4 first:ml-4">
-                    <div className="relative overflow-hidden border-2 border-black aspect-[3/4]">
+                    <div className="relative overflow-hidden border border-black aspect-[3/4]">
                       <img 
                         src={item.img}
                         alt={item.title}

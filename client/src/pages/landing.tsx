@@ -58,7 +58,7 @@ export default function Landing() {
     target: heroRef,
     offset: ["start start", "end start"]
   });
-  const heroY = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
+  const heroScale = useTransform(scrollYProgress, [0, 1], [1, 1.15]);
   
   // Carousel for proof images on mobile
   const [proofCarouselRef, proofCarouselApi] = useEmblaCarousel({ loop: true });
@@ -227,8 +227,7 @@ export default function Landing() {
           className="absolute inset-0 bg-cover bg-center bg-no-repeat md:hidden"
           style={{
             backgroundImage: `url(${heroMobile})`,
-            y: heroY,
-            scale: 1.1
+            scale: heroScale
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
@@ -239,8 +238,7 @@ export default function Landing() {
           style={{
             backgroundImage: `url(${heroBanner})`,
             backgroundPosition: 'center 30%',
-            y: heroY,
-            scale: 1.1
+            scale: heroScale
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />

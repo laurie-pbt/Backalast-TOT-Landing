@@ -28,7 +28,7 @@ import macroTexture from "@assets/macro-tot_1767928393315.png";
 import premiumFabricBg from "@assets/generated_images/pure_matte_fabric_texture.png";
 import innerCoreImage from "@assets/inner_fabric_compression_1768265493482.png";
 import outerShellImage from "@assets/black_tights_outer_surface_1768265493482.png";
-import jacketImage from "@assets/NO_BG_Darkblue2-square-blank_1767927164041-CfbHTZKK_1768269847243.png";
+import jacketImage from "@assets/Darkblue2-square-blank_1767927164041.png";
 import techAnatomyBg from "@assets/Backalast_leggings_BG_1768262293401.png";
 import anatomyImage from "@assets/Backalast_tights_compression_with_arrows_1768258189749.png";
 import luxuryTexture from "@assets/generated_images/subtle_luxury_silk_texture.png";
@@ -1062,27 +1062,19 @@ export default function Landing() {
         />
         <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div className="relative flex justify-center">
-              <div className="relative w-72 h-72 md:w-96 md:h-96">
-                {/* Circular frame with gradient fade */}
-                <div 
-                  className="absolute inset-0 rounded-full"
-                  style={{
-                    background: 'radial-gradient(circle, transparent 0%, transparent 60%, black 85%, black 100%)'
-                  }}
-                />
-                {/* Subject image positioned so head pokes out */}
-                <img 
-                  src={jacketImage}
-                  alt="Backalast Jacket"
-                  className="absolute left-1/2 -translate-x-1/2 -top-8 md:-top-12 w-[85%] h-auto"
-                  style={{
-                    maskImage: 'radial-gradient(ellipse 55% 65% at 50% 55%, black 0%, black 70%, transparent 100%)',
-                    WebkitMaskImage: 'radial-gradient(ellipse 55% 65% at 50% 55%, black 0%, black 70%, transparent 100%)'
-                  }}
-                  data-testid="img-jacket"
-                />
-              </div>
+            <div className="relative">
+              <div className="absolute inset-0 pointer-events-none z-10" style={{
+                background: `
+                  linear-gradient(to right, black 0%, transparent 15%, transparent 85%, black 100%),
+                  linear-gradient(to bottom, black 0%, transparent 10%, transparent 90%, black 100%)
+                `
+              }} />
+              <img 
+                src={jacketImage}
+                alt="Backalast Jacket"
+                className="w-full"
+                data-testid="img-jacket"
+              />
             </div>
             
             <div className="text-center">

@@ -73,6 +73,20 @@
   font-display: swap;
 }
 
+.accent-text {
+  font-family: 'Perfectly Nineties', serif;
+  font-style: italic;
+  font-weight: 300;
+  text-transform: lowercase;
+  font-size: 30px;
+}
+
+@media (min-width: 768px) {
+  .accent-text {
+    font-size: 36px;
+  }
+}
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {

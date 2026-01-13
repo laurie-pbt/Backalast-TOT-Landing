@@ -660,7 +660,7 @@ export default function Landing() {
             <div className="absolute -inset-4 md:-inset-8 bg-gradient-to-b from-black/5 via-transparent to-black/5 rounded-sm blur-2xl opacity-50" />
             
             <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-0">
-              <div className="bg-white border border-black/10 p-8 shadow-[0_4px_60px_-15px_rgba(80,84,133,0.35)] lg:border-r-0">
+              <div className="bg-[#F3F3F8] border border-black/10 p-8 shadow-[0_4px_60px_-15px_rgba(80,84,133,0.35)] lg:border-r-0">
                 <h3 className="font-heading text-sm font-bold uppercase tracking-widest mb-6 pb-4 border-b border-black/10 text-black/80">
                   Size Calculator
                 </h3>

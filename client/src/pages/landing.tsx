@@ -572,16 +572,19 @@ export default function Landing() {
           </div>
 
           {/* Dual Lens Layout */}
-          <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8">
+          <div className="flex flex-col md:flex-row items-center justify-center gap-10 md:gap-8">
             {/* Lens A - Inner Core */}
-            <div className="flex items-center gap-6 group cursor-pointer">
+            <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6 group cursor-pointer">
               <div className="text-right hidden md:block transition-all duration-300 group-hover:scale-105 origin-right">
                 <p className="font-heading text-sm font-bold uppercase tracking-widest text-white mb-1">Inner Core</p>
                 <p className="text-white/60 text-sm max-w-[180px] transition-all duration-300 group-hover:text-white/80">Sweat-wicking grip layer that locks to the skin without stickiness.</p>
               </div>
+              <div className="text-center md:hidden mb-2">
+                <p className="font-heading text-sm font-bold uppercase tracking-widest text-white mb-1">Inner Core</p>
+                <p className="text-white/60 text-sm">Sweat-wicking grip layer.</p>
+              </div>
               <div className="relative">
-                {/* Rectangular frame with 20px curve */}
-                <div className="w-40 h-28 lg:w-56 lg:h-36 rounded-[10px] border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
+                <div className="w-64 h-44 md:w-40 md:h-28 lg:w-56 lg:h-36 rounded-[10px] border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
                   <img 
                     src={innerCoreImage}
                     alt="Inner core fabric detail"
@@ -589,21 +592,16 @@ export default function Landing() {
                   />
                 </div>
               </div>
-              <div className="text-left md:hidden">
-                <p className="font-heading text-sm font-bold uppercase tracking-widest text-white mb-1">Inner Core</p>
-                <p className="text-white/60 text-sm max-w-[140px]">Sweat-wicking grip layer.</p>
-              </div>
             </div>
 
             {/* Lens B - Outer Shell */}
-            <div className="flex items-center gap-6 group cursor-pointer">
-              <div className="text-right md:hidden">
+            <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6 group cursor-pointer">
+              <div className="text-center md:hidden mb-2">
                 <p className="font-heading text-sm font-bold uppercase tracking-widest text-white mb-1">Outer Shell</p>
-                <p className="text-white/60 text-sm max-w-[140px]">Matte compression shield.</p>
+                <p className="text-white/60 text-sm">Matte compression shield.</p>
               </div>
               <div className="relative">
-                {/* Rectangular frame with 20px curve */}
-                <div className="w-40 h-28 lg:w-56 lg:h-36 rounded-[10px] border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
+                <div className="w-64 h-44 md:w-40 md:h-28 lg:w-56 lg:h-36 rounded-[10px] border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
                   <img 
                     src={outerShellImage}
                     alt="Outer shell fabric detail"

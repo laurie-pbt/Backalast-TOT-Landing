@@ -964,7 +964,7 @@ export default function Landing() {
         </div>
       </section>
       <section 
-        className="bg-[#F5F5F5] py-20 md:py-32 relative overflow-hidden"
+        className="bg-[#F6F6FA] py-20 md:py-32 relative overflow-hidden"
         data-testid="timeline-section"
       >
         <img 

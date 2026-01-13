@@ -1170,13 +1170,10 @@ export default function Landing() {
         <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-b from-transparent to-[#0a0a0a] pointer-events-none" />
       </section>
       <section 
-        className="py-20 md:py-32 bg-[#0a0a0a] text-white"
+        className="py-12 md:py-20 bg-[#0a0a0a] text-white"
         data-testid="faq-section"
       >
         <div className="max-w-4xl mx-auto px-8">
-          <div className="flex justify-center mb-6">
-            <div className="w-px h-16 bg-gradient-to-b from-white/0 via-white/30 to-white/0" />
-          </div>
           <img 
             src={logoWhite}
             alt="Backalast"

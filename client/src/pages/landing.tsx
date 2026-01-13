@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useScroll, useTransform } from "framer-motion";
 import { ChevronDown, ChevronLeft, ChevronRight, Check, RotateCcw, Shield, Sparkles, CalendarCheck, Package, Truck, Plus, Minus } from "lucide-react";
 import useEmblaCarousel from "embla-carousel-react";
 
@@ -51,6 +51,14 @@ export default function Landing() {
   const [techSectionVisible, setTechSectionVisible] = useState(false);
   const techSectionRef = useRef<HTMLDivElement>(null);
   const [sizeChartOpen, setSizeChartOpen] = useState(false);
+  
+  // Parallax effect for hero
+  const heroRef = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: heroRef,
+    offset: ["start start", "end start"]
+  });
+  const heroY = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
   
   // Carousel for proof images on mobile
   const [proofCarouselRef, proofCarouselApi] = useEmblaCarousel({ loop: true });
@@ -210,28 +218,33 @@ export default function Landing() {
         </div>
       </div>
       <section 
-        className="relative min-h-[85vh] md:h-[85vh] flex items-end"
+        ref={heroRef}
+        className="relative min-h-[85vh] md:h-[85vh] flex items-end overflow-hidden"
         data-testid="hero-section"
       >
-        {/* Mobile hero image */}
-        <div 
+        {/* Mobile hero image with parallax */}
+        <motion.div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat md:hidden"
           style={{
-            backgroundImage: `url(${heroMobile})`
+            backgroundImage: `url(${heroMobile})`,
+            y: heroY,
+            scale: 1.1
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
-        </div>
-        {/* Desktop hero image */}
-        <div 
+        </motion.div>
+        {/* Desktop hero image with parallax */}
+        <motion.div 
           className="absolute inset-0 bg-cover bg-no-repeat hidden md:block"
           style={{
             backgroundImage: `url(${heroBanner})`,
-            backgroundPosition: 'center 30%'
+            backgroundPosition: 'center 30%',
+            y: heroY,
+            scale: 1.1
           }}
         >
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-        </div>
+        </motion.div>
         
         {/* Left gradient for text contrast - stops at center */}
         <div className="absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-black/60 via-black/30 to-transparent pointer-events-none hidden md:block" />

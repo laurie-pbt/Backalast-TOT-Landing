@@ -557,7 +557,7 @@ export default function Landing() {
       {/* Experience the Difference - Material Science Section */}
       <section 
         className="relative py-20 md:py-28 overflow-hidden"
-        style={{ background: 'radial-gradient(ellipse at center 65%, #505485 0%, #101010 70%)' }}
+        style={{ background: 'radial-gradient(ellipse at center 65%, #555C80 0%, #101010 70%)' }}
         data-testid="experience-difference-section"
       >
         <div className="relative z-10 max-w-5xl mx-auto px-8">

@@ -778,12 +778,12 @@ export default function Landing() {
                   <div className="overflow-x-auto border border-black/10">
                     <table className="w-full text-sm" data-testid="size-chart-table">
                       <thead>
-                        <tr className="border-b border-black/10 bg-black">
-                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white/70">Size</th>
-                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white/70">US</th>
-                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white/70">UK/AU</th>
-                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white/70">Waist ({unit})</th>
-                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white/70">Hip ({unit})</th>
+                        <tr className="border-b border-black/10">
+                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white bg-[#9B9BB0]">Size</th>
+                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white bg-black">US</th>
+                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white bg-black">UK/AU</th>
+                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white bg-black">Waist ({unit})</th>
+                          <th className="text-left py-3 px-4 font-heading text-xs uppercase tracking-widest text-white bg-black">Hip ({unit})</th>
                         </tr>
                       </thead>
                       <tbody>
@@ -847,12 +847,12 @@ export default function Landing() {
                           <div className="overflow-x-auto -mx-4 px-4 border border-black/10">
                             <table className="w-full text-xs" data-testid="size-chart-table-mobile">
                               <thead>
-                                <tr className="border-b border-black/10 bg-black">
-                                  <th className="text-left py-2 px-2 font-heading uppercase tracking-wider text-white/70">Size</th>
-                                  <th className="text-left py-2 px-2 font-heading uppercase tracking-wider text-white/70">US</th>
-                                  <th className="text-left py-2 px-2 font-heading uppercase tracking-wider text-white/70">UK</th>
-                                  <th className="text-left py-2 px-2 font-heading uppercase tracking-wider text-white/70">Waist</th>
-                                  <th className="text-left py-2 pl-2 font-heading uppercase tracking-wider text-white/70">Hip</th>
+                                <tr className="border-b border-black/10">
+                                  <th className="text-left py-2 px-2 font-heading uppercase tracking-wider text-white bg-[#9B9BB0]">Size</th>
+                                  <th className="text-left py-2 px-2 font-heading uppercase tracking-wider text-white bg-black">US</th>
+                                  <th className="text-left py-2 px-2 font-heading uppercase tracking-wider text-white bg-black">UK</th>
+                                  <th className="text-left py-2 px-2 font-heading uppercase tracking-wider text-white bg-black">Waist</th>
+                                  <th className="text-left py-2 pl-2 font-heading uppercase tracking-wider text-white bg-black">Hip</th>
                                 </tr>
                               </thead>
                               <tbody>

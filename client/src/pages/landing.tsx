@@ -390,7 +390,7 @@ export default function Landing() {
             {/* Subtle glow behind the table */}
             <div className="absolute -inset-4 md:-inset-8 bg-gradient-to-b from-black/5 via-transparent to-black/5 rounded-sm blur-2xl opacity-50" />
             
-            <div className="relative border border-black/10 overflow-hidden shadow-[0_4px_60px_-15px_rgba(80,84,133,0.35)]">
+            <div className="relative border border-black/10 overflow-hidden shadow-[0_4px_60px_-15px_rgba(0,0,0,0.25)]">
               {/* Header Row */}
               <div className="grid grid-cols-3">
                 <div className="px-3 py-4 md:px-6 md:py-5 bg-black font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold border-r border-white/10 flex items-center justify-center text-white">
@@ -660,7 +660,7 @@ export default function Landing() {
             <div className="absolute -inset-4 md:-inset-8 bg-gradient-to-b from-black/5 via-transparent to-black/5 rounded-sm blur-2xl opacity-50" />
             
             <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-0">
-              <div className="bg-white border border-black/10 p-8 shadow-[0_4px_60px_-15px_rgba(80,84,133,0.35)] lg:border-r-0">
+              <div className="bg-white border border-black/10 p-8 shadow-[0_4px_60px_-15px_rgba(0,0,0,0.25)] lg:border-r-0">
                 <h3 className="font-heading text-sm font-bold uppercase tracking-widest mb-6 pb-4 border-b border-black/10 text-black/80">
                   Size Calculator
                 </h3>
@@ -759,7 +759,7 @@ export default function Landing() {
               </p>
             </div>
 
-              <div className="bg-white border border-black/10 p-8 shadow-[0_4px_60px_-15px_rgba(80,84,133,0.35)]">
+              <div className="bg-white border border-black/10 p-8 shadow-[0_4px_60px_-15px_rgba(0,0,0,0.25)]">
                 {/* Desktop size chart - always visible */}
                 <div className="hidden lg:block">
                   <h3 className="font-heading text-sm font-bold uppercase tracking-widest mb-6 pb-4 border-b border-black/10 text-black/80">

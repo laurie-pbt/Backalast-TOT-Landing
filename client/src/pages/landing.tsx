@@ -561,7 +561,7 @@ export default function Landing() {
       >
         <div className="relative z-10 max-w-5xl mx-auto px-8">
           {/* Headline */}
-          <div className="text-center mb-16">
+          <div className="text-center mb-12">
             <h2 className="font-heading text-2xl md:text-4xl lg:text-5xl font-bold uppercase tracking-tight text-white mb-4">
               Feel The <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>Difference</span>
             </h2>
@@ -580,7 +580,7 @@ export default function Landing() {
               </div>
               <div className="relative">
                 {/* Rectangular frame with 20px curve */}
-                <div className="w-36 h-24 lg:w-48 lg:h-32 rounded-[20px] border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
+                <div className="w-40 h-28 lg:w-56 lg:h-36 rounded-[10px] border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
                   <img 
                     src={innerCoreImage}
                     alt="Inner core fabric detail"
@@ -602,7 +602,7 @@ export default function Landing() {
               </div>
               <div className="relative">
                 {/* Rectangular frame with 20px curve */}
-                <div className="w-36 h-24 lg:w-48 lg:h-32 rounded-[20px] border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
+                <div className="w-40 h-28 lg:w-56 lg:h-36 rounded-[10px] border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
                   <img 
                     src={outerShellImage}
                     alt="Outer shell fabric detail"

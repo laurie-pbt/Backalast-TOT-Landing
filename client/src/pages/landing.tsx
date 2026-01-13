@@ -1136,6 +1136,9 @@ export default function Landing() {
           }}
         />
         <div className="max-w-3xl mx-auto px-8 relative z-10">
+          <div className="w-20 h-20 border-2 border-white flex items-center justify-center mx-auto mb-8">
+            <span className="font-heading text-3xl font-bold">30</span>
+          </div>
           <h2 className="font-heading text-3xl md:text-5xl font-bold uppercase mb-6 tracking-tight">
             30-Day <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>Risk-Free</span> Trial
           </h2>
@@ -1146,21 +1149,21 @@ export default function Landing() {
             Customer is responsible for return shipping. Please review our FAQ and Returns Policy for full terms and conditions.
           </p>
           <div className="grid grid-cols-3 gap-4 md:gap-8 mt-12 max-w-lg mx-auto">
-            <div className="text-center group cursor-pointer">
-              <div className="w-16 h-16 mx-auto mb-4 border border-white/20 bg-white flex items-center justify-center transition-all duration-300 shadow-[0_4px_20px_-5px_rgba(0,0,0,0.25)] group-hover:bg-[#505485] group-hover:border-[#505485]">
-                <RotateCcw className="w-6 h-6 transition-colors duration-300 text-[#505485] group-hover:text-white" strokeWidth={1.5} />
+            <div className="text-center">
+              <div className="w-14 h-14 border-2 border-white flex items-center justify-center mx-auto mb-4">
+                <RotateCcw className="w-6 h-6" strokeWidth={1.5} />
               </div>
               <p className="text-xs uppercase tracking-widest font-heading">Easy Returns</p>
             </div>
-            <div className="text-center group cursor-pointer">
-              <div className="w-16 h-16 mx-auto mb-4 border border-white/20 bg-white flex items-center justify-center transition-all duration-300 shadow-[0_4px_20px_-5px_rgba(0,0,0,0.25)] group-hover:bg-[#505485] group-hover:border-[#505485]">
-                <Shield className="w-6 h-6 transition-colors duration-300 text-[#505485] group-hover:text-white" strokeWidth={1.5} />
+            <div className="text-center">
+              <div className="w-14 h-14 border-2 border-white flex items-center justify-center mx-auto mb-4">
+                <Shield className="w-6 h-6" strokeWidth={1.5} />
               </div>
               <p className="text-xs uppercase tracking-widest font-heading">Full Refund</p>
             </div>
-            <div className="text-center group cursor-pointer">
-              <div className="w-16 h-16 mx-auto mb-4 border border-white/20 bg-white flex items-center justify-center transition-all duration-300 shadow-[0_4px_20px_-5px_rgba(0,0,0,0.25)] group-hover:bg-[#505485] group-hover:border-[#505485]">
-                <Sparkles className="w-6 h-6 transition-colors duration-300 text-[#505485] group-hover:text-white" strokeWidth={1.5} />
+            <div className="text-center">
+              <div className="w-14 h-14 border-2 border-white flex items-center justify-center mx-auto mb-4">
+                <Sparkles className="w-6 h-6" strokeWidth={1.5} />
               </div>
               <p className="text-xs uppercase tracking-widest font-heading">No Risk</p>
             </div>

@@ -563,7 +563,7 @@ export default function Landing() {
         <div className="relative z-10 max-w-5xl mx-auto px-8">
           {/* Headline */}
           <div className="text-center mb-12">
-            <h2 className="font-heading text-2xl md:text-4xl lg:text-5xl font-bold uppercase tracking-tight text-white mb-4">
+            <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold uppercase tracking-tight text-white mb-4">
               Feel The <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase', fontSize: '1.1em' }}>Difference</span>
             </h2>
             <p className="text-white/70 font-body max-w-2xl mx-auto text-sm md:text-base leading-relaxed">

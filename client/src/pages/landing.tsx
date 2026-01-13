@@ -887,11 +887,11 @@ export default function Landing() {
         </div>
       </section>
       <section 
-        className="py-20 md:py-32 bg-[#FAFAFA] relative overflow-hidden"
+        className="py-20 md:py-32 bg-white relative overflow-hidden"
         data-testid="visual-proof-section"
       >
         <div 
-          className="absolute inset-0 opacity-30 pointer-events-none"
+          className="absolute inset-0 opacity-20 pointer-events-none"
           aria-hidden="true"
         >
           <img 

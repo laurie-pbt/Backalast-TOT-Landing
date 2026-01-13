@@ -1093,7 +1093,7 @@ export default function Landing() {
           </div>
         </div>
       </section>
-      <p className="text-center text-xs uppercase tracking-widest text-black/40 font-heading py-6 bg-white">
+      <p className="text-center text-xs uppercase tracking-widest text-black/40 font-heading pt-6 pb-2 bg-white">
           Trusted by Global Leaders & Institutions
         </p>
       <section 

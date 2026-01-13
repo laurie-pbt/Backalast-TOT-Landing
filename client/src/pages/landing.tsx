@@ -267,10 +267,19 @@ export default function Landing() {
                 <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div className="relative flex justify-center order-2 lg:order-1">
+              {/* Floor shadow */}
+              <div 
+                className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[80%] h-8 pointer-events-none"
+                style={{
+                  background: 'radial-gradient(ellipse 100% 100% at 50% 0%, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.3) 40%, transparent 70%)',
+                  filter: 'blur(12px)',
+                  transform: 'translateX(-50%) translateY(50%)',
+                }}
+              />
               <img 
                 src={anatomyImage}
                 alt="Backalast Turnout Tights on ballet dancer"
-                className="w-full max-w-md relative"
+                className="w-full max-w-md relative z-10"
                 data-testid="img-tech-anatomy"
               />
               {/* Sequential pulsing glow spots - overlaid on top */}

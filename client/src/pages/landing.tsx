@@ -31,6 +31,7 @@ import outerShellImage from "@assets/black_tights_outer_surface_1768265493482.pn
 import jacketImage from "@assets/Darkblue2-square-blank_1767927164041.png";
 import techAnatomyBg from "@assets/Backalast_leggings_BG_1768262293401.png";
 import anatomyImage from "@assets/Backalast_tights_compression_with_arrows_1768258189749.png";
+import luxuryTexture from "@assets/generated_images/subtle_luxury_silk_texture.png";
 
 interface SizeResult {
   size: string;
@@ -886,20 +887,19 @@ export default function Landing() {
         </div>
       </section>
       <section 
-        className="py-20 md:py-32 bg-white relative overflow-hidden"
+        className="py-20 md:py-32 bg-[#FAFAFA] relative overflow-hidden"
         data-testid="visual-proof-section"
       >
         <div 
-          className="absolute -inset-1/2 opacity-[0.06] pointer-events-none rotate-45"
+          className="absolute inset-0 opacity-30 pointer-events-none"
           aria-hidden="true"
-          style={{
-            backgroundImage: `url(${figureBlack})`,
-            backgroundSize: '8px',
-            backgroundRepeat: 'repeat',
-            width: '200%',
-            height: '200%',
-          }}
-        />
+        >
+          <img 
+            src={luxuryTexture}
+            alt=""
+            className="w-full h-full object-cover"
+          />
+        </div>
         <div className="max-w-6xl mx-auto px-4 md:px-8 relative z-10">
           <h2 className="font-heading text-2xl md:text-4xl font-bold uppercase text-center mb-8 md:mb-16 tracking-tight">
             Support in <span style={{ fontFamily: '"Perfectly Nineties", serif', fontStyle: 'italic', fontWeight: 300, textTransform: 'lowercase' }}>every</span> Move

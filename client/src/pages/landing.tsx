@@ -26,8 +26,8 @@ import proofGluteEngagement from "@assets/12_1x1_(1)_1767919804220.png";
 import fabricTexture from "@assets/4_1x1_1767924981254.png";
 import macroTexture from "@assets/macro-tot_1767928393315.png";
 import premiumFabricBg from "@assets/generated_images/pure_matte_fabric_texture.png";
-import innerCoreImage from "@assets/generated_images/inner_fabric_compression_layer.png";
-import outerShellImage from "@assets/generated_images/black_tights_outer_surface.png";
+import innerCoreImage from "@assets/inner_fabric_compression_1768265493482.png";
+import outerShellImage from "@assets/black_tights_outer_surface_1768265493482.png";
 import jacketImage from "@assets/Darkblue2-square-blank_1767927164041.png";
 import techAnatomyBg from "@assets/Backalast_leggings_BG_1768262293401.png";
 import anatomyImage from "@assets/Backalast_tights_compression_with_arrows_1768258189749.png";
@@ -555,19 +555,10 @@ export default function Landing() {
 
       {/* Experience the Difference - Material Science Section */}
       <section 
-        className="relative py-20 md:py-28 bg-black overflow-hidden"
+        className="relative py-20 md:py-28 overflow-hidden"
+        style={{ background: 'radial-gradient(ellipse at center, #505485 0%, #101010 70%)' }}
         data-testid="experience-difference-section"
       >
-        {/* Flowing fabric background with subtle overlay */}
-        <div className="absolute inset-0">
-          <img 
-            src={premiumFabricBg}
-            alt=""
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-black/30" />
-        </div>
-
         <div className="relative z-10 max-w-5xl mx-auto px-8">
           {/* Headline */}
           <div className="text-center mb-16">
@@ -588,8 +579,8 @@ export default function Landing() {
                 <p className="text-white/60 text-xs max-w-[180px] transition-all duration-300 group-hover:text-white/80">Sweat-wicking grip layer that locks to the skin without stickiness.</p>
               </div>
               <div className="relative">
-                {/* Lens circle with inner core image */}
-                <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
+                {/* Rectangular frame with subtle curve */}
+                <div className="w-36 h-24 lg:w-48 lg:h-32 rounded-lg border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
                   <img 
                     src={innerCoreImage}
                     alt="Inner core fabric detail"
@@ -610,8 +601,8 @@ export default function Landing() {
                 <p className="text-white/60 text-xs max-w-[140px]">Matte compression shield.</p>
               </div>
               <div className="relative">
-                {/* Lens circle with outer shell image */}
-                <div className="w-24 h-24 lg:w-32 lg:h-32 rounded-full border-2 border-white overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
+                {/* Rectangular frame with subtle curve */}
+                <div className="w-36 h-24 lg:w-48 lg:h-32 rounded-lg border border-white/80 overflow-hidden shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300 ease-out group-hover:scale-110 group-hover:shadow-[0_0_50px_rgba(255,255,255,0.4)]">
                   <img 
                     src={outerShellImage}
                     alt="Outer shell fabric detail"

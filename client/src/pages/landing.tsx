@@ -28,7 +28,7 @@ import macroTexture from "@assets/macro-tot_1767928393315.png";
 import premiumFabricBg from "@assets/generated_images/pure_matte_fabric_texture.png";
 import innerCoreImage from "@assets/inner_fabric_compression_1768265493482.png";
 import outerShellImage from "@assets/black_tights_outer_surface_1768265493482.png";
-import jacketImage from "@assets/Frame_7_(3)_1768270477029.png";
+import jacketImage from "@assets/Darkblue2Edit2-square-blank_1767927164041-CfbHTZKK_1768270717375.png";
 import techAnatomyBg from "@assets/Backalast_leggings_BG_1768262293401.png";
 import anatomyImage from "@assets/Backalast_tights_compression_with_arrows_1768258189749.png";
 import luxuryTexture from "@assets/generated_images/subtle_luxury_silk_texture.png";
@@ -1063,12 +1063,6 @@ export default function Landing() {
         <div className="max-w-6xl mx-auto px-8 relative z-10">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="relative">
-              <div className="absolute inset-0 pointer-events-none z-10" style={{
-                background: `
-                  linear-gradient(to right, black 0%, transparent 15%, transparent 85%, black 100%),
-                  linear-gradient(to bottom, black 0%, transparent 10%, transparent 90%, black 100%)
-                `
-              }} />
               <img 
                 src={jacketImage}
                 alt="Backalast Jacket"

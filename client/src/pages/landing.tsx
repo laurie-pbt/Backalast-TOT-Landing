@@ -393,10 +393,10 @@ export default function Landing() {
             <div className="relative border border-black/10 overflow-hidden shadow-[0_4px_60px_-15px_rgba(80,84,133,0.35)]">
               {/* Header Row */}
               <div className="grid grid-cols-3">
-                <div className="px-3 py-4 md:px-6 md:py-5 bg-black font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold border-r border-white/10 flex items-center justify-center text-white/60">
+                <div className="px-3 py-4 md:px-6 md:py-5 bg-black font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold border-r border-white/10 flex items-center justify-center text-white">
                   Feature
                 </div>
-                <div className="px-3 py-4 md:px-6 md:py-5 bg-[#E8E8EE] font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold text-center border-r border-black/10 text-black/50 flex flex-col items-center justify-center">
+                <div className="px-3 py-4 md:px-6 md:py-5 bg-[#9B9BB0] font-heading text-[10px] md:text-xs uppercase tracking-widest font-semibold text-center border-r border-black/10 text-white flex flex-col items-center justify-center">
                   <span>Standard</span>
                   <span>Tights</span>
                 </div>
